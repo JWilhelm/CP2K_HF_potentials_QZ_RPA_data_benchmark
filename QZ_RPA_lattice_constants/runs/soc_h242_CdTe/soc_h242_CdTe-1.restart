@@ -1,0 +1,155 @@
+ # Version information for this restart file 
+ # current date 2026-12-12 13:19:34.241
+ # current working dir /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins
+ # Program compiled at                                       2026-12-08 01:32:14
+ # Program compiled on                                                    login4
+ # Program compiled for                                                   x86_64
+ # Source code revision number                                           b2a4294
+ &GLOBAL
+   PRINT_LEVEL MEDIUM
+   PROJECT_NAME "soc_h242_CdTe"
+   RUN_TYPE CELL_OPT
+ &END GLOBAL
+ &MOTION
+   &CELL_OPT
+     OPTIMIZER BFGS
+     MAX_ITER 60
+     MAX_FORCE  1.0000000000000000E-004
+     RMS_FORCE  5.0000000000000002E-005
+     STEP_START_VAL 2
+     KEEP_SPACE_GROUP T
+     EXTERNAL_PRESSURE  0.0000000000000000E+000
+     PRESSURE_TOLERANCE  1.0000000000000000E+001
+     &BFGS
+       RESTART_HESSIAN T
+       RESTART_FILE_NAME soc_h242_CdTe_start.Hessian
+     &END BFGS
+   &END CELL_OPT
+ &END MOTION
+ &FORCE_EVAL
+   STRESS_TENSOR ANALYTICAL
+   &DFT
+     BASIS_SET_FILE_NAME /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER
+     POTENTIAL_FILE_NAME HF_POTENTIALS_SOC
+     SORT_BASIS EXP
+     &SCF
+       MAX_SCF 400
+       EPS_SCF  1.0000000000000001E-005
+       CHOLESKY OFF
+       EPS_EIGVAL  9.9999999999999994E-012
+       ADDED_MOS "-1"
+       &MIXING T
+         METHOD BROYDEN_MIXING
+         ALPHA  2.0000000000000001E-001
+         BETA  5.0000000000000000E-001
+         NBUFFER 32
+       &END MIXING
+       &PRINT
+         &RESTART OFF
+         &END RESTART
+       &END PRINT
+     &END SCF
+     &QS
+       EPS_DEFAULT  9.9999999999999992E-025
+       METHOD GPW
+     &END QS
+     &MGRID
+       CUTOFF  1.0000000000000000E+003
+       REL_CUTOFF  6.0000000000000000E+001
+     &END MGRID
+     &XC
+       DENSITY_CUTOFF  1.0000000000000000E-010
+       GRADIENT_CUTOFF  1.0000000000000000E-010
+       TAU_CUTOFF  1.0000000000000000E-010
+       &XC_FUNCTIONAL NO_SHORTCUT
+         &PBE T
+         &END PBE
+       &END XC_FUNCTIONAL
+       &WF_CORRELATION
+         &RI_RS_RPA T
+           NUM_TIME_FREQ_POINTS 20
+           REGULARIZATION_RI  9.9999999999999995E-007
+           &RI_RS T
+             TIKHONOV  9.9999999999999995E-007
+             &GRID_OPTIMIZATION
+               RS_AO_RATIO  1.6000000000000000E+001
+             &END GRID_OPTIMIZATION
+           &END RI_RS
+           &AUTO_RI
+             RI_AO_RATIO  3.0000000000000000E+000
+           &END AUTO_RI
+         &END RI_RS_RPA
+       &END WF_CORRELATION
+     &END XC
+     &KPOINTS
+       SCHEME "MONKHORST-PACK" "6" "6" "6"
+       PARALLEL_GROUP_SIZE -1
+     &END KPOINTS
+     &SOC T
+     &END SOC
+   &END DFT
+   &SUBSYS
+     &CELL
+       A  0.0000000000000000E+000  3.2564551606718832E+000  3.2564551606718832E+000
+       B  3.2564551606718837E+000  2.3500188843339489E-016  3.2564551606718837E+000
+       C  3.2564551606718846E+000  3.2564551606718837E+000  0.0000000000000000E+000
+       CANONICALIZE FALSE
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END CELL
+     &COORD
+       Cd  0.0000000000000000E+000  0.0000000000000000E+000  0.0000000000000000E+000
+       Te  1.6282275803359421E+000  1.6282275803359418E+000  1.6282275803359418E+000
+     &END COORD
+     &KIND "Cd"
+       BASIS_SET "QZ-RPA"
+       POTENTIAL "GTH-HF-q20-SOC"
+       &POTENTIAL
+         4 6 10 0
+           4.0024009651129999E-001 2  2.4032825836612218E+001 -4.2498796897854803E+000
+         3  SOC
+           3.2242033615839999E-001 2  7.2610715938327997E-001  4.2849099101171797E+000
+                                                              -5.7884992804704698E+000
+           4.0807178353731000E-001 2 -1.8666384293805000E-001 -6.1441709321964000E-001
+                                                               6.5100613297550003E-001
+                                      3.1496808401356002E-001  1.0306365381435000E-001
+                                                              -2.1859815749492001E-001
+           4.5553177116721999E-001 2  1.7519495668981100E+000 -3.0936880215290001E+000
+                                                               3.5018641431363999E+000
+                                      1.1218546348950000E-002 -6.0646002259999996E-004
+                                                               1.0933183695980000E-002
+         # Potential name: GTH-HF-Q20-SOC for element symbol: CD
+         # Potential read from the potential filename: HF_POTENTIALS_SOC
+       &END POTENTIAL
+     &END KIND
+     &KIND "Te"
+       BASIS_SET "QZ-RPA"
+       POTENTIAL "GTH-HF-q6-SOC"
+       &POTENTIAL
+         2 4 0 0
+           5.7324313666732996E-001 2  8.6004759196291101E+000 -4.2264696422480000E-002
+         3  SOC
+           5.7634525171393003E-001 3  1.3878310897187800E+000  9.7904009431344996E-001 -4.8652536452119000E-001
+                                                              -2.0438045170359800E+000  1.2557381344448399E+000
+                                                                                       -9.9522048116058004E-001
+           5.8957624737323000E-001 2  7.4003725039426005E-001  3.2398691625067999E-001
+                                                              -3.9475834078922001E-001
+                                      8.9198991979550002E-002  3.7507929848550003E-002
+                                                               1.7445607886400000E-002
+           8.0356222962169999E-001 1  3.0661268957759003E-001
+                                      6.9933524055540000E-002
+         # Potential name: GTH-HF-Q6-SOC for element symbol: TE
+         # Potential read from the potential filename: HF_POTENTIALS_SOC
+       &END POTENTIAL
+     &END KIND
+     &TOPOLOGY
+       NUMBER_OF_ATOMS 2
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END TOPOLOGY
+   &END SUBSYS
+   &PRINT
+     &FORCES ON
+     &END FORCES
+     &STRESS_TENSOR ON
+     &END STRESS_TENSOR
+   &END PRINT
+ &END FORCE_EVAL

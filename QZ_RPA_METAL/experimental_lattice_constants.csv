@@ -1,0 +1,8 @@
+element,a_exp,T_exp_K,delta_zero_point,delta_thermal,a_exp_static,source
+Na,4.2250,5,0.0163,0.0000,4.2087,"Zhang NJP 20, 063020 (2018) SI, Barrett 1956"
+K,5.2250,5,0.0130,0.0001,5.2119,"Zhang NJP 20, 063020 (2018) SI, Barrett 1956"
+Rb,5.5850,5,0.0092,0.0002,5.5756,"Zhang NJP 20, 063020 (2018) SI, Barrett 1956"
+Cs,6.0450,5,0.0076,0.0004,6.0369,"Barrett, Acta Cryst. 9, 671 (1956)"
+Ca,5.5650,0,0.0103,-0.0000,5.5547,"Zhang NJP 20, 063020 (2018) SI, Anderson PRB 41, 3329 (1990)"
+Sr,6.0480,0,0.0075,0.0000,6.0405,"Zhang NJP 20, 063020 (2018) SI, Anderson PRB 41, 3329 (1990)"
+Ba,5.0070,0,0.0039,-0.0000,5.0031,"Zhang NJP 20, 063020 (2018) SI, Anderson PRB 41, 3329 (1990)"

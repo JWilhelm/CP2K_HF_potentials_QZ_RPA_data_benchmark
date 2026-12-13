@@ -1,0 +1,395 @@
+{
+ "Co SZ2": {
+  "round": "Co",
+  "gaps": {
+   "1BrCoSe-1": -26.9,
+   "1ClCoS-1": -38.7,
+   "2CoBr3-1": 0.4,
+   "2CoCl3-1": 9.0
+  }
+ },
+ "Co DZ1": {
+  "round": "Co",
+  "gaps": {
+   "1BrCoSe-1": -8.3,
+   "1ClCoS-1": -9.8,
+   "2CoBr3-1": -10.7,
+   "2CoCl3-1": -10.6
+  }
+ },
+ "Co DZ2": {
+  "round": "Co",
+  "gaps": {
+   "1BrCoSe-1": -7.9,
+   "1ClCoS-1": -8.6,
+   "2CoBr3-1": -9.9,
+   "2CoCl3-1": -9.6
+  }
+ },
+ "Co TZ1": {
+  "round": "Co",
+  "gaps": {
+   "1BrCoSe-1": -9.9,
+   "1ClCoS-1": -9.7,
+   "2CoBr3-1": -12.9,
+   "2CoCl3-1": -12.6
+  }
+ },
+ "Co TZ2": {
+  "round": "Co",
+  "gaps": {
+   "1BrCoSe-1": -11.2,
+   "1ClCoS-1": -12.0,
+   "2CoBr3-1": -12.2,
+   "2CoCl3-1": -10.3
+  }
+ },
+ "Fe SZ2": {
+  "round": "Fe_sc1",
+  "gaps": {
+   "1FeAl2S4-1": 22.2,
+   "1FeAl2Se4-1": 27.1,
+   "1FeGa2S4-1": 8.7,
+   "1FeGa2Se4-1": 12.0
+  }
+ },
+ "Fe DZ1": {
+  "round": "Fe_sc1",
+  "gaps": {
+   "1FeAl2S4-1": 3.7,
+   "1FeAl2Se4-1": -3.3,
+   "1FeGa2S4-1": -11.0,
+   "1FeGa2Se4-1": -9.3
+  }
+ },
+ "Fe DZ2": {
+  "round": "Fe_sc1",
+  "gaps": {
+   "1FeAl2S4-1": -1.4,
+   "1FeAl2Se4-1": -0.2,
+   "1FeGa2S4-1": -6.3,
+   "1FeGa2Se4-1": -4.9
+  }
+ },
+ "Fe TZ1": {
+  "round": "Fe",
+  "gaps": {
+   "1FeAl2S4-1": 5.5,
+   "1FeAl2Se4-1": -3.8,
+   "1FeGa2S4-1": -10.4,
+   "1FeGa2Se4-1": -9.1
+  }
+ },
+ "Fe TZ2": {
+  "round": "Fe",
+  "gaps": {
+   "1FeAl2S4-1": -8.8,
+   "1FeAl2Se4-1": -3.1,
+   "1FeGa2S4-1": -6.1,
+   "1FeGa2Se4-1": -6.1
+  }
+ },
+ "Ir SZ2": {
+  "round": "Ir",
+  "gaps": {
+   "1BrIrSe-1": -39.1,
+   "1ClIrS-1": -63.6,
+   "2IIrS-2": 20.0,
+   "2IrCl3-1": -35.8
+  }
+ },
+ "Ir DZ1": {
+  "round": "Ir_x",
+  "gaps": {
+   "1BrIrSe-1": -6.1,
+   "1ClIrS-1": -14.0,
+   "2IIrS-2": 3.9,
+   "2IrCl3-1": -6.0
+  }
+ },
+ "Ir DZ2": {
+  "round": "Ir",
+  "gaps": {
+   "1BrIrSe-1": -5.7,
+   "1ClIrS-1": -11.2,
+   "2IIrS-2": -0.1,
+   "2IrCl3-1": -6.0
+  }
+ },
+ "Ir TZ1": {
+  "round": "Ir",
+  "gaps": {
+   "1BrIrSe-1": -8.2,
+   "1ClIrS-1": -16.8,
+   "2IIrS-2": 1.9,
+   "2IrCl3-1": -6.8
+  }
+ },
+ "Ir TZ2": {
+  "round": "Ir",
+  "gaps": {
+   "1BrIrSe-1": -7.6,
+   "1ClIrS-1": -14.2,
+   "2IIrS-2": -1.6,
+   "2IrCl3-1": -7.1
+  }
+ },
+ "Ni SZ2": {
+  "round": "Ni_b",
+  "gaps": {
+   "1NiO2-1": -8.5,
+   "1NiS2-1": -13.7,
+   "2NiSe2-1": -52.3,
+   "2NiSeO3-2": -93.9
+  }
+ },
+ "Ni DZ1": {
+  "round": "Ni_sc1",
+  "gaps": {
+   "1NiO2-1": -12.1,
+   "1NiS2-1": 11.1,
+   "2NiSe2-1": -44.0,
+   "2NiSeO3-2": -72.9
+  }
+ },
+ "Ni DZ2": {
+  "round": "Ni_sc2",
+  "gaps": {
+   "1NiO2-1": -3.3,
+   "1NiS2-1": 7.2,
+   "2NiSe2-1": -8.9,
+   "2NiSeO3-2": -23.7
+  }
+ },
+ "Ni TZ1": {
+  "round": "Ni_sc1",
+  "gaps": {
+   "1NiO2-1": -14.0,
+   "1NiS2-1": 14.8,
+   "2NiSe2-1": -35.5,
+   "2NiSeO3-2": -58.8
+  }
+ },
+ "Ni TZ2": {
+  "round": "Ni_sc2",
+  "gaps": {
+   "1NiO2-1": -6.9,
+   "1NiS2-1": 8.6,
+   "2NiSe2-1": -7.3,
+   "2NiSeO3-2": -26.8
+  }
+ },
+ "Os SZ2": {
+  "round": "Os_sc1",
+  "gaps": {
+   "1IOsPtBr5-1": 2.7,
+   "2OsS2-1": 25.7,
+   "2OsSe2-1": 11.4,
+   "2OsTe2-1": -11.2
+  }
+ },
+ "Os DZ1": {
+  "round": "Os_sc1",
+  "gaps": {
+   "1IOsPtBr5-1": -5.6,
+   "2OsS2-1": -6.9,
+   "2OsSe2-1": -9.8,
+   "2OsTe2-1": -4.0
+  }
+ },
+ "Os DZ2": {
+  "round": "Os_sc1",
+  "gaps": {
+   "1IOsPtBr5-1": -5.6,
+   "2OsS2-1": -7.3,
+   "2OsSe2-1": -2.0,
+   "2OsTe2-1": -4.9
+  }
+ },
+ "Os TZ1": {
+  "round": "Os_sc1",
+  "gaps": {
+   "1IOsPtBr5-1": -5.4,
+   "2OsS2-1": -8.0,
+   "2OsSe2-1": -13.9,
+   "2OsTe2-1": -0.4
+  }
+ },
+ "Os TZ2": {
+  "round": "Os_sc1",
+  "gaps": {
+   "1IOsPtBr5-1": -6.5,
+   "2OsS2-1": -10.0,
+   "2OsSe2-1": -5.9,
+   "2OsTe2-1": -2.7
+  }
+ },
+ "Pd SZ2": {
+  "round": "Pd",
+  "gaps": {
+   "1PdO2-1": 19.8,
+   "1PdS2-1": 129.7,
+   "1PdSe2-1": 201.3,
+   "2PdSeO3-1": 55.9
+  }
+ },
+ "Pd DZ1": {
+  "round": "Pd_sc1",
+  "gaps": {
+   "1PdO2-1": -38.7,
+   "1PdS2-1": -91.0,
+   "1PdSe2-1": -29.2,
+   "2PdSeO3-1": -111.7
+  }
+ },
+ "Pd DZ2": {
+  "round": "Pd",
+  "gaps": {
+   "1PdO2-1": -37.1,
+   "1PdS2-1": -71.3,
+   "1PdSe2-1": -23.8,
+   "2PdSeO3-1": -93.8
+  }
+ },
+ "Pd TZ1": {
+  "round": "Pd_sc1",
+  "gaps": {
+   "1PdO2-1": -33.0,
+   "1PdS2-1": -60.1,
+   "1PdSe2-1": 2.2,
+   "2PdSeO3-1": -95.4
+  }
+ },
+ "Pd TZ2": {
+  "round": "Pd",
+  "gaps": {
+   "1PdO2-1": -25.4,
+   "1PdS2-1": -49.8,
+   "1PdSe2-1": 4.9,
+   "2PdSeO3-1": -94.0
+  }
+ },
+ "Re SZ2": {
+  "round": "Re_sc1",
+  "gaps": {
+   "4ReO2-1": -13.6,
+   "4ReS2-1": 6.1,
+   "4ReSe2-1": 6.8,
+   "4ReTe2-1": 8.7
+  }
+ },
+ "Re DZ1": {
+  "round": "Re_sc1",
+  "gaps": {
+   "4ReO2-1": -12.4,
+   "4ReS2-1": 4.6,
+   "4ReSe2-1": 4.8,
+   "4ReTe2-1": -6.9
+  }
+ },
+ "Re DZ2": {
+  "round": "Re_sc1",
+  "gaps": {
+   "4ReO2-1": -1.2,
+   "4ReS2-1": 3.5,
+   "4ReSe2-1": 4.0,
+   "4ReTe2-1": -3.8
+  }
+ },
+ "Re TZ1": {
+  "round": "Re_sc1",
+  "gaps": {
+   "4ReO2-1": -12.8,
+   "4ReS2-1": 2.4,
+   "4ReSe2-1": 1.6,
+   "4ReTe2-1": -6.0
+  }
+ },
+ "Re TZ2": {
+  "round": "Re_sc1",
+  "gaps": {
+   "4ReO2-1": -4.0,
+   "4ReS2-1": 0.5,
+   "4ReSe2-1": 0.5,
+   "4ReTe2-1": -4.0
+  }
+ },
+ "Rh SZ2": {
+  "round": "Rh_sc1",
+  "gaps": {
+   "2BrRhSe-1": -38.6,
+   "2ClRhS-1": -25.5,
+   "2FRhS-1": -39.5,
+   "2RhCl3-1": -9.2
+  }
+ },
+ "Rh DZ1": {
+  "round": "october"
+ },
+ "Rh DZ2": {
+  "round": "october"
+ },
+ "Rh TZ1": {
+  "round": "Rh_sc1",
+  "gaps": {
+   "2BrRhSe-1": -21.8,
+   "2ClRhS-1": -16.4,
+   "2FRhS-1": -16.5,
+   "2RhCl3-1": -16.1
+  }
+ },
+ "Rh TZ2": {
+  "round": "Rh_sc1",
+  "gaps": {
+   "2BrRhSe-1": -13.9,
+   "2ClRhS-1": -15.0,
+   "2FRhS-1": -21.4,
+   "2RhCl3-1": -33.1
+  }
+ },
+ "Ru SZ2": {
+  "round": "Ru_x",
+  "gaps": {
+   "1RuBr2-1": 123.9,
+   "1RuI2-1": 101.0,
+   "2RuS2-1": -14.9,
+   "2RuSe2-1": 35.2
+  }
+ },
+ "Ru DZ1": {
+  "round": "Ru_x_sc1",
+  "gaps": {
+   "1RuBr2-1": -37.6,
+   "1RuI2-1": -36.2,
+   "2RuS2-1": -1.1,
+   "2RuSe2-1": -26.1
+  }
+ },
+ "Ru DZ2": {
+  "round": "Ru_x_sc1",
+  "gaps": {
+   "1RuBr2-1": -23.6,
+   "1RuI2-1": -24.3,
+   "2RuS2-1": -10.0,
+   "2RuSe2-1": -17.1
+  }
+ },
+ "Ru TZ1": {
+  "round": "Ru_x_sc1",
+  "gaps": {
+   "1RuBr2-1": -33.8,
+   "1RuI2-1": -32.3,
+   "2RuS2-1": -15.9,
+   "2RuSe2-1": -14.1
+  }
+ },
+ "Ru TZ2": {
+  "round": "Ru",
+  "gaps": {
+   "1RuBr2-1": -25.1,
+   "1RuI2-1": -29.2,
+   "2RuS2-1": -20.2,
+   "2RuSe2-1": -10.9
+  }
+ }
+}

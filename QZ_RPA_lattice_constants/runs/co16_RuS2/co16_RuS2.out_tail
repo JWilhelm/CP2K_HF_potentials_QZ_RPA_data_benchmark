@@ -1,0 +1,200 @@
+ Number of independent orbital functions:                                   1132
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 Broy./Diag. 0.20E+00   76.3     0.00000665      -458.4607865306 -4.58E+02
+
+  *** SCF run converged in     1 steps ***
+
+
+  Electronic density on regular grids:       -111.9999999992        0.0000000008
+  Core density on regular grids:              112.0000000000        0.0000000000
+  Total charge density on r-space grids:        0.0000000008
+  Total charge density g-space grids:           0.0000000008
+
+  Overlap energy of the core charge distribution:               0.00000000031285
+  Self energy of the core charge distribution:               -863.04080147584227
+  Core Hamiltonian energy:                                    200.99969598634723
+  Hartree energy:                                             262.41856739301727
+  Exchange-correlation energy:                                -58.83824843442734
+
+  Total energy:                                              -458.46078653059226
+
+ !-----------------------------------------------------------------------------!
+                     Mulliken Population Analysis
+
+ #  Atom  Element  Kind  Atomic population                           Net charge
+       1     Ru       1         16.055068                             -0.055068
+       2     Ru       1         16.055068                             -0.055068
+       3     Ru       1         16.055068                             -0.055068
+       4     Ru       1         16.055068                             -0.055068
+       5     S        2          5.972466                              0.027534
+       6     S        2          5.972466                              0.027534
+       7     S        2          5.972466                              0.027534
+       8     S        2          5.972466                              0.027534
+       9     S        2          5.972466                              0.027534
+      10     S        2          5.972466                              0.027534
+      11     S        2          5.972466                              0.027534
+      12     S        2          5.972466                              0.027534
+ # Total charge                            112.000000                  0.000000
+
+ !-----------------------------------------------------------------------------!
+
+ !-----------------------------------------------------------------------------!
+                           Hirshfeld Charges
+
+  #Atom  Element  Kind  Ref Charge     Population                    Net charge
+      1       Ru     1      16.000         17.951                        -1.951
+      2       Ru     1      16.000         17.951                        -1.951
+      3       Ru     1      16.000         17.951                        -1.951
+      4       Ru     1      16.000         17.951                        -1.951
+      5       S      2       6.000          5.025                         0.975
+      6       S      2       6.000          5.025                         0.975
+      7       S      2       6.000          5.025                         0.975
+      8       S      2       6.000          5.025                         0.975
+      9       S      2       6.000          5.025                         0.975
+     10       S      2       6.000          5.025                         0.975
+     11       S      2       6.000          5.025                         0.975
+     12       S      2       6.000          5.025                         0.975
+
+  Total Charge                                                            0.000
+ !-----------------------------------------------------------------------------!
+
+
+ MP2 section
+ -----------
+
+  Used number of processes per group:                                          1
+  Maximum allowed memory usage per MPI process:                      1024.00 MiB
+  Available memory per MPI process for MP2:                          1024.00 MiB
+  
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          BANDSTRUCTURE CALCULATION                          -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+  
+ Number of occupied molecular orbitals (MOs) = Number of occupied bands       56
+ Number of unoccupied (= virtual) MOs = Number of unoccupied bands          1076
+ Number of Gaussian basis functions for MOs                                 1132
+ Number of cells considered in the DFT calculation                           288
+ Number of cells for G, χ, W, Σ                                               27
+ Number of special k-points for the bandstructure                              0
+ Number of k-points on the bandstructure path                                  0
+ SCF-mesh k-points included as additional targets                             64
+ Overlap eigenvalues below 1.0E-12 removed at 64 k-points                      0
+ RI-RS-RPA| SCF band gap on the k mesh (eV):                               1.248
+  
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                GW CALCULATION                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+  
+ Input: Number of time/freq. points                                           20
+ Input: ω_max for fitting Σ(iω) (eV)                                        10.0
+ Input: Analytic continuation                                         NEVANLINNA
+ Input: Filter threshold for sparse tensor operations                    1.0E-08
+ Input: Apply Hedin shift                                                      F
+ Detected: Available memory per MPI process                              57.2 GB
+ 
+ Input: RI-RS Tikhonov regularization                                   1.00E-06
+ Input: GW flavour                                                          G0W0
+ 
+ Input: RI-RS grid optimization activated                                      T
+ Input: Atomic cluster radius              Automatic: first shell, up to 8 atoms
+ Input: Maximum grid optimization iterations                                 200
+ 
+ Input: AUTO_RI basis optimization activated:                                  T
+ Input: AUTO_RI number of RI functions per AO function:                      3.0
+ Input: AUTO_RI exchange states:                                    all occupied
+ 
+ Cutoff radius for the truncated Coulomb operator in Σ^x:                 11.2 Å
+ Attenuation of the RI metric (bohr⁻¹)                                      0.30
+ Regularization parameter of minimax grids                               1.0E-06
+ SVD cutoff of minimax weights for Σ(iτ) -> Σ(iω)                        1.0E-10
+ Coulomb matrix V(q) from                                              Ewald sum
+ AUTO_RI| Requested number of RI functions:                                 3396
+ AUTO_RI| Functions in the reference RI pool:                               6128
+ AUTO_RI| Contraction of the RI basis of the first geometry
+ 
+ AUTO_RI| Number of automatic RI functions for χ, ε, W:                     3400
+ AUTO_RI| Total RI basis optimization time:                                0.0 s
+  
+ K-point mesh for χ, ε, W                                              4   4   4
+ Radius of atomic orbitals                                                 8.8 Å
+ Radius of RI functions                                                    6.2 Å
+ Number of cells for 3c integrals                                            475
+ 
+ SCF fundamental band gap (eV)                                              1.17
+ Max. SCF eigval diff. (eV)                                              7532.15
+ E-Range for minimax grid                                                6428.76
+ Max. energy of the fit Σ(iτ) -> Σ(iω) (eV)                             15064.30
+ Number of Padé parameters for analytic continuation:                          7
+ 
+ RI-RS basis radii (Å):
+     Kind  Elem     r_AO (Å)     r_RI (Å)
+        1    Ru        8.0234        5.6734
+        2    S         7.9012        5.5870
+ 
+ RI-RS grid: grid of the first geometry, fixed relative to the atoms
+ RI-RS: Compute Z_lP(k); required: D_ll'^R and d_lP^R
+ RI-RS D_ll'^R cells R:                                                      509
+ RI-RS D transpose-unique translations:                                      255
+ RI-RS D translations: 255 folded into 64 mesh blocks and one Gamma block
+ D storage on rank 0 [MiB], explicit / folded:  106136.19 /   13553.74
+ D_ll'^R Cell-image pairs
+ 2867 / 2866023   0.1 %
+                                                           Total time:     0.8 s
+ D_ll'^R Cell-image pairs
+ 8599 / 2866023   0.3 %
+                                                           Total time:     2.4 s
+ D_ll'^R Cell-image pairs
+ 28661 / 2866023   1.0 %
+                                                           Total time:     8.0 s
+ D_ll'^R Cell-image pairs
+ 85981 / 2866023   3.0 %
+                                                           Total time:    24.1 s
+ D_ll'^R Cell-image pairs
+ 286603 / 2866023  10.0 %
+                                                           Total time:    80.3 s
+ D_ll'^R Cell-image pairs
+ 859807 / 2866023  30.0 %
+                                                           Total time:   240.8 s
+ D_ll'^R Cell-image pairs
+ 1719614 / 2866023  60.0 %
+                                                           Total time:   482.2 s
+ D_ll'^R Cell-image pairs
+ 2579421 / 2866023  90.0 %
+                                                           Total time:   723.3 s
+ D_ll'^R Cell-image pairs
+ 2866023 / 2866023 100.0 %
+                                                           Total time:   802.0 s
+ RI-RS D construction, Exec. time:                                      814.79 s
+ After distribution of D_ll'^R:
+ Available memory per MPI process                                        32.9 GB
+ Used memory per MPI process                                             33.8 GB
+ Used memory of the node per MPI process                                 34.6 GB
+ Periodic RI-RS automatic R_cut^(lP):                                     17.7 Å
+ RI-RS d_lP^R cells R:                                                       324
+ RI-RS d_lP translations: 324 folded into 64 mesh blocks. Extra Gamma blocks: 1
+ d_lP output storage on rank 0 [MiB], explicit / folded:   12682.45 /    2544.32
+ d_lP analytic grid rows times RI functions                              7.3E+13
+ d_lP analytic AO products times rows times RI functions                 7.0E+17
+ d_lP estimated time of the analytic integrals                         12181.4 s
+ d_lP analytic space-group operations:                                        24
+ d_lP analytic pairs (mu0 nuS'):                                            6768
+ d_lP analytic pair data per rank [GB]:                                     0.32
+ d_lP analytic ranks per group holding d_lP:                                   4
+ d_lP analytic accumulator of rank 0 [GB]:                                 14.43
+ d_lP analytic integral buffers of the threads of rank 0 [GB]:              6.39
+ d_lP analytic symmetry-unique blocks of rank 0:                           29830
+ d_lP analytic setup before the first block, time:                        44.3 s
+ d_lP unique blocks done (rank 0)    33 / 29830   0.1 %    Total time:   102.5 s
+ d_lP unique blocks done (rank 0)    96 / 29830   0.3 %    Total time:   177.0 s
+ d_lP unique blocks done (rank 0)   311 / 29830   1.0 %    Total time:   533.2 s
+ d_lP unique blocks done (rank 0)   895 / 29830   3.0 %    Total time:   800.8 s
+ d_lP unique blocks done (rank 0)  2999 / 29830  10.1 %    Total time:  1894.9 s

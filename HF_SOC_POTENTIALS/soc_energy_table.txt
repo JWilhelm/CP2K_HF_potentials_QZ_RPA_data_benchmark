@@ -1,0 +1,151 @@
+entry     first fit  shift/E_SO meV pass  final fit  shift/E_SO meV pass         HGH shift/E_SO meV pass       anion shift/E_SO meV pass
+B                0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes
+C                0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes         0.2 /      0.0 yes
+N                0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes         0.3 /      0.0 yes
+O                0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes         0.1 /      0.1 yes
+F                0.1 /      0.1 yes         0.1 /      0.1 yes         0.1 /      0.1 yes         0.2 /      0.1 yes
+Ne               0.0 /      0.0 yes         0.0 /      0.0 yes         0.1 /      0.1 yes                           -
+Na               0.0 /      0.0 yes         0.0 /      0.0 yes         0.1 /      0.1 yes                           -
+Mg               0.1 /      0.0 yes         0.1 /      0.0 yes         0.0 /      0.0 yes                           -
+Al               0.1 /      0.0 yes         0.1 /      0.0 yes         0.6 /      0.0 yes         0.4 /      0.1 yes
+Si               0.1 /      0.1 yes         0.1 /      0.1 yes         0.1 /      0.1 yes        15.6 /      0.6 yes
+P                0.1 /      0.2 yes         0.1 /      0.2 yes         0.1 /      0.2 yes         0.1 /      0.0 yes
+S                0.2 /      0.2 yes         0.2 /      0.2 yes         0.2 /      0.3 yes         0.2 /      0.0 yes
+Cl               0.3 /      0.4 yes         0.3 /      0.4 yes         0.3 /      0.5 yes         0.3 /      0.1 yes
+Ar               0.4 /      0.4 yes         0.4 /      0.4 yes         0.5 /      0.7 yes                           -
+K                0.2 /      0.1 yes         0.2 /      0.1 yes         0.2 /      0.0 yes                           -
+Ca               0.3 /      0.0 yes         0.3 /      0.0 yes         0.4 /      0.0 yes                           -
+Sc               8.4 /      0.3 yes         8.4 /      0.3 yes        51.8 /      2.5 no                            -
+Ti               2.3 /      0.1 yes         2.3 /      0.1 yes         0.4 /      0.0 yes                           -
+V                2.7 /      0.1 yes         2.5 /      0.1 yes         0.4 /      0.0 yes                           -
+Cr               2.7 /      0.1 yes         2.5 /      0.1 yes         0.6 /      0.0 yes                           -
+Mn               3.0 /      0.1 yes         2.9 /      0.1 yes         0.7 /      0.1 yes                           -
+Fe               2.3 /      0.1 yes         2.2 /      0.1 yes         1.4 /      0.0 yes                           -
+Co               1.9 /      0.1 yes         1.6 /      0.1 yes         2.3 /      0.1 yes                           -
+Ni               5.7 /      0.2 yes         4.6 /      0.2 yes         1.8 /      0.2 yes                           -
+Cu               7.7 /      0.2 yes         5.2 /      0.2 yes         5.7 /      0.1 yes                           -
+Zn               5.0 /      0.1 yes         3.4 /      0.1 yes         2.0 /      0.3 yes                           -
+Ga               5.9 /      0.2 yes         4.5 /      0.2 yes        23.8 /      1.2 no         61.0 /     16.2 no 
+Ge               4.9 /      0.6 yes         4.9 /      0.6 yes        28.8 /      2.6 no         25.9 /      1.6 no 
+As               0.9 /      1.1 yes         0.9 /      1.1 yes         0.9 /      1.6 yes         1.7 /      0.3 yes
+Se               0.5 /      0.6 yes         0.3 /      0.4 yes         0.8 /      1.5 yes         0.4 /      0.2 yes
+Br               0.4 /      0.5 yes         0.6 /      1.1 yes         1.0 /      1.8 yes         0.6 /      0.4 yes
+Kr               1.1 /      0.3 yes         0.5 /      0.8 yes         1.3 /      2.5 yes                           -
+Rb             177.6 /     82.0 no          9.6 /      5.9 yes         7.2 /      2.0 yes                           -
+Sr              28.2 /      4.4 no          6.3 /      1.0 yes         4.5 /      1.4 yes                           -
+Y               14.8 /      0.3 yes         9.2 /      0.2 yes         5.8 /      0.6 yes                           -
+Zr              11.3 /      0.4 yes         4.1 /      1.5 yes         2.9 /      0.5 yes                           -
+Nb               3.4 /      0.1 yes         1.6 /      0.7 yes         1.0 /      0.6 yes                           -
+Mo               4.2 /      0.1 yes         3.7 /      0.3 yes         7.9 /      1.0 yes                           -
+Tc               4.0 /      0.2 yes         1.5 /      0.7 yes         5.3 /      0.7 yes                           -
+Ru               5.0 /      1.1 yes         2.8 /      1.9 yes         5.2 /      3.1 yes                           -
+Rh               6.1 /      0.3 yes         2.5 /      0.7 yes         4.1 /      1.3 yes                           -
+Pd               9.1 /      0.5 yes         5.3 /      0.8 yes        12.2 /      1.2 yes                           -
+Ag              33.3 /      1.7 no          8.6 /      0.6 yes        42.4 /      1.0 no                            -
+Cd              17.9 /      1.2 yes        17.0 /      1.1 yes        79.1 /      5.3 no                            -
+In              24.4 /      3.9 no         19.1 /      2.0 yes        91.5 /      7.8 no         83.4 /     22.8 no 
+Sn              32.1 /      8.1 no         29.6 /      6.9 no        105.8 /     16.1 no         31.7 /      0.4 no 
+Sb               3.5 /      4.1 yes         2.4 /      1.0 yes         5.6 /      8.7 yes         3.8 /      0.7 yes
+Te               7.2 /      9.7 yes         1.3 /      0.6 yes         6.7 /     11.5 yes         1.1 /      0.6 yes
+I                3.6 /      2.2 yes         1.6 /      0.6 yes        10.9 /     20.3 no          1.3 /      1.1 yes
+Xe               4.8 /      1.7 yes         1.2 /      1.4 yes        14.0 /     27.1 no                            -
+Cs             966.7 /    458.0 no         16.8 /      6.4 yes        30.2 /      8.6 no                            -
+Ba             104.2 /     20.4 no         12.3 /      2.6 yes        27.4 /      3.8 no                            -
+Hf             138.7 /     48.2 no         15.5 /      5.8 yes       111.6 /      9.1 no                            -
+Ta             112.3 /     37.0 no         16.0 /      3.6 yes       127.6 /     14.5 no                            -
+W              121.9 /     37.5 no         34.0 /      3.6 yes       139.2 /     17.6 no                            -
+Re              95.1 /     28.5 no         48.7 /      3.8 no        140.8 /     19.1 no                            -
+Os              79.1 /     15.0 no         63.0 /      4.0 no        150.0 /     20.4 no                            -
+Ir              55.3 /     17.0 no         59.2 /      4.5 no        164.2 /     19.5 no                            -
+Pt              38.8 /     17.4 no          7.1 /      7.2 yes        52.0 /     26.3 no                            -
+Au              58.0 /     18.2 no         25.1 /      8.1 yes        50.0 /     20.8 no                            -
+Hg              41.9 /      9.3 no        110.9 /      8.0 no        746.8 /     64.2 no                            -
+Tl              91.5 /     26.5 no         69.4 /      7.1 yes       828.9 /     94.3 no        133.7 /     47.7 no 
+Pb             185.0 /     81.6 no         88.7 /     21.0 no        920.4 /    176.3 no        131.3 /      6.3 no 
+Bi              32.1 /     18.4 no         26.9 /     21.7 no         55.5 /     69.8 no         10.9 /      4.6 yes
+Po              27.4 /     30.4 no         18.2 /      9.2 yes       103.7 /    197.5 no         12.2 /      8.6 yes
+At              23.5 /     28.7 no         20.5 /     18.7 no         60.7 /    101.3 no          9.6 /      4.8 yes
+Rn              11.1 /      7.2 yes        11.4 /      4.7 yes        61.4 /    107.5 no                            -
+Na-q1            0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes                           -
+Mg-q2            0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes                           -
+Al-q3            0.1 /      0.1 yes         0.1 /      0.1 yes         0.0 /      0.0 yes         0.4 /      0.1 yes
+K-q1             0.0 /      0.0 yes         0.0 /      0.0 yes         0.0 /      0.0 yes                           -
+Ca-q2            0.1 /      0.0 yes         0.1 /      0.0 yes         0.1 /      0.0 yes                           -
+Sc-q3           10.7 /      0.4 yes        10.8 /      0.4 yes        11.3 /      0.5 yes                           -
+Ti-q4            0.3 /      0.2 yes         0.3 /      0.2 yes         0.2 /      0.1 yes                           -
+V-q5             0.4 /      0.2 yes         0.4 /      0.2 yes         0.2 /      0.1 yes                           -
+Cr-q6            0.4 /      0.2 yes         0.4 /      0.2 yes         0.3 /      0.2 yes                           -
+Mn-q7            0.3 /      0.2 yes         0.3 /      0.2 yes         0.4 /      0.3 yes                           -
+Fe-q8            0.4 /      0.2 yes         0.4 /      0.2 yes         0.6 /      0.3 yes                           -
+Co-q9            0.5 /      0.3 yes         0.5 /      0.3 yes         0.9 /      0.4 yes                           -
+Ni-q10           0.6 /      0.3 yes         0.6 /      0.3 yes         1.2 /      0.5 yes                           -
+Cu-q1            0.5 /      0.5 yes         0.5 /      0.6 yes         0.5 /      0.7 yes                           -
+Cu-q11           0.8 /      0.4 yes         0.8 /      0.4 yes         1.6 /      0.6 yes                           -
+Zn-q2            0.7 /      0.6 yes         0.5 /      0.5 yes         0.7 /      0.8 yes                           -
+Zn-q12           1.0 /      0.5 yes         1.0 /      0.5 yes         2.2 /      0.8 yes                           -
+Ga-q3            0.7 /      0.8 yes         0.6 /      0.6 yes         0.7 /      0.7 yes       140.6 /     41.8 no 
+Ga-q13           1.2 /      0.6 yes         0.9 /      0.4 yes         2.1 /      0.5 yes       139.2 /     42.0 no 
+Ge-q4            0.6 /      0.3 yes         0.6 /      0.3 yes         0.8 /      1.1 yes        25.5 /      2.3 no 
+Ge-q14           3.1 /      1.4 yes         2.7 /      1.2 yes         3.1 /      2.6 yes        21.9 /      2.1 no 
+As-q15           3.2 /      1.4 yes         1.3 /      0.5 yes         2.6 /      4.1 yes         1.9 /      0.3 yes
+As-q23           6.8 /      1.0 yes         6.7 /      1.0 yes        34.1 /      4.1 no          8.2 /      0.1 yes
+Se-q16           2.2 /      0.9 yes         0.9 /      0.3 yes         3.8 /      6.2 yes         1.1 /      0.3 yes
+Se-q24           9.7 /      1.8 yes         9.0 /      1.5 yes        40.6 /      6.2 no          8.7 /      0.2 yes
+Br-q17           2.7 /      1.1 yes         0.7 /      0.5 yes         5.3 /      8.7 yes         1.1 /      0.6 yes
+Br-q25          12.3 /      2.4 yes        10.5 /      1.6 yes        48.2 /      8.7 no         10.2 /      0.2 yes
+Kr-q18           3.0 /      1.9 yes         0.7 /      1.0 yes         6.8 /     11.9 yes                           -
+Kr-q26          31.4 /      7.9 no         54.7 /      0.2 no         57.2 /     11.9 no                            -
+Rb-q1            0.2 /      0.2 yes         0.2 /      0.2 yes         0.2 /      0.2 yes                           -
+Sr-q2            0.6 /      0.5 yes         0.5 /      0.5 yes         0.6 /      0.5 yes                           -
+Y-q3             5.7 /      0.8 yes         5.9 /      0.6 yes        10.6 /      0.4 yes                           -
+Zr-q4            1.1 /      1.6 yes         1.1 /      1.6 yes         0.9 /      1.1 yes                           -
+Nb-q5            1.6 /      1.6 yes         1.1 /      1.2 yes         1.0 /      1.2 yes                           -
+Mo-q6            1.1 /      1.2 yes         0.9 /      1.0 yes         1.7 /      1.9 yes                           -
+Tc-q7            1.7 /      2.6 yes         1.4 /      2.1 yes         1.4 /      2.3 yes                           -
+Ru-q8            2.0 /      1.7 yes         1.4 /      1.3 yes         1.0 /      1.7 yes                           -
+Rh-q9            1.5 /      1.5 yes         1.4 /      1.5 yes         3.3 /      1.9 yes                           -
+Pd-q10           1.8 /      1.7 yes         1.2 /      1.3 yes         2.6 /      3.3 yes                           -
+Ag-q1            2.0 /      1.9 yes         2.0 /      1.7 yes         2.0 /      2.6 yes                           -
+Ag-q11           2.4 /      1.8 yes         1.5 /      1.5 yes         3.8 /      3.6 yes                           -
+Cd-q2            2.7 /      2.6 yes         2.7 /      2.6 yes         2.8 /      2.6 yes                           -
+Cd-q12           3.3 /      3.4 yes         3.0 /      3.3 yes         3.9 /      4.1 yes                           -
+In-q3            3.4 /      3.7 yes         3.0 /      2.9 yes         3.4 /      3.8 yes        80.3 /     21.9 no 
+In-q13           5.6 /      7.0 yes         3.8 /      4.8 yes         5.7 /      7.3 yes        87.8 /     24.2 no 
+Sn-q4            5.1 /      6.2 yes         3.3 /      1.6 yes         4.5 /      4.7 yes         4.5 /      0.6 yes
+Sn-q14          17.8 /     11.1 yes         3.4 /      4.3 yes         9.7 /     16.1 yes         8.3 /      0.3 yes
+Sb-q15          21.4 /     12.5 no          2.3 /      3.1 yes        13.6 /     22.9 no          3.8 /      1.2 yes
+Sb-q23          45.2 /     12.2 no         69.1 /      6.9 no        119.1 /     22.9 no         58.7 /      0.5 no 
+Te-q16          17.1 /     11.0 yes         2.3 /      2.6 yes        18.2 /     30.9 no          2.8 /      1.7 yes
+Te-q24          56.2 /     15.8 no         80.7 /      3.8 no        134.6 /     30.9 no         77.3 /      0.1 no 
+I-q17           15.3 /     11.2 yes         3.6 /      3.7 yes        23.5 /     40.2 no          3.8 /      2.7 yes
+I-q25           72.4 /     21.8 no         57.9 /     13.9 no        152.4 /     40.2 no         57.4 /      1.1 no 
+Xe-q18          12.1 /      9.0 yes         3.1 /      5.1 yes        28.2 /     51.1 no                            -
+Xe-q26          86.4 /     25.0 no        130.0 /      3.2 no        172.8 /     51.1 no                            -
+Cs-q1            1.0 /      0.9 yes         1.0 /      0.8 yes         1.0 /      1.0 yes                           -
+Ba-q2            2.7 /      2.4 yes         2.6 /      2.2 yes         2.9 /      3.1 yes                           -
+Ta-q5           20.3 /     30.2 no         17.2 /     22.8 no         20.6 /     25.4 no                            -
+W-q6            23.7 /     27.3 no         20.9 /     25.4 no         21.1 /     26.9 no                            -
+Re-q7           34.5 /     62.0 no         21.0 /     28.5 no         23.1 /     34.3 no                            -
+Os-q8           35.8 /     61.9 no         23.3 /     31.2 no         24.9 /     34.0 no                            -
+Ir-q9           29.9 /     42.7 no         25.7 /     34.7 no         30.0 /     42.0 no                            -
+Pt-q10          19.2 /     23.5 no         20.4 /     24.3 no         32.1 /     29.6 no                            -
+Au-q1           27.8 /     31.8 no         27.8 /     21.3 no         27.8 /     19.0 no                            -
+Au-q11          18.2 /     24.0 no         20.5 /     27.2 no         33.6 /     31.5 no                            -
+Hg-q2           40.9 /     32.3 no         32.5 /     32.3 no         41.5 /     34.3 no                            -
+Hg-q12          53.1 /     50.2 no         33.7 /     43.0 no         43.6 /     53.6 no                            -
+Tl-q3           49.5 /     54.8 no         35.8 /     44.9 no         49.4 /     51.4 no        143.6 /     47.4 no 
+Tl-q13         108.5 /    105.5 no         46.7 /     42.9 no         76.9 /     88.9 no        184.1 /     68.3 no 
+Pb-q4           38.4 /     31.1 no         38.4 /     42.4 no         50.6 /     61.0 no         34.1 /      4.2 yes
+Pb-q14         209.4 /    173.6 no         44.7 /     47.8 no         84.1 /    103.4 no        123.6 /     20.5 no 
+Bi-q15          57.4 /     73.7 no         48.9 /     51.7 no         80.2 /    124.6 no         92.6 /      8.9 no 
+Bi-q23         326.7 /    128.3 no        569.5 /     31.3 no        994.8 /    233.5 no        553.4 /      8.9 no 
+Po-q16         237.5 /    181.5 no         37.3 /     42.5 no        169.8 /    296.3 no         58.1 /      1.7 no 
+Po-q24         460.5 /    172.1 no        983.1 /     29.8 no       1081.4 /    296.3 no        971.1 /      8.7 no 
+At-q17         265.8 /    203.4 no         36.5 /     34.6 no        207.3 /    365.4 no         38.6 /      9.0 no 
+At-q25         604.7 /    233.0 no       1092.5 /     21.3 no       1180.0 /    365.4 no       1087.2 /      8.5 no 
+Rn-q18         166.0 /    112.0 no         58.0 /     22.7 no        241.5 /    441.4 no                            -
+Rn-q26         685.9 /    234.3 no       1250.7 /     21.2 no       1290.8 /    441.4 no                            -
+standard potentials, first fit (splittings only): level shifts and E_SO differences of the bound configurations within max(20 meV, 10 %) of all-electron for 46 of 67 (computed: 67); failing: Rb Sr Ag In Sn Cs Ba Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At
+standard potentials, final fit (splittings, level shifts, energies): level shifts and E_SO differences of the bound configurations within max(20 meV, 10 %) of all-electron for 59 of 67 (computed: 67); failing: Sn Re Os Ir Hg Pb Bi At
+further variants, first fit (splittings only): level shifts and E_SO differences of the bound configurations within max(20 meV, 10 %) of all-electron for 51 of 79 (computed: 79); failing: Kr-q26 Sb-q15 Sb-q23 Te-q24 I-q25 Xe-q26 Ta-q5 W-q6 Re-q7 Os-q8 Ir-q9 Pt-q10 Au-q1 Au-q11 Hg-q2 Hg-q12 Tl-q3 Tl-q13 Pb-q4 Pb-q14 Bi-q15 Bi-q23 Po-q16 Po-q24 At-q17 At-q25 Rn-q18 Rn-q26
+further variants, final fit (splittings, level shifts, energies): level shifts and E_SO differences of the bound configurations within max(20 meV, 10 %) of all-electron for 52 of 79 (computed: 79); failing: Kr-q26 Sb-q23 Te-q24 I-q25 Xe-q26 Ta-q5 W-q6 Re-q7 Os-q8 Ir-q9 Pt-q10 Au-q1 Au-q11 Hg-q2 Hg-q12 Tl-q3 Tl-q13 Pb-q4 Pb-q14 Bi-q15 Bi-q23 Po-q16 Po-q24 At-q17 At-q25 Rn-q18 Rn-q26

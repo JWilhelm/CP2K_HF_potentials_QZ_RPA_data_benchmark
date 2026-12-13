@@ -1,0 +1,274 @@
+    b10co          cj_LiF_v4                  FINAL
+    b10co          co16_BP                    FINAL
+    b10co          h07_ice_xi_hdiff           old: H:B(QZ-RPA-AE-DIFF)
+    b10co          p17co_AgBr                 FINAL
+    b10co          p17co_AgCl                 FINAL
+    b10co          p17co_Ar                   FINAL
+    b10co          p17co_Be2C                 FINAL
+    b10co          p17co_BeS                  old: Be:B(QZ-RPA-AE-b010)
+    b10co          p17co_Bi2Se3_k8            old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2)
+    b10co          p17co_Bi2Te3_k8            old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2)
+    b10co          p17co_BiI3                 old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2) I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          p17co_CaF2                 old: Ca:B(QZ-RPA) Ca:P(GTH-HF-REV-q10-rev2)
+    b10co          p17co_CaO                  old: Ca:B(QZ-RPA) Ca:P(GTH-HF-REV-q10-rev2)
+    b10co          p17co_CdTe                 old: Cd:B(QZ-RPA) Cd:P(GTH-HF-REV-q20-rev2)
+    b10co          p17co_CsI                  old: Cs:B(QZ-RPA) Cs:P(GTH-HF-REV-q9-rev2) I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          p17co_CuCl                 FINAL
+    b10co          p17co_CuI                  old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          p17co_GaAs                 FINAL
+    b10co          p17co_GaS                  FINAL
+    b10co          p17co_InP                  old: In:B(QZ-RPA) In:P(GTH-HF-REV-q21-rev2)
+    b10co          p17co_KBr                  FINAL
+    b10co          p17co_Kr                   FINAL
+    b10co          p17co_LiCl                 FINAL
+    b10co          p17co_LiH                  FINAL
+    b10co          p17co_NaCl                 FINAL
+    b10co          p17co_Ne                   FINAL
+    b10co          p17co_PbS                  FINAL
+    b10co          p17co_RbF                  FINAL
+    b10co          p17co_RbI                  old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          p17co_Si                   FINAL
+    b10co          p17co_SiC                  FINAL
+    b10co          p17co_SrO                  FINAL
+    b10co          p17co_TlBr                 FINAL
+    b10co          p17co_TlCl                 FINAL
+    b10co          p17co_Xe                   FINAL
+    b10co          p17co_ZnS                  FINAL
+    b10co          p17co_ZnSe                 FINAL
+    b10co          p17co_black_p              FINAL
+    b10co          p24co_AlAs                 old: Al:B(QZ-RPA) Al:P(GTH-HF-REV-q11-rev2)
+    b10co          p24co_AlP                  old: Al:B(QZ-RPA) Al:P(GTH-HF-REV-q11-rev2)
+    b10co          p24co_AlSb                 old: Al:B(QZ-RPA) Al:P(GTH-HF-REV-q11-rev2) Sb:B(QZ-RPA) Sb:P(GTH-HF-REV-q5-rev2)
+    b10co          p24co_Mg2Ge                FINAL
+    b10co          p24co_Mg2Si                FINAL
+    b10co          p24co_MgO                  FINAL
+    b10co          p24co_MgS                  FINAL
+    b10co          p24co_NaCl                 FINAL
+    b10co          p24co_NaF                  FINAL
+    b10co          r3co_AgBr                  FINAL
+    b10co          r3co_AlAs                  old: Al:B(QZ-RPA) Al:P(GTH-HF-REV-q11-rev2)
+    b10co          r3co_AlP                   old: Al:B(QZ-RPA) Al:P(GTH-HF-REV-q11-rev2)
+    b10co          r3co_AlSb                  old: Al:B(QZ-RPA) Al:P(GTH-HF-REV-q11-rev2) Sb:B(QZ-RPA) Sb:P(GTH-HF-REV-q5-rev2)
+    b10co          r3co_Ar                    FINAL
+    b10co          r3co_BeS                   FINAL
+    b10co          r3co_BeS_libe010           old: Be:B(QZ-RPA-AE-b010)
+    b10co          r3co_Bi2Se3                old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2)
+    b10co          r3co_Bi2Te3                old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2)
+    b10co          r3co_CaF2                  old: Ca:B(QZ-RPA) Ca:P(GTH-HF-REV-q10-rev2)
+    b10co          r3co_CaO                   old: Ca:B(QZ-RPA) Ca:P(GTH-HF-REV-q10-rev2)
+    b10co          r3co_CdTe                  old: Cd:B(QZ-RPA) Cd:P(GTH-HF-REV-q20-rev2)
+    b10co          r3co_CsI                   old: Cs:B(QZ-RPA) Cs:P(GTH-HF-REV-q9-rev2) I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3co_CuI                   old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3co_InP                   old: In:B(QZ-RPA) In:P(GTH-HF-REV-q21-rev2)
+    b10co          r3co_KBr                   FINAL
+    b10co          r3co_Kr                    FINAL
+    b10co          r3co_LiCl_libe010          FINAL
+    b10co          r3co_Mg2Si                 FINAL
+    b10co          r3co_MgS                   FINAL
+    b10co          r3co_NaCl                  FINAL
+    b10co          r3co_NaF                   FINAL
+    b10co          r3co_Ne                    FINAL
+    b10co          r3co_PbS                   FINAL
+    b10co          r3co_RbF                   FINAL
+    b10co          r3co_RbI                   old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3co_Si                    FINAL
+    b10co          r3co_SiC                   FINAL
+    b10co          r3co_SrO                   FINAL
+    b10co          r3co_TlCl                  FINAL
+    b10co          r3co_Xe                    FINAL
+    b10co          r3co_ZnS                   FINAL
+    b10co          r3co_ZnSe                  FINAL
+    b10co          r3co_c_BN                  FINAL
+    b10co          r3tz06_CsI                 old: Cs:B(TZ-RPA) Cs:P(GTH-HF-REV-q9-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz06_KBr                 old: Br:B(TZ-RPA) K:B(TZ-RPA)
+    b10co          r3tz06_NaCl                old: Cl:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz06_RbI                 old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Rb:B(TZ-RPA)
+    b10co          r3tz06_Si                  old: Si:B(TZ-RPA)
+    b10co          r3tz07_AlAs                old: Al:B(TZ-RPA) Al:P(GTH-HF-REV-q11-rev2) As:B(TZ-RPA)
+    b10co          r3tz07_AlP                 old: Al:B(TZ-RPA) Al:P(GTH-HF-REV-q11-rev2) P:B(TZ-RPA)
+    b10co          r3tz07_BiI3                old: Bi:B(TZ-RPA) Bi:P(GTH-HF-REV-q5-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz07_CaF2                old: Ca:B(TZ-RPA) Ca:P(GTH-HF-REV-q10-rev2) F:B(TZ-RPA)
+    b10co          r3tz07_CaO                 old: Ca:B(TZ-RPA) Ca:P(GTH-HF-REV-q10-rev2) O:B(TZ-RPA)
+    b10co          r3tz07_CsI                 old: Cs:B(TZ-RPA) Cs:P(GTH-HF-REV-q9-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz07_CuI                 old: Cu:B(TZ-RPA) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz07_KBr                 old: Br:B(TZ-RPA) K:B(TZ-RPA)
+    b10co          r3tz07_LiCl                old: Cl:B(TZ-RPA) Li:B(TZ-RPA-AE)
+    b10co          r3tz07_MgS                 old: Mg:B(TZ-RPA) S:B(TZ-RPA)
+    b10co          r3tz07_NaCl                old: Cl:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz07_NaF                 old: F:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz07_PbI2                old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Pb:B(TZ-RPA)
+    b10co          r3tz07_PbS                 old: Pb:B(TZ-RPA) S:B(TZ-RPA)
+    b10co          r3tz07_RbF                 old: F:B(TZ-RPA) Rb:B(TZ-RPA)
+    b10co          r3tz07_RbI                 old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Rb:B(TZ-RPA)
+    b10co          r3tz07_Si                  old: Si:B(TZ-RPA)
+    b10co          r3tz07_SiC                 old: C:B(TZ-RPA) Si:B(TZ-RPA)
+    b10co          r3tz07_SrO                 old: O:B(TZ-RPA) Sr:B(TZ-RPA)
+    b10co          r3tz07_TlCl                old: Cl:B(TZ-RPA) Tl:B(TZ-RPA)
+    b10co          r3tz07_ZnS                 old: S:B(TZ-RPA) Zn:B(TZ-RPA)
+    b10co          r3tz08_AlAs                old: Al:B(TZ-RPA) Al:P(GTH-HF-REV-q11-rev2) As:B(TZ-RPA)
+    b10co          r3tz08_AlP                 old: Al:B(TZ-RPA) Al:P(GTH-HF-REV-q11-rev2) P:B(TZ-RPA)
+    b10co          r3tz08_BiI3                old: Bi:B(TZ-RPA) Bi:P(GTH-HF-REV-q5-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz08_CaF2                old: Ca:B(TZ-RPA) Ca:P(GTH-HF-REV-q10-rev2) F:B(TZ-RPA)
+    b10co          r3tz08_CaO                 old: Ca:B(TZ-RPA) Ca:P(GTH-HF-REV-q10-rev2) O:B(TZ-RPA)
+    b10co          r3tz08_CsI                 old: Cs:B(TZ-RPA) Cs:P(GTH-HF-REV-q9-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz08_CuI                 old: Cu:B(TZ-RPA) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz08_KBr                 old: Br:B(TZ-RPA) K:B(TZ-RPA)
+    b10co          r3tz08_LiCl                old: Cl:B(TZ-RPA) Li:B(TZ-RPA-AE)
+    b10co          r3tz08_MgS                 old: Mg:B(TZ-RPA) S:B(TZ-RPA)
+    b10co          r3tz08_NaCl                old: Cl:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz08_NaF                 old: F:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz08_PbI2                old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Pb:B(TZ-RPA)
+    b10co          r3tz08_PbS                 old: Pb:B(TZ-RPA) S:B(TZ-RPA)
+    b10co          r3tz08_RbF                 old: F:B(TZ-RPA) Rb:B(TZ-RPA)
+    b10co          r3tz08_RbI                 old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Rb:B(TZ-RPA)
+    b10co          r3tz08_Si                  old: Si:B(TZ-RPA)
+    b10co          r3tz08_SiC                 old: C:B(TZ-RPA) Si:B(TZ-RPA)
+    b10co          r3tz08_SrO                 old: O:B(TZ-RPA) Sr:B(TZ-RPA)
+    b10co          r3tz08_TlCl                old: Cl:B(TZ-RPA) Tl:B(TZ-RPA)
+    b10co          r3tz08_ZnS                 old: S:B(TZ-RPA) Zn:B(TZ-RPA)
+    b10co          r3tz_AlAs                  old: Al:B(TZ-RPA) Al:P(GTH-HF-REV-q11-rev2) As:B(TZ-RPA)
+    b10co          r3tz_AlP                   old: Al:B(TZ-RPA) Al:P(GTH-HF-REV-q11-rev2) P:B(TZ-RPA)
+    b10co          r3tz_Ar                    old: Ar:B(TZ-RPA)
+    b10co          r3tz_BeS                   old: Be:B(TZ-RPA-AE) S:B(TZ-RPA)
+    b10co          r3tz_BiI3                  old: Bi:B(TZ-RPA) Bi:P(GTH-HF-REV-q5-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz_C                     old: C:B(TZ-RPA)
+    b10co          r3tz_CaF2                  old: Ca:B(TZ-RPA) Ca:P(GTH-HF-REV-q10-rev2) F:B(TZ-RPA)
+    b10co          r3tz_CaO                   old: Ca:B(TZ-RPA) Ca:P(GTH-HF-REV-q10-rev2) O:B(TZ-RPA)
+    b10co          r3tz_CsI                   old: Cs:B(TZ-RPA) Cs:P(GTH-HF-REV-q9-rev2) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz_CuI                   old: Cu:B(TZ-RPA) I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2)
+    b10co          r3tz_KBr                   old: Br:B(TZ-RPA) K:B(TZ-RPA)
+    b10co          r3tz_Kr                    old: Kr:B(TZ-RPA)
+    b10co          r3tz_LiCl                  old: Cl:B(TZ-RPA) Li:B(TZ-RPA-AE)
+    b10co          r3tz_MgS                   old: Mg:B(TZ-RPA) S:B(TZ-RPA)
+    b10co          r3tz_NaCl                  old: Cl:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz_NaF                   old: F:B(TZ-RPA) Na:B(TZ-RPA)
+    b10co          r3tz_Ne                    old: Ne:B(TZ-RPA)
+    b10co          r3tz_PbI2                  old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Pb:B(TZ-RPA)
+    b10co          r3tz_PbS                   old: Pb:B(TZ-RPA) S:B(TZ-RPA)
+    b10co          r3tz_RbF                   old: F:B(TZ-RPA) Rb:B(TZ-RPA)
+    b10co          r3tz_RbI                   old: I:B(TZ-RPA) I:P(GTH-HF-REV-q7-rev2) Rb:B(TZ-RPA)
+    b10co          r3tz_Si                    old: Si:B(TZ-RPA)
+    b10co          r3tz_SiC                   old: C:B(TZ-RPA) Si:B(TZ-RPA)
+    b10co          r3tz_SrO                   old: O:B(TZ-RPA) Sr:B(TZ-RPA)
+    b10co          r3tz_TlCl                  old: Cl:B(TZ-RPA) Tl:B(TZ-RPA)
+    b10co          r3tz_Xe                    old: Xe:B(TZ-RPA)
+    b10co          r3tz_ZnS                   old: S:B(TZ-RPA) Zn:B(TZ-RPA)
+    b10co          r3tz_c_BN                  old: B:B(TZ-RPA) N:B(TZ-RPA)
+    b10co          s4n_c_BN                   FINAL
+    b10co_otus     cj_Be2C                    FINAL
+    b10co_otus     cj_SrTiO3                  FINAL
+    b10co_otus     co16_LiH                   FINAL
+    b10co_otus     co16_PbO_s1                FINAL
+    b10co_otus     co16_RuS2                  FINAL
+    b10co_otus     co17_PbI2                  old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2 inline)
+    b10co_otus     co17_PtS2                  FINAL
+    b10co_otus     co17_SnS2                  old: Sn:B(QZ-RPA) Sn:P(GTH-HF-REV-q22-rev2)
+    b10co_otus     co17_SnSe2                 old: Sn:B(QZ-RPA) Sn:P(GTH-HF-REV-q22-rev2)
+    b10co_otus     co17_ZrSe2                 FINAL
+    b10co_otus     co17_h_bn                  FINAL
+    b10co_otus     h06_MoSe2                  FINAL
+    b10co_otus     o18co_BaZrO3               FINAL
+    b10co_otus     o18co_Be2C                 FINAL
+    b10co_otus     o18co_CO2                  FINAL
+    b10co_otus     o18co_GaSe                 FINAL
+    b10co_otus     o18co_InSe                 old: In:B(QZ-RPA) In:P(GTH-HF-REV-q21-rev2 inline)
+    b10co_otus     o18co_MgOH2_brucite        old: H:B(QZ-RPA-AE-DIFF)
+    b10co_otus     o18co_MoS2                 FINAL
+    b10co_otus     o18co_MoTe2                FINAL
+    b10co_otus     o18co_WS2                  FINAL
+    b10co_otus     o18co_WSe2                 FINAL
+    b10co_otus     o18co_XeF2                 FINAL
+    b10co_otus     o18co_alpha_quartz         FINAL
+    b10co_otus     o18co_ice_xi               FINAL
+    b10co_otus     p17co_BaHfO3               FINAL
+    b10co_otus     p17co_KTaO3                old: Ta:B(QZ-RPA) Ta:P(GTH-HF-REV-q13-rev2)
+    b10co_otus     r3co_AgCl                  FINAL
+    b10co_otus     r3co_CuCl                  FINAL
+    b10co_otus     r3co_GaAs                  FINAL
+    b10co_otus     r3co_Mg2Ge                 FINAL
+    b10co_otus     r3co_TlBr                  FINAL
+    old_rare_gas_3 co_pbed3_Ar                old: Ar:B(QZ-RPA) Ar:P(GTH-HF-REV-q8)
+    old_rare_gas_3 co_pbed3_Kr                old: Kr:B(QZ-RPA) Kr:P(GTH-HF-REV-q8)
+    old_rare_gas_3 co_pbed3_Xe                old: Xe:B(QZ-RPA) Xe:P(GTH-HF-REV-q8)
+    old_rare_gas_3 co_r2scan_Ar               old: Ar:B(QZ-RPA) Ar:P(GTH-HF-REV-q8)
+    old_rare_gas_3 co_r2scan_Kr               old: Kr:B(QZ-RPA) Kr:P(GTH-HF-REV-q8)
+    old_rare_gas_3 co_r2scan_Xe               old: Xe:B(QZ-RPA) Xe:P(GTH-HF-REV-q8)
+    old_rare_gas_4 co_pbed3_Ar                old: Ar:B(QZ-RPA) Ar:P(GTH-HF-REV-q8)
+    old_rare_gas_4 co_pbed3_Kr                old: Kr:B(QZ-RPA) Kr:P(GTH-HF-REV-q8)
+    old_rare_gas_4 co_pbed3_Xe                old: Xe:B(QZ-RPA) Xe:P(GTH-HF-REV-q8)
+    old_rare_gas_4 co_r2scan_Ar               old: Ar:B(QZ-RPA) Ar:P(GTH-HF-REV-q8)
+    old_rare_gas_4 co_r2scan_Kr               old: Kr:B(QZ-RPA) Kr:P(GTH-HF-REV-q8)
+    old_rare_gas_4 co_r2scan_Xe               old: Xe:B(QZ-RPA) Xe:P(GTH-HF-REV-q8)
+SOC 0230_rpa_soc_h soc_AgCl                   old: Ag:P(GTH-HF-REV-q19-SOC) Cl:P(GTH-HF-REV-q7-SOC)
+SOC 0230_rpa_soc_h soc_Ar                     old: Ar:P(GTH-HF-REV-q8-SOC)
+SOC 0230_rpa_soc_h soc_Bi2Se3                 old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2-SOC) Se:P(GTH-HF-REV-q6-SOC)
+SOC 0230_rpa_soc_h soc_Bi2Te3                 old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2-SOC) Te:P(GTH-HF-REV-q6-SOC)
+SOC 0230_rpa_soc_h soc_BiI3                   old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2-SOC) I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2-SOC)
+SOC 0230_rpa_soc_h soc_PbI2                   old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2-SOC) Pb:P(GTH-HF-REV-q22-SOC)
+SOC 0230_rpa_soc_h soc_PbO_litharge           old: Pb:P(GTH-HF-REV-q22-SOC)
+SOC 0230_rpa_soc_h soc_PtS2                   old: Pt:P(GTH-HF-REV-q18-SOC) S:P(GTH-HF-REV-q6-SOC)
+SOC 0230_rpa_soc_h soc_SnS2                   old: S:P(GTH-HF-REV-q6-SOC) Sn:B(QZ-RPA) Sn:P(GTH-HF-REV-q22-rev2-SOC)
+SOC 0230_rpa_soc_h soc_Xe                     old: Xe:P(GTH-HF-REV-q8-SOC)
+SOC 0230_rpa_soc_h soc_dec_PtS2               old: Pt:B(QZ-RPA) Pt:P(GTH-HF-REV-q18-SOC) S:B(QZ-RPA) S:P(GTH-HF-REV-q6-SOC)
+    0238_decontrac dO_PbO_litharge            old: O:B(QZ-RPA)
+    0238_decontrac dPb_PbO_litharge           FINAL
+    0238_decontrac dec_AgCl                   old: Ag:B(QZ-RPA)
+    0238_decontrac dec_BiI3                   old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2 inline) I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2 inline)
+    0238_decontrac dec_PbI2                   old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2 inline)
+    0238_decontrac dec_PbO_litharge           old: O:B(QZ-RPA)
+    0238_decontrac dec_SnS2                   old: S:B(QZ-RPA) Sn:B(QZ-RPA) Sn:P(GTH-HF-REV-q22-rev2 inline)
+    0238_decontrac dec_XeF2                   old: F:B(QZ-RPA) Xe:B(QZ-RPA)
+    0242_rerun_new g242_AlAs                  FINAL
+    0242_rerun_new g242_AlP                   FINAL
+    0242_rerun_new g242_AlSb                  FINAL
+    0242_rerun_new g242_Bi2Se3_k8             FINAL
+    0242_rerun_new g242_Bi2Te3_k8             FINAL
+    0242_rerun_new g242_BiI3                  old: I:B(QZ-RPA) I:P(GTH-HF-q7)
+    0242_rerun_new g242_CaF2                  old: Ca:B(QZ-RPA) Ca:P(GTH-HF-q10)
+    0242_rerun_new g242_CaO                   old: Ca:B(QZ-RPA) Ca:P(GTH-HF-q10)
+    0242_rerun_new g242_CdTe                  old: Cd:B(QZ-RPA) Cd:P(GTH-HF-q20)
+    0242_rerun_new g242_CsI                   old: Cs:B(QZ-RPA) Cs:P(GTH-HF-q9) I:B(QZ-RPA) I:P(GTH-HF-q7)
+    0242_rerun_new g242_CuI                   old: I:B(QZ-RPA) I:P(GTH-HF-q7)
+    0242_rerun_new g242_InP                   FINAL
+    0242_rerun_new g242_PbI2                  old: I:B(QZ-RPA) I:P(GTH-HF-q7)
+    0242_rerun_new g242_RbI                   old: I:B(QZ-RPA) I:P(GTH-HF-q7)
+    0242_rerun_new g242b_SnS2                 old: Sn:B(QZ-RPA) Sn:P(GTH-HF-q22 inline)
+    0242_rerun_new g242b_SnSe2                old: Sn:B(QZ-RPA) Sn:P(GTH-HF-q22 inline)
+    0242_rerun_new h242_BiI3                  FINAL
+    0242_rerun_new h242_CaF2                  FINAL
+    0242_rerun_new h242_CaO                   FINAL
+    0242_rerun_new h242_CdTe                  FINAL
+    0242_rerun_new h242_CsI                   FINAL
+    0242_rerun_new h242_CuI                   FINAL
+    0242_rerun_new h242_PbI2                  FINAL
+    0242_rerun_new h242_RbI                   FINAL
+    0242_rerun_new h242_SnS2                  FINAL
+    0242_rerun_new h242_SnSe2                 FINAL
+    0242_rerun_new q14_PbI2                   FINAL
+    0242_rerun_new q14_PbS                    FINAL
+    0242_rerun_new xbH_CaF2                   old: Ca:P(GTH-HF-q10)
+    0242_rerun_new xbH_CaO                    old: Ca:P(GTH-HF-q10)
+    0242_rerun_new xbH_CdTe                   old: Cd:P(GTH-HF-q20)
+    0242_rerun_new xpH_CaF2                   old: Ca:B(QZ-RPA)
+    0242_rerun_new xpH_CaO                    old: Ca:B(QZ-RPA)
+    0242_rerun_new xpH_CdTe                   old: Cd:B(QZ-RPA)
+SOC 0245_rpa_soc_f socfit_AgCl                FINAL
+SOC 0245_rpa_soc_f socfit_Ar                  FINAL
+SOC 0245_rpa_soc_f socfit_Bi2Se3              old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2-SOC)
+SOC 0245_rpa_soc_f socfit_Bi2Te3              old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2-SOC)
+SOC 0245_rpa_soc_f socfit_BiI3                old: Bi:B(QZ-RPA) Bi:P(GTH-HF-REV-q5-rev2-SOC) I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2-SOC)
+SOC 0245_rpa_soc_f socfit_PbI2                old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2-SOC)
+SOC 0245_rpa_soc_f socfit_PbO_litharge        FINAL
+SOC 0245_rpa_soc_f socfit_PtS2                FINAL
+SOC 0245_rpa_soc_f socfit_SnS2                old: Sn:B(QZ-RPA) Sn:P(GTH-HF-REV-q22-rev2-SOC)
+SOC 0245_rpa_soc_f socfit_Xe                  FINAL
+SOC 0245_rpa_soc_f socfit_dec_PtS2            old: Pt:B(QZ-RPA) S:B(QZ-RPA)
+SOC 0247_soc_twins soc_dec_AgCl               old: Ag:B(QZ-RPA)
+SOC 0247_soc_twins soc_dec_PbI2               old: I:B(QZ-RPA) I:P(GTH-HF-REV-q7-rev2-SOC)
+SOC 0247_soc_twins soc_g242_CaF2              old: Ca:B(QZ-RPA) Ca:P(GTH-HF-q10-SOC)
+SOC 0247_soc_twins soc_g242_CaO               old: Ca:B(QZ-RPA) Ca:P(GTH-HF-q10-SOC)
+SOC 0247_soc_twins soc_h242_CaF2              FINAL
+SOC 0247_soc_twins soc_h242_CdTe              FINAL
+SOC 0247_soc_twins soc_h242_CsI               FINAL
+SOC 0247_soc_twins soc_o18co_XeF2             FINAL
+SOC 0247_soc_twins soc_q14_PbI2               FINAL

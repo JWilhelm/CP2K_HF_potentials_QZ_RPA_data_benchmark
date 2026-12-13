@@ -1,0 +1,4238 @@
+{
+ "rows": [
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-SC",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    6,
+    6,
+    6
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-SC/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 4.711152456366917e-05,
+   "valence": {
+    "rms": 11.284307252170935,
+    "max": 68.97779951424887,
+    "bottom_ev": -5.0,
+    "nstates": 831
+   },
+   "occ15": {
+    "rms": 14.339379956963251,
+    "max": 68.97779951424887,
+    "bottom_ev": -15.0,
+    "nstates": 864
+   },
+   "occ20": {
+    "rms": 14.339379956963251,
+    "max": 68.97779951424887,
+    "bottom_ev": -20.0,
+    "nstates": 864
+   },
+   "cond2": {
+    "rms": 15.993079385939101,
+    "max": 67.04917846738567,
+    "complete": true,
+    "nstates": 310,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 38.81770159788554,
+    "max": 184.99512234033944,
+    "complete": true,
+    "nstates": 380,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 49.2096554576384,
+    "max": 184.99512234033944,
+    "complete": true,
+    "nstates": 575,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.482061206736919
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-FCC",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-FCC/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 4.5713685745664904e-05,
+   "valence": {
+    "rms": 7.626538316587585,
+    "max": 17.46228809884265,
+    "bottom_ev": -5.0,
+    "nstates": 473
+   },
+   "occ15": {
+    "rms": 10.19547779323926,
+    "max": 47.922862338253935,
+    "bottom_ev": -15.0,
+    "nstates": 500
+   },
+   "occ20": {
+    "rms": 10.19547779323926,
+    "max": 47.922862338253935,
+    "bottom_ev": -20.0,
+    "nstates": 500
+   },
+   "cond2": {
+    "rms": 9.314875827954172,
+    "max": 35.69580567448227,
+    "complete": true,
+    "nstates": 190,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 11.665585774389134,
+    "max": 35.69580567448227,
+    "complete": true,
+    "nstates": 214,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 22.006534710339622,
+    "max": 56.85196012292515,
+    "complete": true,
+    "nstates": 274,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.873360940954228
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-BCC",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    6,
+    6,
+    6
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-BCC/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 4.472775928905126e-05,
+   "valence": {
+    "rms": 7.286634584557986,
+    "max": 37.06880096748577,
+    "bottom_ev": -5.0,
+    "nstates": 803
+   },
+   "occ15": {
+    "rms": 8.903054881826089,
+    "max": 45.570110480332104,
+    "bottom_ev": -15.0,
+    "nstates": 864
+   },
+   "occ20": {
+    "rms": 8.903054881826089,
+    "max": 45.570110480332104,
+    "bottom_ev": -20.0,
+    "nstates": 864
+   },
+   "cond2": {
+    "rms": 3.6203336365781666,
+    "max": 15.827872675334476,
+    "complete": true,
+    "nstates": 301,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 13.749158246140949,
+    "max": 86.89250200229282,
+    "complete": true,
+    "nstates": 399,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 31.795756300260624,
+    "max": 129.15387749553986,
+    "complete": true,
+    "nstates": 481,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -9.184114971883409
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-Diamond",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-Diamond/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 4.949644786755965e-05,
+   "valence": {
+    "rms": 26.6127688343873,
+    "max": 85.4667529522084,
+    "bottom_ev": -5.0,
+    "nstates": 497
+   },
+   "occ15": {
+    "rms": 32.2763048972795,
+    "max": 111.68225923214425,
+    "bottom_ev": -15.0,
+    "nstates": 512
+   },
+   "occ20": {
+    "rms": 32.2763048972795,
+    "max": 111.68225923214425,
+    "bottom_ev": -20.0,
+    "nstates": 512
+   },
+   "cond2": {
+    "rms": 18.482656019579892,
+    "max": 32.00078723431865,
+    "complete": true,
+    "nstates": 183,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 41.206738249431986,
+    "max": 150.11834624527688,
+    "complete": true,
+    "nstates": 241,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 71.4443696928838,
+    "max": 313.69105245989994,
+    "complete": true,
+    "nstates": 345,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -6.842847299278602
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-X2O/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 2.8654148502615766e-05,
+   "valence": {
+    "rms": 11.137990723912262,
+    "max": 25.83856715257582,
+    "bottom_ev": -5.0,
+    "nstates": 448
+   },
+   "occ15": {
+    "rms": 39.5837005300053,
+    "max": 71.98436717727397,
+    "bottom_ev": -21.26869160372668,
+    "nstates": 704
+   },
+   "occ20": {
+    "rms": 39.5837005300053,
+    "max": 71.98436717727397,
+    "bottom_ev": -21.26869160372668,
+    "nstates": 704
+   },
+   "cond2": {
+    "rms": 3.438099577875674,
+    "max": 12.445037970902462,
+    "complete": true,
+    "nstates": 207,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 39.383286045150214,
+    "max": 346.41343586952365,
+    "complete": true,
+    "nstates": 254,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 100.24136760021426,
+    "max": 1104.4849002860726,
+    "complete": true,
+    "nstates": 415,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.26869160372668
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-XO/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 2.4432118120433562e-05,
+   "valence": {
+    "rms": 3.893829026508088,
+    "max": 21.264597706014854,
+    "bottom_ev": -5.0,
+    "nstates": 378
+   },
+   "occ15": {
+    "rms": 14.595317724965144,
+    "max": 27.770085468453942,
+    "bottom_ev": -21.94924837373884,
+    "nstates": 875
+   },
+   "occ20": {
+    "rms": 14.595317724965144,
+    "max": 27.770085468453942,
+    "bottom_ev": -21.94924837373884,
+    "nstates": 875
+   },
+   "cond2": {
+    "rms": 7.246157720284851,
+    "max": 76.25244571418399,
+    "complete": true,
+    "nstates": 251,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 8.168893267315012,
+    "max": 76.25244571418399,
+    "complete": true,
+    "nstates": 265,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 12.723338219336272,
+    "max": 76.25244571418399,
+    "complete": true,
+    "nstates": 375,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.94924837373884
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O3",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 10,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-X2O3/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 4.988475328737279e-06,
+   "valence": {
+    "rms": 12.835143203628116,
+    "max": 27.77298719178045,
+    "bottom_ev": -5.0,
+    "nstates": 487
+   },
+   "occ15": {
+    "rms": 15.7712124590755,
+    "max": 29.301869563927774,
+    "bottom_ev": -21.139437519058237,
+    "nstates": 918
+   },
+   "occ20": {
+    "rms": 15.7712124590755,
+    "max": 29.301869563927774,
+    "bottom_ev": -21.139437519058237,
+    "nstates": 918
+   },
+   "cond2": {
+    "rms": 5.861294484923643,
+    "max": 23.21554477010146,
+    "complete": true,
+    "nstates": 170,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 23.3346858944365,
+    "max": 366.51434769703076,
+    "complete": true,
+    "nstates": 272,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 52.70808268677062,
+    "max": 366.51434769703076,
+    "complete": true,
+    "nstates": 372,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.139437519058237
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO2",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-XO2/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 2.3028556101177767e-06,
+   "valence": {
+    "rms": 13.438124306311531,
+    "max": 27.94497907066429,
+    "bottom_ev": -5.0,
+    "nstates": 354
+   },
+   "occ15": {
+    "rms": 11.99935839914157,
+    "max": 27.94497907066429,
+    "bottom_ev": -21.08691954360348,
+    "nstates": 640
+   },
+   "occ20": {
+    "rms": 11.99935839914157,
+    "max": 27.94497907066429,
+    "bottom_ev": -21.08691954360348,
+    "nstates": 640
+   },
+   "cond2": {
+    "rms": 14.466037064970923,
+    "max": 21.41117811769533,
+    "complete": true,
+    "nstates": 147,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 14.274197661986808,
+    "max": 21.41117811769533,
+    "complete": true,
+    "nstates": 192,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 33.95628385913022,
+    "max": 311.35915904344637,
+    "complete": true,
+    "nstates": 207,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.08691954360348
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O5",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 14,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-X2O5/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 6.023584892456605e-06,
+   "valence": {
+    "rms": 9.33906938406103,
+    "max": 32.0029221645548,
+    "bottom_ev": -5.0,
+    "nstates": 711
+   },
+   "occ15": {
+    "rms": 9.945265471087477,
+    "max": 32.0029221645548,
+    "bottom_ev": -21.64829044185821,
+    "nstates": 1242
+   },
+   "occ20": {
+    "rms": 9.945265471087477,
+    "max": 32.0029221645548,
+    "bottom_ev": -21.64829044185821,
+    "nstates": 1242
+   },
+   "cond2": {
+    "rms": 5.220321139617951,
+    "max": 11.271796819038116,
+    "complete": true,
+    "nstates": 378,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 5.220321139617951,
+    "max": 11.271796819038116,
+    "complete": true,
+    "nstates": 378,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 40.40242535932012,
+    "max": 535.679822444246,
+    "complete": true,
+    "nstates": 513,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.64829044185821
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO3",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/acwf-XO3/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 1.4076356554981504e-05,
+   "valence": {
+    "rms": 31.841519799518576,
+    "max": 56.87149885907683,
+    "bottom_ev": -5.0,
+    "nstates": 448
+   },
+   "occ15": {
+    "rms": 34.3321572927244,
+    "max": 60.71578207120254,
+    "bottom_ev": -19.135318922041222,
+    "nstates": 832
+   },
+   "occ20": {
+    "rms": 34.3321572927244,
+    "max": 60.71578207120254,
+    "bottom_ev": -20.0,
+    "nstates": 832
+   },
+   "cond2": {
+    "rms": 25.41982024950423,
+    "max": 59.33344140259011,
+    "complete": true,
+    "nstates": 172,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 36.41405667689265,
+    "max": 59.33344140259011,
+    "complete": true,
+    "nstates": 248,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 50.81474101802256,
+    "max": 527.9923099129071,
+    "complete": true,
+    "nstates": 263,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -19.135318922041222
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Fe",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/exp-Fe/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 4.323006007187577e-05,
+   "valence": {
+    "rms": 19.16441284273565,
+    "max": 46.93300783878129,
+    "bottom_ev": -5.0,
+    "nstates": 481
+   },
+   "occ15": {
+    "rms": 22.12184556948052,
+    "max": 71.70643768395912,
+    "bottom_ev": -15.0,
+    "nstates": 500
+   },
+   "occ20": {
+    "rms": 22.12184556948052,
+    "max": 71.70643768395912,
+    "bottom_ev": -20.0,
+    "nstates": 500
+   },
+   "cond2": {
+    "rms": 3.809143139957537,
+    "max": 6.883065560797874,
+    "complete": true,
+    "nstates": 180,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 17.052201311193574,
+    "max": 35.57335112876814,
+    "complete": true,
+    "nstates": 236,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 53.74220827960541,
+    "max": 252.76578915530655,
+    "complete": true,
+    "nstates": 302,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.289676705977785
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-FeO",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/exp-FeO/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 2.4311460377688186e-05,
+   "valence": {
+    "rms": 3.90937707210138,
+    "max": 9.90388224514227,
+    "bottom_ev": -5.0,
+    "nstates": 229
+   },
+   "occ15": {
+    "rms": 5.432566955181555,
+    "max": 14.827328857418998,
+    "bottom_ev": -20.43411838756223,
+    "nstates": 448
+   },
+   "occ20": {
+    "rms": 5.432566955181555,
+    "max": 14.827328857418998,
+    "bottom_ev": -20.43411838756223,
+    "nstates": 448
+   },
+   "cond2": {
+    "rms": 7.913414896895343,
+    "max": 67.87911167234029,
+    "complete": true,
+    "nstates": 129,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 7.620916569687539,
+    "max": 67.87911167234029,
+    "complete": true,
+    "nstates": 147,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 13.325486959112773,
+    "max": 67.87911167234029,
+    "complete": true,
+    "nstates": 235,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.43411838756223
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-FeAl",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/exp-FeAl/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 1.2997403179682327e-08,
+   "valence": {
+    "rms": 7.868832990830868,
+    "max": 17.60285592327726,
+    "bottom_ev": -5.0,
+    "nstates": 594
+   },
+   "occ15": {
+    "rms": 10.607857904000312,
+    "max": 23.82181213948087,
+    "bottom_ev": -51.83061583818318,
+    "nstates": 699
+   },
+   "occ20": {
+    "rms": 10.607857904000312,
+    "max": 23.82181213948087,
+    "bottom_ev": -51.83061583818318,
+    "nstates": 699
+   },
+   "cond2": {
+    "rms": 2.085554002963859,
+    "max": 8.102903700192954,
+    "complete": true,
+    "nstates": 153,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 6.518299670731329,
+    "max": 17.23059023336937,
+    "complete": true,
+    "nstates": 259,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 30.71645079504219,
+    "max": 125.59846141563646,
+    "complete": true,
+    "nstates": 548,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -51.83061583818318
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-FeS2",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 12,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/exp-FeS2/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 9.176694122005794e-06,
+   "valence": {
+    "rms": 18.52045508554494,
+    "max": 37.690708892279545,
+    "bottom_ev": -5.0,
+    "nstates": 682
+   },
+   "occ15": {
+    "rms": 23.270613549625015,
+    "max": 37.690708892279545,
+    "bottom_ev": -16.816364586158123,
+    "nstates": 1080
+   },
+   "occ20": {
+    "rms": 23.270613549625015,
+    "max": 37.690708892279545,
+    "bottom_ev": -20.0,
+    "nstates": 1080
+   },
+   "cond2": {
+    "rms": 1.6018822042281688,
+    "max": 4.854481244450426,
+    "complete": true,
+    "nstates": 178,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.3079362626582403,
+    "max": 11.845458215987037,
+    "complete": true,
+    "nstates": 324,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 49.45920409612207,
+    "max": 100.0834562048798,
+    "complete": true,
+    "nstates": 757,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -16.816364586158123
+  },
+  {
+   "element": "Fe",
+   "q": 16,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-FeF2",
+   "variant": "datapr:aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "basis": "aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 6,
+   "nk": [
+    3,
+    3,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Fe_q16/exp-FeF2/datapr_aug_aug-SZV-MOLOPT-GTH-q16-tier-2",
+   "status": "OK",
+   "min_overlap": 5.494245931040065e-05,
+   "valence": {
+    "rms": 37.04921739997458,
+    "max": 137.72978957367064,
+    "bottom_ev": -5.0,
+    "nstates": 233
+   },
+   "occ15": {
+    "rms": 96.72870793305974,
+    "max": 140.021511892507,
+    "bottom_ev": -25.00481493530083,
+    "nstates": 792
+   },
+   "occ20": {
+    "rms": 96.72870793305974,
+    "max": 140.021511892507,
+    "bottom_ev": -25.00481493530083,
+    "nstates": 792
+   },
+   "cond2": {
+    "rms": 4.134156947797417,
+    "max": 14.873354433042607,
+    "complete": true,
+    "nstates": 144,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 54.60026260056002,
+    "max": 180.5014311048527,
+    "complete": true,
+    "nstates": 163,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 186.4342997187374,
+    "max": 475.6890833700105,
+    "complete": true,
+    "nstates": 294,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -25.00481493530083
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-SC",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    6,
+    6,
+    6
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-SC/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 5.701126719017639e-08,
+   "valence": {
+    "rms": 2.7368147031670325,
+    "max": 6.90308971543363,
+    "bottom_ev": -5.0,
+    "nstates": 1047
+   },
+   "occ15": {
+    "rms": 2.7309517071904783,
+    "max": 6.90308971543363,
+    "bottom_ev": -15.0,
+    "nstates": 1080
+   },
+   "occ20": {
+    "rms": 2.7309517071904783,
+    "max": 6.90308971543363,
+    "bottom_ev": -20.0,
+    "nstates": 1080
+   },
+   "cond2": {
+    "rms": 3.458301907250036,
+    "max": 9.448734797331326,
+    "complete": true,
+    "nstates": 132,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.990798927502917,
+    "max": 14.119680726393469,
+    "complete": true,
+    "nstates": 227,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 9.523735497506264,
+    "max": 24.208938484042264,
+    "complete": true,
+    "nstates": 395,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -7.9038192490096755
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-SC",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    6,
+    6,
+    6
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-SC/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 4.567766271319098e-08,
+   "valence": {
+    "rms": 5.019300830000445,
+    "max": 13.561113569999783,
+    "bottom_ev": -5.0,
+    "nstates": 1047
+   },
+   "occ15": {
+    "rms": 5.236106469103379,
+    "max": 13.561113569999783,
+    "bottom_ev": -15.0,
+    "nstates": 1080
+   },
+   "occ20": {
+    "rms": 5.236106469103379,
+    "max": 13.561113569999783,
+    "bottom_ev": -20.0,
+    "nstates": 1080
+   },
+   "cond2": {
+    "rms": 4.464294418692843,
+    "max": 10.786721844626257,
+    "complete": true,
+    "nstates": 132,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.174543018253238,
+    "max": 10.786721844626257,
+    "complete": true,
+    "nstates": 227,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 5.9732145049843055,
+    "max": 11.10178705692455,
+    "complete": true,
+    "nstates": 395,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -7.9038192490096755
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-FCC",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-FCC/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 8.941129787154538e-08,
+   "valence": {
+    "rms": 3.3362420969310858,
+    "max": 6.44547968170972,
+    "bottom_ev": -5.0,
+    "nstates": 598
+   },
+   "occ15": {
+    "rms": 3.5473184309998977,
+    "max": 7.151520212416607,
+    "bottom_ev": -15.0,
+    "nstates": 625
+   },
+   "occ20": {
+    "rms": 3.5473184309998977,
+    "max": 7.151520212416607,
+    "bottom_ev": -20.0,
+    "nstates": 625
+   },
+   "cond2": {
+    "rms": 1.2454700224656603,
+    "max": 3.8803710080657083,
+    "complete": true,
+    "nstates": 65,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.301378046100214,
+    "max": 3.9735539103862294,
+    "complete": true,
+    "nstates": 125,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.7604771378974196,
+    "max": 22.978503990481514,
+    "complete": true,
+    "nstates": 169,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -9.00207079789775
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-FCC",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-FCC/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 2.3407188107909565e-08,
+   "valence": {
+    "rms": 5.403911740335981,
+    "max": 11.97523913031695,
+    "bottom_ev": -5.0,
+    "nstates": 598
+   },
+   "occ15": {
+    "rms": 5.714165212206065,
+    "max": 11.97523913031695,
+    "bottom_ev": -15.0,
+    "nstates": 625
+   },
+   "occ20": {
+    "rms": 5.714165212206065,
+    "max": 11.97523913031695,
+    "bottom_ev": -20.0,
+    "nstates": 625
+   },
+   "cond2": {
+    "rms": 1.469112380864519,
+    "max": 4.677543229945513,
+    "complete": true,
+    "nstates": 65,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.2079614880711755,
+    "max": 4.677543229945513,
+    "complete": true,
+    "nstates": 125,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 3.996165218237953,
+    "max": 12.364793537035013,
+    "complete": true,
+    "nstates": 169,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -9.00207079789775
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-BCC",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-BCC/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.317704278790274e-07,
+   "valence": {
+    "rms": 4.987317601359848,
+    "max": 9.226283256571044,
+    "bottom_ev": -5.0,
+    "nstates": 606
+   },
+   "occ15": {
+    "rms": 5.108930775354339,
+    "max": 9.226283256571044,
+    "bottom_ev": -15.0,
+    "nstates": 625
+   },
+   "occ20": {
+    "rms": 5.108930775354339,
+    "max": 9.226283256571044,
+    "bottom_ev": -20.0,
+    "nstates": 625
+   },
+   "cond2": {
+    "rms": 1.0752407528087384,
+    "max": 1.3965823507593456,
+    "complete": true,
+    "nstates": 79,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.4764079073182597,
+    "max": 2.9114470439211004,
+    "complete": true,
+    "nstates": 111,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 9.632708157924652,
+    "max": 24.606706974864778,
+    "complete": true,
+    "nstates": 201,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.907919401486632
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-BCC",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-BCC/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 2.1603825030629092e-08,
+   "valence": {
+    "rms": 6.756300968568911,
+    "max": 11.546206788216828,
+    "bottom_ev": -5.0,
+    "nstates": 606
+   },
+   "occ15": {
+    "rms": 6.9442290775554785,
+    "max": 12.85133405566441,
+    "bottom_ev": -15.0,
+    "nstates": 625
+   },
+   "occ20": {
+    "rms": 6.9442290775554785,
+    "max": 12.85133405566441,
+    "bottom_ev": -20.0,
+    "nstates": 625
+   },
+   "cond2": {
+    "rms": 1.4099519893623982,
+    "max": 1.8128544056832396,
+    "complete": true,
+    "nstates": 79,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.9813689523232332,
+    "max": 3.104234416451135,
+    "complete": true,
+    "nstates": 111,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 3.17604505321289,
+    "max": 5.746228665719499,
+    "complete": true,
+    "nstates": 201,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.907919401486632
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-Diamond",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-Diamond/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.5250051547898462e-07,
+   "valence": {
+    "rms": 3.8477614779721283,
+    "max": 8.207162891535447,
+    "bottom_ev": -5.0,
+    "nstates": 631
+   },
+   "occ15": {
+    "rms": 3.8260220477125073,
+    "max": 8.207162891535447,
+    "bottom_ev": -15.0,
+    "nstates": 640
+   },
+   "occ20": {
+    "rms": 3.8260220477125073,
+    "max": 8.207162891535447,
+    "bottom_ev": -20.0,
+    "nstates": 640
+   },
+   "cond2": {
+    "rms": 1.4326298377688311,
+    "max": 3.177870720006304,
+    "complete": true,
+    "nstates": 77,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 5.219477932939359,
+    "max": 11.686398498723882,
+    "complete": true,
+    "nstates": 167,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 8.124670164465662,
+    "max": 36.96416687260928,
+    "complete": true,
+    "nstates": 259,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -6.34814429732654
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-Diamond",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-Diamond/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 8.288424464784116e-08,
+   "valence": {
+    "rms": 6.901134480353985,
+    "max": 14.35372830614634,
+    "bottom_ev": -5.0,
+    "nstates": 631
+   },
+   "occ15": {
+    "rms": 6.935640877428623,
+    "max": 14.35372830614634,
+    "bottom_ev": -15.0,
+    "nstates": 640
+   },
+   "occ20": {
+    "rms": 6.935640877428623,
+    "max": 14.35372830614634,
+    "bottom_ev": -20.0,
+    "nstates": 640
+   },
+   "cond2": {
+    "rms": 3.1835220544669376,
+    "max": 7.803566884106772,
+    "complete": true,
+    "nstates": 77,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.466292453208367,
+    "max": 8.393485281322555,
+    "complete": true,
+    "nstates": 167,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.67905536068514,
+    "max": 22.647669828085526,
+    "complete": true,
+    "nstates": 259,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -6.34814429732654
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-X2O/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.393479722226449e-07,
+   "valence": {
+    "rms": 3.975859508464778,
+    "max": 6.200683183995359,
+    "bottom_ev": -5.0,
+    "nstates": 576
+   },
+   "occ15": {
+    "rms": 4.9175403520804295,
+    "max": 7.538135804121104,
+    "bottom_ev": -20.0836357327139,
+    "nstates": 832
+   },
+   "occ20": {
+    "rms": 4.9175403520804295,
+    "max": 7.538135804121104,
+    "bottom_ev": -20.0836357327139,
+    "nstates": 832
+   },
+   "cond2": {
+    "rms": 1.738479072545307,
+    "max": 7.901197957760786,
+    "complete": true,
+    "nstates": 95,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.0437043797279433,
+    "max": 11.18060283121558,
+    "complete": true,
+    "nstates": 156,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 9.55248840433345,
+    "max": 41.85927821086466,
+    "complete": true,
+    "nstates": 317,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.0836357327139
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-X2O/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 7.561941536960667e-08,
+   "valence": {
+    "rms": 6.110772008888734,
+    "max": 13.385378825968353,
+    "bottom_ev": -5.0,
+    "nstates": 576
+   },
+   "occ15": {
+    "rms": 7.681334527603536,
+    "max": 15.346238542433,
+    "bottom_ev": -20.0836357327139,
+    "nstates": 832
+   },
+   "occ20": {
+    "rms": 7.681334527603536,
+    "max": 15.346238542433,
+    "bottom_ev": -20.0836357327139,
+    "nstates": 832
+   },
+   "cond2": {
+    "rms": 5.3866446254913205,
+    "max": 20.03499892902383,
+    "complete": true,
+    "nstates": 95,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 5.965394739154822,
+    "max": 20.03499892902383,
+    "complete": true,
+    "nstates": 156,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.5018981316721,
+    "max": 20.03499892902383,
+    "complete": true,
+    "nstates": 317,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.0836357327139
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-XO/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 8.522311348216296e-08,
+   "valence": {
+    "rms": 3.6098724596809326,
+    "max": 7.003691958020752,
+    "bottom_ev": -5.0,
+    "nstates": 591
+   },
+   "occ15": {
+    "rms": 3.5602393304156035,
+    "max": 7.003691958020752,
+    "bottom_ev": -20.41098870925314,
+    "nstates": 1000
+   },
+   "occ20": {
+    "rms": 3.5602393304156035,
+    "max": 7.003691958020752,
+    "bottom_ev": -20.41098870925314,
+    "nstates": 1000
+   },
+   "cond2": {
+    "rms": 2.2634491797141827,
+    "max": 9.097225662184627,
+    "complete": true,
+    "nstates": 126,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.414155504221234,
+    "max": 9.097225662184627,
+    "complete": true,
+    "nstates": 140,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.667692894539248,
+    "max": 21.094926626464172,
+    "complete": true,
+    "nstates": 274,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.41098870925314
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-XO/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 9.28100158827387e-08,
+   "valence": {
+    "rms": 5.175158600246599,
+    "max": 10.373450422397568,
+    "bottom_ev": -5.0,
+    "nstates": 591
+   },
+   "occ15": {
+    "rms": 6.662706945847789,
+    "max": 10.8765363728196,
+    "bottom_ev": -20.41098870925314,
+    "nstates": 1000
+   },
+   "occ20": {
+    "rms": 6.662706945847789,
+    "max": 10.8765363728196,
+    "bottom_ev": -20.41098870925314,
+    "nstates": 1000
+   },
+   "cond2": {
+    "rms": 3.2773309828494113,
+    "max": 11.355617175944133,
+    "complete": true,
+    "nstates": 126,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.9841098193014597,
+    "max": 11.355617175944133,
+    "complete": true,
+    "nstates": 140,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 11.684252654577243,
+    "max": 29.182397924042647,
+    "complete": true,
+    "nstates": 274,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.41098870925314
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O3",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 10,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-X2O3/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.588631350947178e-07,
+   "valence": {
+    "rms": 7.916119849785465,
+    "max": 15.242939022163782,
+    "bottom_ev": -5.0,
+    "nstates": 583
+   },
+   "occ15": {
+    "rms": 7.111016448280133,
+    "max": 15.242939022163782,
+    "bottom_ev": -20.9056917112052,
+    "nstates": 1026
+   },
+   "occ20": {
+    "rms": 7.111016448280133,
+    "max": 15.242939022163782,
+    "bottom_ev": -20.9056917112052,
+    "nstates": 1026
+   },
+   "cond2": {
+    "rms": 5.787331111223664,
+    "max": 9.988347765752081,
+    "complete": true,
+    "nstates": 162,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 9.790402562896324,
+    "max": 30.675143087806944,
+    "complete": true,
+    "nstates": 176,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 17.71818015437737,
+    "max": 30.89458591360028,
+    "complete": true,
+    "nstates": 306,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.9056917112052
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O3",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 10,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-X2O3/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 1.885967074378685e-07,
+   "valence": {
+    "rms": 10.113975063413283,
+    "max": 20.727105228434795,
+    "bottom_ev": -5.0,
+    "nstates": 583
+   },
+   "occ15": {
+    "rms": 11.323307821419531,
+    "max": 20.727105228434795,
+    "bottom_ev": -20.9056917112052,
+    "nstates": 1026
+   },
+   "occ20": {
+    "rms": 11.323307821419531,
+    "max": 20.727105228434795,
+    "bottom_ev": -20.9056917112052,
+    "nstates": 1026
+   },
+   "cond2": {
+    "rms": 5.14364933546919,
+    "max": 8.767478613101787,
+    "complete": true,
+    "nstates": 162,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 6.353275977233386,
+    "max": 15.792251749127573,
+    "complete": true,
+    "nstates": 176,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 8.204610247754776,
+    "max": 16.728040752166606,
+    "complete": true,
+    "nstates": 306,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.9056917112052
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO2",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-XO2/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.649710116363872e-07,
+   "valence": {
+    "rms": 5.936877991993388,
+    "max": 11.284614110413926,
+    "bottom_ev": -5.0,
+    "nstates": 394
+   },
+   "occ15": {
+    "rms": 5.031028371571527,
+    "max": 11.284614110413926,
+    "bottom_ev": -21.008278637352575,
+    "nstates": 704
+   },
+   "occ20": {
+    "rms": 5.031028371571527,
+    "max": 11.284614110413926,
+    "bottom_ev": -21.008278637352575,
+    "nstates": 704
+   },
+   "cond2": {
+    "rms": 1.6707784858394843,
+    "max": 4.357801228399794,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.6707784858394843,
+    "max": 4.357801228399794,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 10.682107535166262,
+    "max": 65.64118983433254,
+    "complete": true,
+    "nstates": 152,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.008278637352575
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO2",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-XO2/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 3.55284276296059e-08,
+   "valence": {
+    "rms": 7.576445871412189,
+    "max": 12.381751644360506,
+    "bottom_ev": -5.0,
+    "nstates": 394
+   },
+   "occ15": {
+    "rms": 7.870686024022961,
+    "max": 12.381751644360506,
+    "bottom_ev": -21.008278637352575,
+    "nstates": 704
+   },
+   "occ20": {
+    "rms": 7.870686024022961,
+    "max": 12.381751644360506,
+    "bottom_ev": -21.008278637352575,
+    "nstates": 704
+   },
+   "cond2": {
+    "rms": 1.6826677884746066,
+    "max": 3.241052440564829,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.6826677884746066,
+    "max": 3.241052440564829,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 2.6036562940706274,
+    "max": 8.241633855812225,
+    "complete": true,
+    "nstates": 152,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.008278637352575
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O5",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 14,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-X2O5/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.2468108186473337e-07,
+   "valence": {
+    "rms": 3.642091089667003,
+    "max": 10.696505621525354,
+    "bottom_ev": -5.0,
+    "nstates": 837
+   },
+   "occ15": {
+    "rms": 3.049596139324911,
+    "max": 10.696505621525354,
+    "bottom_ev": -21.03848327608562,
+    "nstates": 1350
+   },
+   "occ20": {
+    "rms": 3.049596139324911,
+    "max": 10.696505621525354,
+    "bottom_ev": -21.03848327608562,
+    "nstates": 1350
+   },
+   "cond2": {
+    "rms": 1.0538616710472481,
+    "max": 3.0484387847495853,
+    "complete": true,
+    "nstates": 270,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.1405373201699334,
+    "max": 7.256382278252538,
+    "complete": true,
+    "nstates": 271,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.323742338777828,
+    "max": 23.229729975112967,
+    "complete": true,
+    "nstates": 405,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.03848327608562
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O5",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 14,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-X2O5/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 1.724267399900512e-07,
+   "valence": {
+    "rms": 5.738285860058287,
+    "max": 12.372309996949937,
+    "bottom_ev": -5.0,
+    "nstates": 837
+   },
+   "occ15": {
+    "rms": 5.813723048213064,
+    "max": 12.805485752465096,
+    "bottom_ev": -21.03848327608562,
+    "nstates": 1350
+   },
+   "occ20": {
+    "rms": 5.813723048213064,
+    "max": 12.805485752465096,
+    "bottom_ev": -21.03848327608562,
+    "nstates": 1350
+   },
+   "cond2": {
+    "rms": 1.0446694571251862,
+    "max": 2.2538450672211496,
+    "complete": true,
+    "nstates": 270,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.2150014432800411,
+    "max": 10.26633679986233,
+    "complete": true,
+    "nstates": 271,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 9.875578884295765,
+    "max": 25.680752240051063,
+    "complete": true,
+    "nstates": 405,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -21.03848327608562
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO3",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-XO3/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 1.1734606748629461e-07,
+   "valence": {
+    "rms": 5.7013207914193655,
+    "max": 11.45409303476641,
+    "bottom_ev": -5.0,
+    "nstates": 566
+   },
+   "occ15": {
+    "rms": 5.875153144434966,
+    "max": 11.481441817243976,
+    "bottom_ev": -18.373944334878477,
+    "nstates": 896
+   },
+   "occ20": {
+    "rms": 5.875153144434966,
+    "max": 11.481441817243976,
+    "bottom_ev": -20.0,
+    "nstates": 896
+   },
+   "cond2": {
+    "rms": 2.409051127809248,
+    "max": 6.407742088760493,
+    "complete": true,
+    "nstates": 151,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.575433990026215,
+    "max": 6.407742088760493,
+    "complete": true,
+    "nstates": 192,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 12.320138725557833,
+    "max": 163.81998210635373,
+    "complete": true,
+    "nstates": 199,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -18.373944334878477
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO3",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/acwf-XO3/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 1.0891059047023063e-06,
+   "valence": {
+    "rms": 6.531045309028462,
+    "max": 11.677801953178246,
+    "bottom_ev": -5.0,
+    "nstates": 566
+   },
+   "occ15": {
+    "rms": 7.422538250032633,
+    "max": 14.130840051837623,
+    "bottom_ev": -18.373944334878477,
+    "nstates": 896
+   },
+   "occ20": {
+    "rms": 7.422538250032633,
+    "max": 14.130840051837623,
+    "bottom_ev": -20.0,
+    "nstates": 896
+   },
+   "cond2": {
+    "rms": 1.5458327498895938,
+    "max": 4.68098572537512,
+    "complete": true,
+    "nstates": 151,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 1.469265341727624,
+    "max": 4.68098572537512,
+    "complete": true,
+    "nstates": 192,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 2.0722704714426015,
+    "max": 7.9871688371877525,
+    "complete": true,
+    "nstates": 199,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -18.373944334878477
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Ni",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-Ni/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 9.045358084797328e-08,
+   "valence": {
+    "rms": 3.462391663440596,
+    "max": 6.729521401261707,
+    "bottom_ev": -5.0,
+    "nstates": 598
+   },
+   "occ15": {
+    "rms": 3.6588746637261154,
+    "max": 7.0441797466234135,
+    "bottom_ev": -15.0,
+    "nstates": 625
+   },
+   "occ20": {
+    "rms": 3.6588746637261154,
+    "max": 7.0441797466234135,
+    "bottom_ev": -20.0,
+    "nstates": 625
+   },
+   "cond2": {
+    "rms": 1.2435073402066292,
+    "max": 3.8295587657906083,
+    "complete": true,
+    "nstates": 65,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.286638580508403,
+    "max": 3.839491224617575,
+    "complete": true,
+    "nstates": 125,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.711500271855966,
+    "max": 22.61757852041235,
+    "complete": true,
+    "nstates": 169,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.958532579904169
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Ni",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-Ni/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 2.3903676617164973e-08,
+   "valence": {
+    "rms": 5.476747021648046,
+    "max": 12.123052711407567,
+    "bottom_ev": -5.0,
+    "nstates": 598
+   },
+   "occ15": {
+    "rms": 5.771152120494647,
+    "max": 12.123052711407567,
+    "bottom_ev": -15.0,
+    "nstates": 625
+   },
+   "occ20": {
+    "rms": 5.771152120494647,
+    "max": 12.123052711407567,
+    "bottom_ev": -20.0,
+    "nstates": 625
+   },
+   "cond2": {
+    "rms": 1.4503910024031168,
+    "max": 4.5407225797884365,
+    "complete": true,
+    "nstates": 65,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.2508306566259257,
+    "max": 4.5407225797884365,
+    "complete": true,
+    "nstates": 125,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.039171015251812,
+    "max": 12.516515994214217,
+    "complete": true,
+    "nstates": 169,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -8.958532579904169
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiO",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiO/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 8.910360472634962e-08,
+   "valence": {
+    "rms": 3.6004625438042006,
+    "max": 7.060625564601075,
+    "bottom_ev": -5.0,
+    "nstates": 603
+   },
+   "occ15": {
+    "rms": 3.447843787040445,
+    "max": 7.060625564601075,
+    "bottom_ev": -20.29561243157015,
+    "nstates": 1000
+   },
+   "occ20": {
+    "rms": 3.447843787040445,
+    "max": 7.060625564601075,
+    "bottom_ev": -20.29561243157015,
+    "nstates": 1000
+   },
+   "cond2": {
+    "rms": 2.2347149333020195,
+    "max": 8.155610708731942,
+    "complete": true,
+    "nstates": 126,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.325330814736852,
+    "max": 8.155610708731942,
+    "complete": true,
+    "nstates": 140,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.722978228197351,
+    "max": 21.13507194302855,
+    "complete": true,
+    "nstates": 274,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.29561243157015
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiO",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiO/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 1.1293527174770878e-07,
+   "valence": {
+    "rms": 5.195421305923285,
+    "max": 10.527704342266908,
+    "bottom_ev": -5.0,
+    "nstates": 603
+   },
+   "occ15": {
+    "rms": 6.435028543003034,
+    "max": 10.527704342266908,
+    "bottom_ev": -20.29561243157015,
+    "nstates": 1000
+   },
+   "occ20": {
+    "rms": 6.435028543003034,
+    "max": 10.527704342266908,
+    "bottom_ev": -20.29561243157015,
+    "nstates": 1000
+   },
+   "cond2": {
+    "rms": 3.2402629880587774,
+    "max": 11.094330232165106,
+    "complete": true,
+    "nstates": 126,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.9456504137538846,
+    "max": 11.094330232165106,
+    "complete": true,
+    "nstates": 140,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 11.549156895431246,
+    "max": 28.66287817743185,
+    "complete": true,
+    "nstates": 274,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.29561243157015
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiAl",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiAl/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 3.154506823797284e-09,
+   "valence": {
+    "rms": 5.170721493422478,
+    "max": 10.413039626747889,
+    "bottom_ev": -5.0,
+    "nstates": 689
+   },
+   "occ15": {
+    "rms": 8.1887662982885,
+    "max": 24.64002808297039,
+    "bottom_ev": -62.316523528074654,
+    "nstates": 824
+   },
+   "occ20": {
+    "rms": 8.1887662982885,
+    "max": 24.64002808297039,
+    "bottom_ev": -62.316523528074654,
+    "nstates": 824
+   },
+   "cond2": {
+    "rms": 2.048493180678202,
+    "max": 4.124651757297926,
+    "complete": true,
+    "nstates": 46,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 12.992679426209039,
+    "max": 23.085957391888456,
+    "complete": true,
+    "nstates": 226,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 39.69661260758441,
+    "max": 143.55596711289388,
+    "complete": true,
+    "nstates": 459,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -62.316523528074654
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiAl",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiAl/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 2.236387228246255e-09,
+   "valence": {
+    "rms": 5.730797982070771,
+    "max": 13.059816500109456,
+    "bottom_ev": -5.0,
+    "nstates": 689
+   },
+   "occ15": {
+    "rms": 8.369032764928557,
+    "max": 31.23420611967731,
+    "bottom_ev": -62.316523528074654,
+    "nstates": 824
+   },
+   "occ20": {
+    "rms": 8.369032764928557,
+    "max": 31.23420611967731,
+    "bottom_ev": -62.316523528074654,
+    "nstates": 824
+   },
+   "cond2": {
+    "rms": 1.4868887236322428,
+    "max": 1.8923473590728435,
+    "complete": true,
+    "nstates": 46,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 14.56503408466145,
+    "max": 25.906267065856525,
+    "complete": true,
+    "nstates": 226,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 38.11735609692656,
+    "max": 128.0941961830031,
+    "complete": true,
+    "nstates": 459,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -62.316523528074654
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiSi2",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiSi2/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 4.291259581026322e-08,
+   "valence": {
+    "rms": 7.211342724843401,
+    "max": 18.62340072437796,
+    "bottom_ev": -5.0,
+    "nstates": 395
+   },
+   "occ15": {
+    "rms": 10.847325421046945,
+    "max": 18.858631672264536,
+    "bottom_ev": -15.0,
+    "nstates": 576
+   },
+   "occ20": {
+    "rms": 10.847325421046945,
+    "max": 18.858631672264536,
+    "bottom_ev": -20.0,
+    "nstates": 576
+   },
+   "cond2": {
+    "rms": 6.347180480909481,
+    "max": 20.59074517810977,
+    "complete": true,
+    "nstates": 69,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 14.822809454735008,
+    "max": 36.61265349162868,
+    "complete": true,
+    "nstates": 199,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 40.24038652857749,
+    "max": 310.7128471943401,
+    "complete": true,
+    "nstates": 420,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -13.724606880888967
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiSi2",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiSi2/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 2.3881745916454957e-08,
+   "valence": {
+    "rms": 8.711236380406294,
+    "max": 17.76036511461676,
+    "bottom_ev": -5.0,
+    "nstates": 395
+   },
+   "occ15": {
+    "rms": 12.018066063535308,
+    "max": 20.041790032765405,
+    "bottom_ev": -15.0,
+    "nstates": 576
+   },
+   "occ20": {
+    "rms": 12.018066063535308,
+    "max": 20.041790032765405,
+    "bottom_ev": -20.0,
+    "nstates": 576
+   },
+   "cond2": {
+    "rms": 6.109746799192371,
+    "max": 21.145674283115312,
+    "complete": true,
+    "nstates": 69,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 14.927055343157626,
+    "max": 36.843149318071866,
+    "complete": true,
+    "nstates": 199,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 36.9714138911062,
+    "max": 127.85783988620913,
+    "complete": true,
+    "nstates": 420,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -13.724606880888967
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-KNiF3",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 5,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-KNiF3/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 2.9073568209858455e-07,
+   "valence": {
+    "rms": 13.175794584987129,
+    "max": 20.57679007808222,
+    "bottom_ev": -5.0,
+    "nstates": 180
+   },
+   "occ15": {
+    "rms": 15.360692014872257,
+    "max": 20.9364526270015,
+    "bottom_ev": -15.0,
+    "nstates": 432
+   },
+   "occ20": {
+    "rms": 15.360692014872257,
+    "max": 20.9364526270015,
+    "bottom_ev": -20.0,
+    "nstates": 432
+   },
+   "cond2": {
+    "rms": 0.027114785352249215,
+    "max": 0.04067689572639921,
+    "complete": true,
+    "nstates": 27,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 18.684182801696053,
+    "max": 41.64056135815031,
+    "complete": true,
+    "nstates": 34,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 40.130931768557915,
+    "max": 65.85539606361479,
+    "complete": true,
+    "nstates": 216,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -13.234257700736265
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-KNiF3",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 5,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-KNiF3/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 2.049621647073762e-07,
+   "valence": {
+    "rms": 6.738698466948739,
+    "max": 12.824043414358055,
+    "bottom_ev": -5.0,
+    "nstates": 180
+   },
+   "occ15": {
+    "rms": 7.446716587830626,
+    "max": 13.652775914183124,
+    "bottom_ev": -15.0,
+    "nstates": 432
+   },
+   "occ20": {
+    "rms": 7.446716587830626,
+    "max": 13.652775914183124,
+    "bottom_ev": -20.0,
+    "nstates": 432
+   },
+   "cond2": {
+    "rms": 0.03725984253928722,
+    "max": 0.055896789879383846,
+    "complete": true,
+    "nstates": 27,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.0093694552094794,
+    "max": 7.079205549819001,
+    "complete": true,
+    "nstates": 34,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 19.478865828204825,
+    "max": 33.070548483919104,
+    "complete": true,
+    "nstates": 216,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -13.234257700736265
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Ni3Al",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-Ni3Al/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 4.498473576857288e-08,
+   "valence": {
+    "rms": 3.873797493011509,
+    "max": 9.265424056643212,
+    "bottom_ev": -5.0,
+    "nstates": 965
+   },
+   "occ15": {
+    "rms": 4.963447112066401,
+    "max": 15.110556851677615,
+    "bottom_ev": -15.0,
+    "nstates": 1056
+   },
+   "occ20": {
+    "rms": 4.963447112066401,
+    "max": 15.110556851677615,
+    "bottom_ev": -20.0,
+    "nstates": 1056
+   },
+   "cond2": {
+    "rms": 2.303218687926248,
+    "max": 7.3573321204047915,
+    "complete": true,
+    "nstates": 94,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 6.959762904206564,
+    "max": 21.98931475973609,
+    "complete": true,
+    "nstates": 188,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 24.911402002275363,
+    "max": 66.09391373090467,
+    "complete": true,
+    "nstates": 404,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -9.987395093864976
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Ni3Al",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-Ni3Al/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 4.814074077971227e-09,
+   "valence": {
+    "rms": 5.6228025664273,
+    "max": 13.352286409623382,
+    "bottom_ev": -5.0,
+    "nstates": 965
+   },
+   "occ15": {
+    "rms": 6.637624136856084,
+    "max": 15.33825419696555,
+    "bottom_ev": -15.0,
+    "nstates": 1056
+   },
+   "occ20": {
+    "rms": 6.637624136856084,
+    "max": 15.33825419696555,
+    "bottom_ev": -20.0,
+    "nstates": 1056
+   },
+   "cond2": {
+    "rms": 1.8091690113594001,
+    "max": 6.9344060473159885,
+    "complete": true,
+    "nstates": 94,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.642414415594963,
+    "max": 12.821011863104914,
+    "complete": true,
+    "nstates": 188,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 22.91648778080005,
+    "max": 65.43100826014658,
+    "complete": true,
+    "nstates": 404,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -9.987395093864976
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiF2",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 6,
+   "nk": [
+    3,
+    3,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiF2/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-1",
+   "status": "OK",
+   "min_overlap": 4.7508897596781115e-07,
+   "valence": {
+    "rms": 11.093568979994863,
+    "max": 23.31836914153529,
+    "bottom_ev": -5.0,
+    "nstates": 410
+   },
+   "occ15": {
+    "rms": 12.002903599908537,
+    "max": 23.31836914153529,
+    "bottom_ev": -24.517186893772728,
+    "nstates": 864
+   },
+   "occ20": {
+    "rms": 12.002903599908537,
+    "max": 23.31836914153529,
+    "bottom_ev": -24.517186893772728,
+    "nstates": 864
+   },
+   "cond2": {
+    "rms": 1.4034127659776119,
+    "max": 2.2281666139578604,
+    "complete": true,
+    "nstates": 72,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 14.176143426033294,
+    "max": 52.4562040563028,
+    "complete": true,
+    "nstates": 79,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 39.74842408623851,
+    "max": 108.44732240525445,
+    "complete": true,
+    "nstates": 186,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -24.517186893772728
+  },
+  {
+   "element": "Ni",
+   "q": 18,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-NiF2",
+   "variant": "datapr:aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "basis": "aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 6,
+   "nk": [
+    3,
+    3,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Ni_q18/exp-NiF2/datapr_aug_aug-DZVP-MOLOPT-GTH-q18-tier-2",
+   "status": "OK",
+   "min_overlap": 3.155738363015606e-07,
+   "valence": {
+    "rms": 4.89134541381358,
+    "max": 11.034001300069818,
+    "bottom_ev": -5.0,
+    "nstates": 410
+   },
+   "occ15": {
+    "rms": 6.55482123016108,
+    "max": 16.623954646458827,
+    "bottom_ev": -24.517186893772728,
+    "nstates": 864
+   },
+   "occ20": {
+    "rms": 6.55482123016108,
+    "max": 16.623954646458827,
+    "bottom_ev": -24.517186893772728,
+    "nstates": 864
+   },
+   "cond2": {
+    "rms": 1.7539514633914952,
+    "max": 2.6068985298133285,
+    "complete": true,
+    "nstates": 72,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.26558063645271,
+    "max": 15.571303654356328,
+    "complete": true,
+    "nstates": 79,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 11.394248058571135,
+    "max": 33.40712950490676,
+    "complete": true,
+    "nstates": 186,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -24.517186893772728
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-SC",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-SC/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 2.213721369215299e-06,
+   "valence": {
+    "rms": 5.533645196316509,
+    "max": 11.597763708174114,
+    "bottom_ev": -5.0,
+    "nstates": 523
+   },
+   "occ15": {
+    "rms": 6.3149210425181925,
+    "max": 16.03750435629081,
+    "bottom_ev": -47.37937727606446,
+    "nstates": 574
+   },
+   "occ20": {
+    "rms": 6.3149210425181925,
+    "max": 16.03750435629081,
+    "bottom_ev": -47.37937727606446,
+    "nstates": 574
+   },
+   "cond2": {
+    "rms": 7.916685655896267,
+    "max": 12.170796746548973,
+    "complete": true,
+    "nstates": 120,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 7.6833105399591295,
+    "max": 12.170796746548973,
+    "complete": true,
+    "nstates": 156,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 7.793189894054263,
+    "max": 13.510436619764477,
+    "complete": true,
+    "nstates": 278,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.37937727606446
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-SC",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-SC/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 3.8081640722500114e-06,
+   "valence": {
+    "rms": 3.5456982753715502,
+    "max": 9.434809138987532,
+    "bottom_ev": -5.0,
+    "nstates": 523
+   },
+   "occ15": {
+    "rms": 6.286917142530046,
+    "max": 34.87081415787685,
+    "bottom_ev": -47.37937727606446,
+    "nstates": 574
+   },
+   "occ20": {
+    "rms": 6.286917142530046,
+    "max": 34.87081415787685,
+    "bottom_ev": -47.37937727606446,
+    "nstates": 574
+   },
+   "cond2": {
+    "rms": 9.370154674507244,
+    "max": 15.33185264052861,
+    "complete": true,
+    "nstates": 120,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 8.384273688406022,
+    "max": 15.33185264052861,
+    "complete": true,
+    "nstates": 156,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 8.223704959381928,
+    "max": 15.33185264052861,
+    "complete": true,
+    "nstates": 278,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.37937727606446
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-FCC",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-FCC/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 3.532215147004497e-06,
+   "valence": {
+    "rms": 3.843768972892456,
+    "max": 11.705607448677213,
+    "bottom_ev": -5.0,
+    "nstates": 443
+   },
+   "occ15": {
+    "rms": 5.131565649104467,
+    "max": 16.788113479965006,
+    "bottom_ev": -47.90673394151171,
+    "nstates": 565
+   },
+   "occ20": {
+    "rms": 5.131565649104467,
+    "max": 16.788113479965006,
+    "bottom_ev": -47.90673394151171,
+    "nstates": 565
+   },
+   "cond2": {
+    "rms": 3.9164434709155724,
+    "max": 10.76021955738149,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.172807921431171,
+    "max": 10.76021955738149,
+    "complete": true,
+    "nstates": 152,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.951959230121007,
+    "max": 10.76021955738149,
+    "complete": true,
+    "nstates": 232,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.90673394151171
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-FCC",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-FCC/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 4.055363451351025e-06,
+   "valence": {
+    "rms": 5.36796144498783,
+    "max": 13.278660471311099,
+    "bottom_ev": -5.0,
+    "nstates": 443
+   },
+   "occ15": {
+    "rms": 5.084974788847805,
+    "max": 13.278660471311099,
+    "bottom_ev": -47.90673394151171,
+    "nstates": 565
+   },
+   "occ20": {
+    "rms": 5.084974788847805,
+    "max": 13.278660471311099,
+    "bottom_ev": -47.90673394151171,
+    "nstates": 565
+   },
+   "cond2": {
+    "rms": 2.378549905940285,
+    "max": 4.085602289988444,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.2521702951744778,
+    "max": 4.085602289988444,
+    "complete": true,
+    "nstates": 152,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 2.594242261707607,
+    "max": 6.011160825936557,
+    "complete": true,
+    "nstates": 232,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.90673394151171
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-BCC",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-BCC/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 3.167561550650183e-06,
+   "valence": {
+    "rms": 8.731766603388236,
+    "max": 24.233254097898893,
+    "bottom_ev": -5.0,
+    "nstates": 525
+   },
+   "occ15": {
+    "rms": 8.437323839102074,
+    "max": 24.233254097898893,
+    "bottom_ev": -47.40441175141077,
+    "nstates": 574
+   },
+   "occ20": {
+    "rms": 8.437323839102074,
+    "max": 24.233254097898893,
+    "bottom_ev": -47.40441175141077,
+    "nstates": 574
+   },
+   "cond2": {
+    "rms": 7.267423381490321,
+    "max": 11.54765603986796,
+    "complete": true,
+    "nstates": 118,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 7.424469476999107,
+    "max": 11.54765603986796,
+    "complete": true,
+    "nstates": 142,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 6.434597791198545,
+    "max": 11.54765603986796,
+    "complete": true,
+    "nstates": 228,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.40441175141077
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-BCC",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-BCC/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 2.746927501353576e-06,
+   "valence": {
+    "rms": 6.852155036428209,
+    "max": 15.204518623832541,
+    "bottom_ev": -5.0,
+    "nstates": 525
+   },
+   "occ15": {
+    "rms": 7.121744787073778,
+    "max": 17.048678066707623,
+    "bottom_ev": -47.40441175141077,
+    "nstates": 574
+   },
+   "occ20": {
+    "rms": 7.121744787073778,
+    "max": 17.048678066707623,
+    "bottom_ev": -47.40441175141077,
+    "nstates": 574
+   },
+   "cond2": {
+    "rms": 2.9388804024107764,
+    "max": 6.272791300304448,
+    "complete": true,
+    "nstates": 118,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.5962068699166463,
+    "max": 6.272791300304448,
+    "complete": true,
+    "nstates": 142,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.093926754016561,
+    "max": 10.881056983954807,
+    "complete": true,
+    "nstates": 228,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.40441175141077
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-Diamond",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-Diamond/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 6.007286244326575e-06,
+   "valence": {
+    "rms": 3.0314404522957408,
+    "max": 9.553693594410717,
+    "bottom_ev": -5.0,
+    "nstates": 575
+   },
+   "occ15": {
+    "rms": 3.0418551049239047,
+    "max": 9.553693594410717,
+    "bottom_ev": -15.0,
+    "nstates": 576
+   },
+   "occ20": {
+    "rms": 3.0418551049239047,
+    "max": 9.553693594410717,
+    "bottom_ev": -20.0,
+    "nstates": 576
+   },
+   "cond2": {
+    "rms": 1.7398292901812367,
+    "max": 7.169721525998263,
+    "complete": true,
+    "nstates": 123,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.6327194479853757,
+    "max": 7.169721525998263,
+    "complete": true,
+    "nstates": 207,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 2.660369800168968,
+    "max": 7.169721525998263,
+    "complete": true,
+    "nstates": 301,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -5.744595750390527
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-Diamond",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-Diamond/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 5.319623061959346e-06,
+   "valence": {
+    "rms": 7.080453573046499,
+    "max": 12.56419756532079,
+    "bottom_ev": -5.0,
+    "nstates": 575
+   },
+   "occ15": {
+    "rms": 7.074676547271885,
+    "max": 12.56419756532079,
+    "bottom_ev": -15.0,
+    "nstates": 576
+   },
+   "occ20": {
+    "rms": 7.074676547271885,
+    "max": 12.56419756532079,
+    "bottom_ev": -20.0,
+    "nstates": 576
+   },
+   "cond2": {
+    "rms": 1.9620672395764815,
+    "max": 5.846419146270598,
+    "complete": true,
+    "nstates": 123,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.3638190174953335,
+    "max": 9.278961417996001,
+    "complete": true,
+    "nstates": 207,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 3.557938689875709,
+    "max": 9.278961417996001,
+    "complete": true,
+    "nstates": 301,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -5.744595750390527
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-X2O/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 3.7049575705014907e-06,
+   "valence": {
+    "rms": 2.6989375883479974,
+    "max": 8.994444615982644,
+    "bottom_ev": -5.0,
+    "nstates": 512
+   },
+   "occ15": {
+    "rms": 6.030237143877668,
+    "max": 11.863867479184442,
+    "bottom_ev": -19.813970895016162,
+    "nstates": 768
+   },
+   "occ20": {
+    "rms": 6.030237143877668,
+    "max": 11.863867479184442,
+    "bottom_ev": -20.0,
+    "nstates": 768
+   },
+   "cond2": {
+    "rms": 1.7331730413091757,
+    "max": 6.917387700056565,
+    "complete": true,
+    "nstates": 159,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.301963215625184,
+    "max": 31.798916471606375,
+    "complete": true,
+    "nstates": 190,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.496229148504014,
+    "max": 31.798916471606375,
+    "complete": true,
+    "nstates": 351,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -19.813970895016162
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-X2O/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 4.974066892456889e-06,
+   "valence": {
+    "rms": 4.650741340266944,
+    "max": 9.82633964593127,
+    "bottom_ev": -5.0,
+    "nstates": 512
+   },
+   "occ15": {
+    "rms": 5.112860066160862,
+    "max": 9.82633964593127,
+    "bottom_ev": -19.813970895016162,
+    "nstates": 768
+   },
+   "occ20": {
+    "rms": 5.112860066160862,
+    "max": 9.82633964593127,
+    "bottom_ev": -20.0,
+    "nstates": 768
+   },
+   "cond2": {
+    "rms": 2.7392904548023305,
+    "max": 7.589618813902632,
+    "complete": true,
+    "nstates": 159,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.177156436017594,
+    "max": 15.980504700547016,
+    "complete": true,
+    "nstates": 190,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.5184628354359315,
+    "max": 22.521654923194134,
+    "complete": true,
+    "nstates": 351,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -19.813970895016162
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-XO/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 1.7110830439035716e-06,
+   "valence": {
+    "rms": 6.244092972791345,
+    "max": 10.178288631353283,
+    "bottom_ev": -5.0,
+    "nstates": 245
+   },
+   "occ15": {
+    "rms": 6.327753326300917,
+    "max": 10.178288631353283,
+    "bottom_ev": -20.171800624150904,
+    "nstates": 480
+   },
+   "occ20": {
+    "rms": 6.327753326300917,
+    "max": 10.178288631353283,
+    "bottom_ev": -20.171800624150904,
+    "nstates": 480
+   },
+   "cond2": {
+    "rms": 3.4661204864890616,
+    "max": 4.073307825150252,
+    "complete": true,
+    "nstates": 77,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.975961566233245,
+    "max": 13.260206397889718,
+    "complete": true,
+    "nstates": 111,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.192895323841444,
+    "max": 13.260206397889718,
+    "complete": true,
+    "nstates": 191,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.171800624150904
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 2,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-XO/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 5.028233229223046e-06,
+   "valence": {
+    "rms": 6.609817354642024,
+    "max": 9.583069290432178,
+    "bottom_ev": -5.0,
+    "nstates": 245
+   },
+   "occ15": {
+    "rms": 5.456482076443579,
+    "max": 9.583069290432178,
+    "bottom_ev": -20.171800624150904,
+    "nstates": 480
+   },
+   "occ20": {
+    "rms": 5.456482076443579,
+    "max": 9.583069290432178,
+    "bottom_ev": -20.171800624150904,
+    "nstates": 480
+   },
+   "cond2": {
+    "rms": 4.723902778376717,
+    "max": 5.797248680602607,
+    "complete": true,
+    "nstates": 77,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 6.6573344071343845,
+    "max": 12.65399576997872,
+    "complete": true,
+    "nstates": 111,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 5.630409590288018,
+    "max": 12.65399576997872,
+    "complete": true,
+    "nstates": 191,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.171800624150904
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O3",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 10,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-X2O3/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 2.229162408643595e-06,
+   "valence": {
+    "rms": 23.24071669378302,
+    "max": 38.496916909182666,
+    "bottom_ev": -5.0,
+    "nstates": 493
+   },
+   "occ15": {
+    "rms": 30.06973825403835,
+    "max": 43.03472296419297,
+    "bottom_ev": -20.774260715637077,
+    "nstates": 972
+   },
+   "occ20": {
+    "rms": 30.06973825403835,
+    "max": 43.03472296419297,
+    "bottom_ev": -20.774260715637077,
+    "nstates": 972
+   },
+   "cond2": {
+    "rms": 35.72518230827555,
+    "max": 43.999892935296714,
+    "complete": true,
+    "nstates": 119,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 37.02535238314639,
+    "max": 44.8754030292875,
+    "complete": true,
+    "nstates": 218,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 30.458097194720786,
+    "max": 44.8754030292875,
+    "complete": true,
+    "nstates": 324,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.774260715637077
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O3",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 10,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-X2O3/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 4.614366846459825e-06,
+   "valence": {
+    "rms": 23.170294881074327,
+    "max": 40.47172545312527,
+    "bottom_ev": -5.0,
+    "nstates": 493
+   },
+   "occ15": {
+    "rms": 29.345734081804963,
+    "max": 41.95296624516498,
+    "bottom_ev": -20.774260715637077,
+    "nstates": 972
+   },
+   "occ20": {
+    "rms": 29.345734081804963,
+    "max": 41.95296624516498,
+    "bottom_ev": -20.774260715637077,
+    "nstates": 972
+   },
+   "cond2": {
+    "rms": 41.068150011554806,
+    "max": 50.33974867504831,
+    "complete": true,
+    "nstates": 119,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 42.9479643058378,
+    "max": 52.69353548085931,
+    "complete": true,
+    "nstates": 218,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 35.25301862878185,
+    "max": 52.69353548085931,
+    "complete": true,
+    "nstates": 324,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.774260715637077
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO2",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-XO2/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 2.3406909484125123e-06,
+   "valence": {
+    "rms": 5.418999356905578,
+    "max": 11.00293256155993,
+    "bottom_ev": -5.0,
+    "nstates": 344
+   },
+   "occ15": {
+    "rms": 4.172973286082598,
+    "max": 11.00293256155993,
+    "bottom_ev": -20.576706051491207,
+    "nstates": 672
+   },
+   "occ20": {
+    "rms": 4.172973286082598,
+    "max": 11.00293256155993,
+    "bottom_ev": -20.576706051491207,
+    "nstates": 672
+   },
+   "cond2": {
+    "rms": 1.9966530106204383,
+    "max": 4.780439387465307,
+    "complete": true,
+    "nstates": 133,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.2958347662657084,
+    "max": 5.432600938496179,
+    "complete": true,
+    "nstates": 160,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 13.563160500980732,
+    "max": 39.30458266994741,
+    "complete": true,
+    "nstates": 191,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.576706051491207
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO2",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 3,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-XO2/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 2.3186027209264442e-06,
+   "valence": {
+    "rms": 8.142564137171409,
+    "max": 14.458262977941061,
+    "bottom_ev": -5.0,
+    "nstates": 344
+   },
+   "occ15": {
+    "rms": 6.636973836235087,
+    "max": 14.458262977941061,
+    "bottom_ev": -20.576706051491207,
+    "nstates": 672
+   },
+   "occ20": {
+    "rms": 6.636973836235087,
+    "max": 14.458262977941061,
+    "bottom_ev": -20.576706051491207,
+    "nstates": 672
+   },
+   "cond2": {
+    "rms": 2.7931231439502464,
+    "max": 6.343824200252257,
+    "complete": true,
+    "nstates": 133,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 3.422996737626173,
+    "max": 8.231573761879218,
+    "complete": true,
+    "nstates": 160,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 15.426084367569455,
+    "max": 43.0249197066086,
+    "complete": true,
+    "nstates": 191,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.576706051491207
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O5",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 14,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-X2O5/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 2.1468908804475363e-06,
+   "valence": {
+    "rms": 5.317317943847217,
+    "max": 20.266871764949457,
+    "bottom_ev": -5.0,
+    "nstates": 762
+   },
+   "occ15": {
+    "rms": 5.739976027462109,
+    "max": 20.266871764949457,
+    "bottom_ev": -20.828139260404136,
+    "nstates": 1296
+   },
+   "occ20": {
+    "rms": 5.739976027462109,
+    "max": 20.266871764949457,
+    "bottom_ev": -20.828139260404136,
+    "nstates": 1296
+   },
+   "cond2": {
+    "rms": 6.134161530551561,
+    "max": 11.754031091619765,
+    "complete": true,
+    "nstates": 288,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 6.511145806336914,
+    "max": 11.754031091619765,
+    "complete": true,
+    "nstates": 324,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 9.3147572465311,
+    "max": 54.1830384336226,
+    "complete": true,
+    "nstates": 447,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.828139260404136
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-X2O5",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 14,
+   "nk": [
+    3,
+    3,
+    3
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-X2O5/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 3.988852544791686e-06,
+   "valence": {
+    "rms": 6.003265999847952,
+    "max": 25.072686311321313,
+    "bottom_ev": -5.0,
+    "nstates": 762
+   },
+   "occ15": {
+    "rms": 5.528519464037568,
+    "max": 25.072686311321313,
+    "bottom_ev": -20.828139260404136,
+    "nstates": 1296
+   },
+   "occ20": {
+    "rms": 5.528519464037568,
+    "max": 25.072686311321313,
+    "bottom_ev": -20.828139260404136,
+    "nstates": 1296
+   },
+   "cond2": {
+    "rms": 6.472650933945916,
+    "max": 12.901830290408256,
+    "complete": true,
+    "nstates": 288,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 6.897179826315086,
+    "max": 12.901830290408256,
+    "complete": true,
+    "nstates": 324,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 9.758572271378606,
+    "max": 19.217267496220103,
+    "complete": true,
+    "nstates": 447,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.828139260404136
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO3",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-XO3/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 1.56972279464698e-06,
+   "valence": {
+    "rms": 4.711889208787614,
+    "max": 14.4300946158058,
+    "bottom_ev": -5.0,
+    "nstates": 440
+   },
+   "occ15": {
+    "rms": 4.406997928334336,
+    "max": 14.4300946158058,
+    "bottom_ev": -18.533947286004885,
+    "nstates": 864
+   },
+   "occ20": {
+    "rms": 4.406997928334336,
+    "max": 14.4300946158058,
+    "bottom_ev": -20.0,
+    "nstates": 864
+   },
+   "cond2": {
+    "rms": 2.7862203751535666,
+    "max": 4.986440832420058,
+    "complete": true,
+    "nstates": 134,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 5.920005601317703,
+    "max": 13.112102628517697,
+    "complete": true,
+    "nstates": 201,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 15.505236750924729,
+    "max": 144.51386442824443,
+    "complete": true,
+    "nstates": 255,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -18.533947286004885
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "acwf-XO3",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 4,
+   "nk": [
+    4,
+    4,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/acwf-XO3/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 5.576198204952806e-06,
+   "valence": {
+    "rms": 4.883664413825932,
+    "max": 14.512616874121864,
+    "bottom_ev": -5.0,
+    "nstates": 440
+   },
+   "occ15": {
+    "rms": 4.062542103803237,
+    "max": 14.512616874121864,
+    "bottom_ev": -18.533947286004885,
+    "nstates": 864
+   },
+   "occ20": {
+    "rms": 4.062542103803237,
+    "max": 14.512616874121864,
+    "bottom_ev": -20.0,
+    "nstates": 864
+   },
+   "cond2": {
+    "rms": 4.108116976739104,
+    "max": 11.209766293910128,
+    "complete": true,
+    "nstates": 134,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 9.524853123947729,
+    "max": 17.8891191168864,
+    "complete": true,
+    "nstates": 201,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 14.276536092179262,
+    "max": 99.4953546573143,
+    "complete": true,
+    "nstates": 255,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -18.533947286004885
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Rh",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/exp-Rh/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 3.250190130578864e-06,
+   "valence": {
+    "rms": 3.901741894711532,
+    "max": 11.954044984562984,
+    "bottom_ev": -5.0,
+    "nstates": 419
+   },
+   "occ15": {
+    "rms": 5.019577534223003,
+    "max": 16.68137611000553,
+    "bottom_ev": -47.95979614469139,
+    "nstates": 565
+   },
+   "occ20": {
+    "rms": 5.019577534223003,
+    "max": 16.68137611000553,
+    "bottom_ev": -47.95979614469139,
+    "nstates": 565
+   },
+   "cond2": {
+    "rms": 3.8539238011386088,
+    "max": 10.78771338215212,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 4.033365171586912,
+    "max": 10.78771338215212,
+    "complete": true,
+    "nstates": 152,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 4.721104704104934,
+    "max": 10.78771338215212,
+    "complete": true,
+    "nstates": 224,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.95979614469139
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-Rh",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 1,
+   "nk": [
+    5,
+    5,
+    5
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/exp-Rh/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 3.758430785998444e-06,
+   "valence": {
+    "rms": 5.387382645089179,
+    "max": 13.643964953580223,
+    "bottom_ev": -5.0,
+    "nstates": 419
+   },
+   "occ15": {
+    "rms": 5.172281469721383,
+    "max": 13.643964953580223,
+    "bottom_ev": -47.95979614469139,
+    "nstates": 565
+   },
+   "occ20": {
+    "rms": 5.172281469721383,
+    "max": 13.643964953580223,
+    "bottom_ev": -47.95979614469139,
+    "nstates": 565
+   },
+   "cond2": {
+    "rms": 2.3946985441430635,
+    "max": 4.261955667164585,
+    "complete": true,
+    "nstates": 128,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 2.244180857687752,
+    "max": 4.261955667164585,
+    "complete": true,
+    "nstates": 152,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 2.591505044116374,
+    "max": 6.202578465396513,
+    "complete": true,
+    "nstates": 224,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -47.95979614469139
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-RhO2",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "reference": "QZ-RPA",
+   "natom": 6,
+   "nk": [
+    3,
+    3,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/exp-RhO2/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-1",
+   "status": "OK",
+   "min_overlap": 1.8350917270136704e-06,
+   "valence": {
+    "rms": 4.357633776210592,
+    "max": 13.480789695451634,
+    "bottom_ev": -5.0,
+    "nstates": 371
+   },
+   "occ15": {
+    "rms": 6.639086919153819,
+    "max": 13.480789695451634,
+    "bottom_ev": -20.06975792572845,
+    "nstates": 756
+   },
+   "occ20": {
+    "rms": 6.639086919153819,
+    "max": 13.480789695451634,
+    "bottom_ev": -20.06975792572845,
+    "nstates": 756
+   },
+   "cond2": {
+    "rms": 7.1488625245602035,
+    "max": 10.7551034131248,
+    "complete": true,
+    "nstates": 75,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 11.461139101614524,
+    "max": 20.9510566275366,
+    "complete": true,
+    "nstates": 179,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 16.076814434005854,
+    "max": 35.04640337881071,
+    "complete": true,
+    "nstates": 213,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.06975792572845
+  },
+  {
+   "element": "Rh",
+   "q": 17,
+   "potential_file": "GTH_POTENTIALS",
+   "cell": "exp-RhO2",
+   "variant": "datapr:aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "basis": "aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "reference": "QZ-RPA",
+   "natom": 6,
+   "nk": [
+    3,
+    3,
+    4
+   ],
+   "workdir": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/all_elements_occupied_20261209/Rh_q17/exp-RhO2/datapr_aug_aug-TZVP-MOLOPT-GTH-q17-tier-2",
+   "status": "OK",
+   "min_overlap": 4.921400529182112e-06,
+   "valence": {
+    "rms": 3.9048244801612726,
+    "max": 12.852136064688935,
+    "bottom_ev": -5.0,
+    "nstates": 371
+   },
+   "occ15": {
+    "rms": 5.032486395542527,
+    "max": 12.852136064688935,
+    "bottom_ev": -20.06975792572845,
+    "nstates": 756
+   },
+   "occ20": {
+    "rms": 5.032486395542527,
+    "max": 12.852136064688935,
+    "bottom_ev": -20.06975792572845,
+    "nstates": 756
+   },
+   "cond2": {
+    "rms": 9.68187408041699,
+    "max": 14.30306789473157,
+    "complete": true,
+    "nstates": 75,
+    "missing": 0
+   },
+   "cond5": {
+    "rms": 14.801337111512431,
+    "max": 25.15610761730258,
+    "complete": true,
+    "nstates": 179,
+    "missing": 0
+   },
+   "cond10": {
+    "rms": 17.602721748658308,
+    "max": 31.893688320387525,
+    "complete": true,
+    "nstates": 213,
+    "missing": 0
+   },
+   "d_shell_bottom_ev": -20.06975792572845
+  }
+ ]
+}

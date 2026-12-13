@@ -1,0 +1,50 @@
+ CELL| Vector a [angstrom]:       3.151     0.000     0.000   |a| =     3.151019
+ CELL| Vector b [angstrom]:      -1.576     2.729     0.000   |b| =     3.151019
+ CELL| Vector c [angstrom]:       0.000     0.000    12.324   |c| =    12.324074
+ CELL| Vector a [angstrom]:       3.151     0.000     0.000   |a| =     3.151019
+ CELL| Vector b [angstrom]:      -1.576     2.729     0.000   |b| =     3.151019
+ CELL| Vector c [angstrom]:       0.000     0.000    12.324   |c| =    12.324074
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119044229607567
+ CELL| Vector a [angstrom]:       3.151     0.000     0.000   |a| =     3.150784
+ CELL| Vector b [angstrom]:      -1.575     2.729     0.000   |b| =     3.150784
+ CELL| Vector c [angstrom]:       0.000     0.000    12.323   |c| =    12.323497
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119044549634197
+ OPT| Pressure deviation without constraint [bar]                -390.7987324839
+ OPT| Pressure deviation with constraint [bar]                   -103.5905215595
+ CELL| Vector a [angstrom]:       3.150     0.000     0.000   |a| =     3.150482
+ CELL| Vector b [angstrom]:      -1.575     2.728     0.000   |b| =     3.150482
+ CELL| Vector c [angstrom]:       0.000     0.000    12.321   |c| =    12.320766
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119045116443232
+ OPT| Pressure deviation without constraint [bar]                -285.1815109022
+ OPT| Pressure deviation with constraint [bar]                    110.7265509301
+ CELL| Vector a [angstrom]:       3.150     0.000     0.000   |a| =     3.150229
+ CELL| Vector b [angstrom]:      -1.575     2.728     0.000   |b| =     3.150229
+ CELL| Vector c [angstrom]:       0.000     0.000    12.314   |c| =    12.313675
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119046154312144
+ OPT| Pressure deviation without constraint [bar]                -120.3702964267
+ OPT| Pressure deviation with constraint [bar]                    321.9537441378
+ CELL| Vector a [angstrom]:       3.150     0.000     0.000   |a| =     3.150308
+ CELL| Vector b [angstrom]:      -1.575     2.728     0.000   |b| =     3.150308
+ CELL| Vector c [angstrom]:       0.000     0.000    12.304   |c| =    12.303857
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119047088523132
+ OPT| Pressure deviation without constraint [bar]                  25.5899883056
+ OPT| Pressure deviation with constraint [bar]                    340.5400179768
+ CELL| Vector a [angstrom]:       3.151     0.000     0.000   |a| =     3.150656
+ CELL| Vector b [angstrom]:      -1.575     2.729     0.000   |b| =     3.150656
+ CELL| Vector c [angstrom]:       0.000     0.000    12.298   |c| =    12.298205
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119047369887141
+ OPT| Pressure deviation without constraint [bar]                  49.4111807553
+ OPT| Pressure deviation with constraint [bar]                    155.6840527480
+ CELL| Vector a [angstrom]:       3.151     0.000     0.000   |a| =     3.150865
+ CELL| Vector b [angstrom]:      -1.575     2.729     0.000   |b| =     3.150865
+ CELL| Vector c [angstrom]:       0.000     0.000    12.298   |c| =    12.297781
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119047343978536
+ OPT| Pressure deviation without constraint [bar]                  13.7204349646
+ OPT| Pressure deviation with constraint [bar]                     23.8348674736
+ CELL| Vector a [angstrom]:       3.151     0.000     0.000   |a| =     3.150898
+ CELL| Vector b [angstrom]:      -1.575     2.729     0.000   |b| =     3.150898
+ CELL| Vector c [angstrom]:       0.000     0.000    12.298   |c| =    12.298155
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -178.119047491121279
+ OPT| Pressure deviation without constraint [bar]                   1.5023657121
+ OPT| Pressure deviation with constraint [bar]                     -0.0351500202
+ ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***

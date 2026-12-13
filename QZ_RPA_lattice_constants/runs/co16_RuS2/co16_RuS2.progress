@@ -1,0 +1,29 @@
+ CELL| Vector a [angstrom]:       5.602     0.000     0.000   |a| =     5.601826
+ CELL| Vector b [angstrom]:       0.000     5.602     0.000   |b| =     5.601826
+ CELL| Vector c [angstrom]:       0.000     0.000     5.602   |c| =     5.601826
+ CELL| Vector a [angstrom]:       5.602     0.000     0.000   |a| =     5.601826
+ CELL| Vector b [angstrom]:       0.000     5.602     0.000   |b| =     5.601826
+ CELL| Vector c [angstrom]:       0.000     0.000     5.602   |c| =     5.601826
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -460.030897582680268
+ CELL| Vector a [angstrom]:       5.636     0.000     0.000   |a| =     5.636185
+ CELL| Vector b [angstrom]:       0.000     5.636     0.000   |b| =     5.636185
+ CELL| Vector c [angstrom]:       0.000     0.000     5.636   |c| =     5.636185
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -460.030959722321029
+ OPT| Pressure deviation without constraint [bar]              -17267.7954746193
+ OPT| Pressure deviation with constraint [bar]                 -17267.7954746193
+ CELL| Vector a [angstrom]:       5.619     0.000     0.000   |a| =     5.618665
+ CELL| Vector b [angstrom]:       0.000     5.619     0.000   |b| =     5.618665
+ CELL| Vector c [angstrom]:       0.000     0.000     5.619   |c| =     5.618665
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -460.031313974898467
+ OPT| Pressure deviation without constraint [bar]                -616.4227412143
+ OPT| Pressure deviation with constraint [bar]                   -616.4227412143
+ CELL| Vector a [angstrom]:       5.618     0.000     0.000   |a| =     5.618046
+ CELL| Vector b [angstrom]:       0.000     5.618     0.000   |b| =     5.618046
+ CELL| Vector c [angstrom]:       0.000     0.000     5.618   |c| =     5.618046
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]           -460.031314930758526
+ OPT| Pressure deviation without constraint [bar]                  -3.5544896389
+ OPT| Pressure deviation with constraint [bar]                     -3.5544896389
+ ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***
+ CELL| Vector a [angstrom]:       5.618     0.000     0.000   |a| =     5.618046
+ CELL| Vector b [angstrom]:       0.000     5.618     0.000   |b| =     5.618046
+ CELL| Vector c [angstrom]:       0.000     0.000     5.618   |c| =     5.618046

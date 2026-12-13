@@ -1,0 +1,8 @@
+element,lattice,potential,basis,n_points,a_min,a_max,a0_rpa,B0_GPa,B0_prime,fit_rms_meV,a_exp,T_exp_K,a_exp_static,deviation_from_static_exp_pct,source_a_exp
+Na,bcc,GTH-HF-q9,QZ-RPA-METAL,7,4.0600,4.3000,4.1606,8.5,3.77,0.004,4.2250,5,4.2087,-1.14,"Zhang NJP 20, 063020 (2018) SI, Barrett 1956"
+K,bcc,GTH-HF-q9,QZ-RPA-METAL,7,5.0400,5.3400,5.1475,4.3,3.17,0.005,5.2250,5,5.2119,-1.24,"Zhang NJP 20, 063020 (2018) SI, Barrett 1956"
+Rb,bcc,GTH-HF-q9,QZ-RPA-METAL,7,5.3750,5.7050,5.5051,3.6,3.64,0.002,5.5850,5,5.5756,-1.26,"Zhang NJP 20, 063020 (2018) SI, Barrett 1956"
+Cs,bcc,GTH-HF-q9,QZ-RPA-METAL,7,5.7700,6.1300,6.0041,2.6,3.31,0.002,6.0450,5,6.0369,-0.54,"Barrett, Acta Cryst. 9, 671 (1956)"
+Ca,fcc,GTH-HF-q10,QZ-RPA-METAL,7,5.3150,5.6450,5.5658,19.3,3.46,0.013,5.5650,0,5.5547,+0.20,"Zhang NJP 20, 063020 (2018) SI, Anderson PRB 41, 3329 (1990)"
+Sr,fcc,GTH-HF-q10,QZ-RPA-METAL,7,5.7700,6.1300,6.0285,12.6,3.33,0.006,6.0480,0,6.0405,-0.20,"Zhang NJP 20, 063020 (2018) SI, Anderson PRB 41, 3329 (1990)"
+Ba,bcc,GTH-HF-q10,QZ-RPA-METAL,7,4.8100,5.1100,4.9873,9.6,2.67,0.033,5.0070,0,5.0031,-0.32,"Zhang NJP 20, 063020 (2018) SI, Anderson PRB 41, 3329 (1990)"

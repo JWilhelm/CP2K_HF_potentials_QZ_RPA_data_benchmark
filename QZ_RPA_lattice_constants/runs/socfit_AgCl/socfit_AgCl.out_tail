@@ -1,0 +1,200 @@
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ M. Graml, K. Zollner, D. Hernangómez-Pérez, P. E. Faria Junior, J. Wilhelm.
+ J. Chem. Theory Comput. 20, 2202-2208 (2024).
+ Low-scaling GW algorithm applied to twisted transition-metal dichalcogenide 
+ heterobilayers.
+ https://doi.org/10.1021/acs.jctc.3c01230
+
+ F. Stein, J. Hutter.
+ J. Chem. Phys. 160, 024120 (2024).
+ Massively parallel implementation of gradients within the random phase 
+ approximation: Application to the polymorphs of benzene.
+ https://doi.org/10.1063/5.0180704
+
+ A. Bussy, O. Schuett, J. Hutter.
+ J. Chem. Phys. 158, 164109 (2023).
+ Sparse tensor based nuclear gradients for periodic Hartree-Fock and low-scaling 
+ correlated wave function methods in the CP2K software package: A massively 
+ parallel and GPU accelerated implementation..
+ https://doi.org/10.1063/5.0144493
+
+ F. Stein, J. Hutter.
+ J. Chem. Phys. 156, 024120 (2022).
+ Double-hybrid density functionals for the condensed phase: Gradients, stress 
+ tensor, and auxiliary-density matrix method acceleration.
+ https://doi.org/10.1063/5.0082327
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ A. Togo, I. Tanaka.
+ arXiv, 1808.01590 (2018).
+ Spglib : a software library for crystal symmetry search.
+
+ G. L. Stoychev, A. A. Auer, F. Neese.
+ J. Chem. Theory Comput. 13, 554-562 (2017).
+ Automatic Generation of Auxiliary Basis Sets.
+ https://doi.org/10.1021/acs.jctc.6b01041
+
+ V. V. Rybkin, J. VandeVondele.
+ J. Chem. Theory Comput. 12, 2214-2223 (2016).
+ Spin-Unrestricted Second-Order Moller-Plesset (MP2) Forces for the Condensed 
+ Phase: From Molecular Radicals to F-Centers in Solids.
+ https://doi.org/10.1021/acs.jctc.6b00015
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ M. Del Ben, J. Hutter, J. VandeVondele.
+ J. Chem. Phys. 143, 102803 (2015).
+ Forces and stress in second order Moller-Plesset perturbation theory for 
+ condensed phase systems within the resolution-of-identity Gaussian and plane 
+ waves approach.
+ https://doi.org/10.1063/1.4919238
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ M. Del Ben, J. Hutter, J. VandeVondele.
+ J. Chem. Theory Comput. 8, 4177-4188 (2012).
+ Second-Order Moller-Plesset Perturbation Theory in the Condensed Phase: An 
+ Efficient and Massively Parallel Gaussian and Plane Waves Approach.
+ https://doi.org/10.1021/ct300531w
+
+ T. D. Kühne, M. Krack, F. R. Mohamed, M. Parrinello.
+ Phys. Rev. Lett. 98, 066401 (2007).
+ Efficient and accurate Car-Parrinello-like approach to Born-Oppenheimer 
+ molecular dynamics.
+ https://doi.org/10.1103/PhysRevLett.98.066401
+
+ J. VandeVondele, M. Krack, F. Mohamed, M. Parrinello, T. Chassaing, J. Hutter.
+ Comput. Phys. Commun. 167, 103-128 (2005).
+ QUICKSTEP: Fast and accurate density functional calculations using a mixed 
+ Gaussian and plane waves approach.
+ https://doi.org/10.1016/j.cpc.2004.12.014
+
+ M. Krack.
+ Theor. Chem. Acc. 114, 145-152 (2005).
+ Pseudopotentials for H to Kr optimized for gradient-corrected 
+ exchange-correlation functionals.
+ https://doi.org/10.1007/s00214-005-0655-y
+
+ J. Kolafa.
+ J. Comput. Chem. 25, 335-342 (2004).
+ Time-reversible always stable predictor-corrector method for molecular dynamics 
+ of polarizable molecules.
+ https://doi.org/10.1002/jcc.10385
+
+ C. Hartwigsen, S. Goedecker, J. Hutter.
+ Phys. Rev. B 58, 3641-3662 (1998).
+ Relativistic separable dual-space Gaussian pseudopotentials from H to Rn.
+ https://doi.org/10.1103/PhysRevB.58.3641
+
+ G. Lippert, J. Hutter, M. Parrinello.
+ Mol. Phys. 92, 477-487 (1997).
+ A hybrid Gaussian and plane wave density functional scheme.
+ https://doi.org/10.1080/002689797170220
+
+ S. Goedecker, M. Teter, J. Hutter.
+ Phys. Rev. B 54, 1703-1710 (1996).
+ Separable dual-space Gaussian pseudopotentials.
+ https://doi.org/10.1103/PhysRevB.54.1703
+
+ J. P. Perdew, K. Burke, M. Ernzerhof.
+ Phys. Rev. Lett. 77, 3865-3868 (1996).
+ Generalized gradient approximation made simple.
+ https://doi.org/10.1103/PhysRevLett.77.3865
+
+ R. H. Byrd, P. H. Lu, J. Nocedal, C. Y. Zhu.
+ SIAM J. Sci. Comput. 16, 1190-1208 (1995).
+ A Limited Memory Algorithm for Bound Constrained Optimization.
+ https://doi.org/10.1137/0916069
+
+ C.-L. Fu, K.-M. Ho.
+ Phys. Rev. B 28, 5480-5486 (1983).
+ First-principles calculation of the equilibrium ground-state properties of 
+ transition metals: Applications to Nb and Mo.
+ https://doi.org/10.1103/PhysRevB.28.5480
+
+ C. G. Broyden.
+ Math. Comput. 19, 577-593 (1965).
+ A class of methods for solving nonlinear simultaneous equations.
+ https://doi.org/10.1090/S0025-5718-1965-0198670-6
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.011    0.015 4479.586 4479.586
+ cp_cell_opt                          1  2.0    0.000    0.001 4479.440 4479.441
+ geoopt_bfgs                          1  3.0    0.027    0.030 4479.391 4479.394
+ cp_eval_at                           3  4.0    0.001    0.001 4479.358 4479.358
+ qs_energies                          3  5.7    0.003    0.004 4471.299 4471.343
+ mp2_main                             3  6.7    0.001    0.001 4437.728 4437.734
+ run_ri_rs_rpa                        3  7.7    0.001    0.001 4437.622 4437.628
+ rpa_calc_ri_rs_small_cell_full       3  8.7    0.000    0.000 4290.387 4290.443
+ qs_forces                            2  5.0    0.001    0.001 4194.501 4194.501
+ add_rpa_ri_rs_forces                 2 10.0    0.091    0.093 3140.402 3140.931
+ fit_coefficient_gradient             2 11.0    0.278    0.325 1695.958 1695.958
+ fit_rhs_gradient                     2 12.0 1318.850 1504.496 1654.899 1655.456
+ compute_rpa_theta                    2 11.0  149.353  151.958  771.654  771.693
+ prepare_ri_rs                        3  9.7    0.001    0.001  623.432  623.505
+ mp_sum_dv                        10550 14.6  288.483  544.868  288.483  544.868
+ add_grid_pair_matrices_times_v     496 12.0  437.177  451.100  524.846  538.558
+ compute_Z_lP_q                       3 10.7    0.264    0.269  495.263  495.302
+ compute_d_lP_R_analytic              3 11.7  322.339  412.536  462.110  462.111
+ build_green_pairs                  876 11.9  178.526  213.030  294.088  330.904
+ compute_chi                          3  9.7   27.580   30.243  320.604  320.698
+ copy_dbcsr_to_fm                 25145 13.0    0.745    0.830  278.537  288.874
+ rpa_relaxed_density_kp               2 11.0    0.086    0.088  278.950  279.460
+ apply_kernel_in_orbital_basis       28 12.0    0.144    0.149  278.853  279.365
+ mp_alltoall_i                    20926 15.1  264.480  277.339  264.480  277.339
+ dbcsr_to_fm_plan_create          20910 14.1    2.067   35.039  266.687  277.213
+ mp_alltoall_z11v                  5729 13.0  219.710  262.452  219.710  262.452
+ rskp_transform                    8424 13.6    9.868  236.776    9.868  236.776
+ compute_chi_z_adjoint                2 11.0   11.620   12.497  223.142  223.654
+ ao_images_at_owned_k                30 12.9    0.053    0.073  221.420  222.956
+ compute_W0                           3  9.7    4.546    5.107  184.854  184.924
+ sum_accumulator_over_rank_grou       3 12.7    1.251    1.326  135.631  178.743
+ mp_comm_split_type                  38 13.0  129.134  174.410  129.134  174.411
+ mp_send_dm2                        300 10.7   55.112  129.891   55.112  129.891
+ optimize_ri_rs_grid                  1 11.0    0.000    0.000  120.176  120.193
+ project_fft_pairs_to_chi            32 11.0   88.481  108.567   95.394  116.124
+ chi_zero_times_grid_vectors          5 12.4  109.304  111.621  113.541  113.555
+ compute_metric_coulomb_factor        3 10.7   13.766   15.353  104.450  106.410
+ k_grid_to_cell_fft                 929 11.9   92.274  102.045   92.274  102.045
+ optimize_grid_coordinates            1 12.0    2.640    4.410  101.146  101.146
+ spinor_orbitals_on_scf_mesh          3  8.7    0.005    0.005   97.576   97.578
+ evaluate_ri_rs_fit                  15 13.0    0.117    0.200   60.450   96.844
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 1
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-12 05:29:19.500
+ ***** ** ***  *** **   PROGRAM RAN ON                                    cn1842
+ **    ****   ******    PROGRAM RAN BY                                  eprop2d1
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3046916
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/hpc-prf-metdyn/eprop2d1_Jan/
+                                           54_Claude/gw_p43_rpa_rirs_small_cell_
+                                           full_kp/0245_rpa_soc_fitted_k

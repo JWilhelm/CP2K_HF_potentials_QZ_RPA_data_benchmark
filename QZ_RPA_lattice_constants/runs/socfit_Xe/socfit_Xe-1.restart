@@ -1,0 +1,133 @@
+ # Version information for this restart file 
+ # current date 2026-12-11 23:56:07.787
+ # current working dir /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0245_rpa_soc_fitted_k
+ # Program compiled at                                       2026-12-08 01:32:14
+ # Program compiled on                                                    login4
+ # Program compiled for                                                   x86_64
+ # Source code revision number                                           b2a4294
+ &GLOBAL
+   PRINT_LEVEL MEDIUM
+   PROJECT_NAME "socfit_Xe"
+   RUN_TYPE CELL_OPT
+ &END GLOBAL
+ &MOTION
+   &CELL_OPT
+     OPTIMIZER BFGS
+     MAX_ITER 60
+     MAX_FORCE  1.0000000000000000E-004
+     RMS_FORCE  5.0000000000000002E-005
+     STEP_START_VAL 1
+     KEEP_SPACE_GROUP T
+     EXTERNAL_PRESSURE  0.0000000000000000E+000
+     PRESSURE_TOLERANCE  1.0000000000000000E+001
+     &BFGS
+       RESTART_HESSIAN T
+       RESTART_FILE_NAME socfit_Xe_start.Hessian
+     &END BFGS
+   &END CELL_OPT
+ &END MOTION
+ &FORCE_EVAL
+   STRESS_TENSOR ANALYTICAL
+   &DFT
+     BASIS_SET_FILE_NAME BASIS_QZ_RPA_ALL_b0.10_v2
+     POTENTIAL_FILE_NAME POTENTIAL_GTH_HF_REV_SOCFIT
+     SORT_BASIS EXP
+     &SCF
+       MAX_SCF 400
+       EPS_SCF  1.0000000000000001E-005
+       CHOLESKY OFF
+       EPS_EIGVAL  9.9999999999999994E-012
+       ADDED_MOS "-1"
+       &MIXING T
+         METHOD BROYDEN_MIXING
+         ALPHA  2.0000000000000001E-001
+         BETA  5.0000000000000000E-001
+         NBUFFER 32
+       &END MIXING
+       &PRINT
+         &RESTART OFF
+         &END RESTART
+       &END PRINT
+     &END SCF
+     &QS
+       EPS_DEFAULT  9.9999999999999992E-025
+       METHOD GPW
+     &END QS
+     &MGRID
+       CUTOFF  1.0000000000000000E+003
+       REL_CUTOFF  6.0000000000000000E+001
+     &END MGRID
+     &XC
+       DENSITY_CUTOFF  1.0000000000000000E-010
+       GRADIENT_CUTOFF  1.0000000000000000E-010
+       TAU_CUTOFF  1.0000000000000000E-010
+       &XC_FUNCTIONAL NO_SHORTCUT
+         &PBE T
+         &END PBE
+       &END XC_FUNCTIONAL
+       &WF_CORRELATION
+         &RI_RS_RPA T
+           NUM_TIME_FREQ_POINTS 20
+           REGULARIZATION_RI  9.9999999999999995E-007
+           &RI_RS T
+             TIKHONOV  9.9999999999999995E-007
+             &GRID_OPTIMIZATION
+               RS_AO_RATIO  1.6000000000000000E+001
+             &END GRID_OPTIMIZATION
+           &END RI_RS
+           &AUTO_RI
+             RI_AO_RATIO  3.0000000000000000E+000
+           &END AUTO_RI
+         &END RI_RS_RPA
+       &END WF_CORRELATION
+     &END XC
+     &KPOINTS
+       SCHEME "MONKHORST-PACK" "6" "6" "6"
+       PARALLEL_GROUP_SIZE -1
+     &END KPOINTS
+     &SOC T
+     &END SOC
+   &END DFT
+   &SUBSYS
+     &CELL
+       A  0.0000000000000000E+000  3.0855547966840602E+000  3.0855547966840602E+000
+       B  3.0855547966840606E+000 -2.3500188843339489E-016  3.0855547966840602E+000
+       C  3.0855547966840624E+000  3.0855547966840633E+000 -2.1150169959005541E-015
+       CANONICALIZE FALSE
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END CELL
+     &COORD
+       Xe  0.0000000000000000E+000  0.0000000000000000E+000  0.0000000000000000E+000
+     &END COORD
+     &KIND "Xe"
+       BASIS_SET "QZ-RPA"
+       POTENTIAL "GTH-HF-REV-q8-SOC"
+       &POTENTIAL
+         2 6 0 0
+           5.5467530797516995E-001 1  8.0218727094955504E+000
+         3  SOC
+           5.3090548344541999E-001 3  2.2305127350062999E+000  1.2003779878754499E+000 -9.9851553290562001E-001
+                                                              -3.1715909663711899E+000  2.5781243713489399E+000
+                                                                                       -2.0451298530640001E+000
+           5.8029470838845998E-001 2  7.8349273795351004E-001  5.9123264360550998E-001
+                                                              -7.0595537632492000E-001
+                                      1.0771910470661999E-001 -6.9726865995640000E-002
+                                                               1.4636699475132001E-001
+           6.7566296845101004E-001 1  5.5808608892511002E-001
+                                      1.2469315970059000E-001
+         # Potential name: GTH-HF-REV-Q8-SOC for element symbol: XE
+         # Potential read from the potential filename: POTENTIAL_GTH_HF_REV_SOCFIT
+       &END POTENTIAL
+     &END KIND
+     &TOPOLOGY
+       NUMBER_OF_ATOMS 1
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END TOPOLOGY
+   &END SUBSYS
+   &PRINT
+     &FORCES ON
+     &END FORCES
+     &STRESS_TENSOR ON
+     &END STRESS_TENSOR
+   &END PRINT
+ &END FORCE_EVAL

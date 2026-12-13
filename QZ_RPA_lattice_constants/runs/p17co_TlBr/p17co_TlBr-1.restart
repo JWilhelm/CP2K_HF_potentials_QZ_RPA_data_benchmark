@@ -1,0 +1,148 @@
+ # Version information for this restart file 
+ # current date 2026-12-06 14:48:39.584
+ # current working dir /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co
+ # Program compiled at                                       2026-12-05 22:40:23
+ # Program compiled on                                                  n2login5
+ # Program compiled for                                                   x86_64
+ # Source code revision number                                           be31fa7
+ &GLOBAL
+   PRINT_LEVEL MEDIUM
+   PROJECT_NAME "p17co_TlBr"
+   RUN_TYPE CELL_OPT
+ &END GLOBAL
+ &MOTION
+   &CELL_OPT
+     OPTIMIZER BFGS
+     MAX_ITER 60
+     MAX_FORCE  1.0000000000000000E-004
+     RMS_FORCE  5.0000000000000002E-005
+     STEP_START_VAL 2
+     KEEP_SPACE_GROUP T
+     EXTERNAL_PRESSURE  0.0000000000000000E+000
+     PRESSURE_TOLERANCE  1.0000000000000000E+001
+     &BFGS
+       RESTART_HESSIAN T
+       RESTART_FILE_NAME p17co_TlBr_start.Hessian
+     &END BFGS
+   &END CELL_OPT
+ &END MOTION
+ &FORCE_EVAL
+   STRESS_TENSOR ANALYTICAL
+   &DFT
+     BASIS_SET_FILE_NAME BASIS_QZ_RPA_ALL_b0.10_v2
+     POTENTIAL_FILE_NAME POTENTIAL_GTH_HF_REV
+     SORT_BASIS EXP
+     &SCF
+       MAX_SCF 400
+       EPS_SCF  1.0000000000000001E-005
+       CHOLESKY OFF
+       EPS_EIGVAL  9.9999999999999994E-012
+       ADDED_MOS "-1"
+       &MIXING T
+         METHOD BROYDEN_MIXING
+         ALPHA  2.0000000000000001E-001
+         BETA  5.0000000000000000E-001
+         NBUFFER 32
+       &END MIXING
+       &PRINT
+         &RESTART OFF
+         &END RESTART
+       &END PRINT
+     &END SCF
+     &QS
+       EPS_DEFAULT  9.9999999999999992E-025
+       METHOD GPW
+     &END QS
+     &MGRID
+       CUTOFF  1.0000000000000000E+003
+       REL_CUTOFF  6.0000000000000000E+001
+     &END MGRID
+     &XC
+       DENSITY_CUTOFF  1.0000000000000000E-010
+       GRADIENT_CUTOFF  1.0000000000000000E-010
+       TAU_CUTOFF  1.0000000000000000E-010
+       &XC_FUNCTIONAL NO_SHORTCUT
+         &PBE T
+         &END PBE
+       &END XC_FUNCTIONAL
+       &WF_CORRELATION
+         &RI_RS_RPA T
+           NUM_TIME_FREQ_POINTS 20
+           REGULARIZATION_RI  9.9999999999999995E-007
+           &RI_RS T
+             TIKHONOV  9.9999999999999995E-007
+             &GRID_OPTIMIZATION
+               RS_AO_RATIO  1.6000000000000000E+001
+             &END GRID_OPTIMIZATION
+           &END RI_RS
+           &AUTO_RI
+             RI_AO_RATIO  3.0000000000000000E+000
+           &END AUTO_RI
+         &END RI_RS_RPA
+       &END WF_CORRELATION
+     &END XC
+     &KPOINTS
+       SCHEME "MONKHORST-PACK" "6" "6" "6"
+       PARALLEL_GROUP_SIZE -1
+     &END KPOINTS
+   &END DFT
+   &SUBSYS
+     &CELL
+       A  3.9590482234239928E+000  0.0000000000000000E+000  0.0000000000000000E+000
+       B  0.0000000000000000E+000  3.9590482234239928E+000  0.0000000000000000E+000
+       C  0.0000000000000000E+000  0.0000000000000000E+000  3.9590482234239928E+000
+       CANONICALIZE FALSE
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END CELL
+     &COORD
+       Tl  0.0000000000000000E+000  0.0000000000000000E+000  0.0000000000000000E+000
+       Br  1.9795241117119964E+000  1.9795241117119964E+000  1.9795241117119964E+000
+     &END COORD
+     &KIND "Br"
+       BASIS_SET "QZ-RPA"
+       POTENTIAL "GTH-HF-REV-q7"
+       &POTENTIAL
+         2 5 0 0
+           4.8931597935833998E-001 0
+         3
+           4.3874676452082001E-001 3  6.0792749508664503E+000  3.3049899822991002E-001 -1.2383827670427601E+000
+                                                              -2.4407331785250301E+000  3.1974890735851198E+000
+                                                                                       -2.5378711251566499E+000
+           4.5317246078163997E-001 2  2.4352144335021402E+000  5.2275293662416000E-001
+                                                              -6.1856447851651997E-001
+           5.6776989813622003E-001 1  5.5334943017494997E-001
+         # Potential name: GTH-HF-REV-Q7 for element symbol: BR
+         # Potential read from the potential filename: POTENTIAL_GTH_HF_REV
+       &END POTENTIAL
+     &END KIND
+     &KIND "Tl"
+       BASIS_SET "QZ-RPA"
+       POTENTIAL "GTH-HF-REV-q21"
+       &POTENTIAL
+         4 7 10 0
+           4.8151824574523999E-001 2  7.1645639997544102E+000  4.5909767307484001E-001
+         3
+           2.9318470747485997E-001 3 -5.7540015563900697E+000  2.6105026951804650E+001 -1.5176225645170859E+001
+                                                              -5.8381354467350050E+001  3.9184833311108179E+001
+                                                                                       -3.1306137143666341E+001
+           3.7503465817239001E-001 3 -5.9034805619175703E+000  4.7314548467823796E+000  2.9271055055706801E+000
+                                                              -6.8145643016514001E-001 -6.9267986626171796E+000
+                                                                                        4.8696308296058000E+000
+           3.4885037355478998E-001 2 -8.7332684740895292E+000  9.4919111452001896E+000
+                                                              -1.0795664163522940E+001
+         # Potential name: GTH-HF-REV-Q21 for element symbol: TL
+         # Potential read from the potential filename: POTENTIAL_GTH_HF_REV
+       &END POTENTIAL
+     &END KIND
+     &TOPOLOGY
+       NUMBER_OF_ATOMS 2
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END TOPOLOGY
+   &END SUBSYS
+   &PRINT
+     &FORCES ON
+     &END FORCES
+     &STRESS_TENSOR ON
+     &END STRESS_TENSOR
+   &END PRINT
+ &END FORCE_EVAL
