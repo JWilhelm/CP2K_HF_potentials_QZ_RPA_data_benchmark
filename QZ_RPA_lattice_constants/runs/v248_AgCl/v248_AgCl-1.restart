@@ -1,0 +1,144 @@
+ # Version information for this restart file 
+ # current date 2026-12-13 07:59:05.123
+ # current working dir 0248_variant_dec
+ # Program compiled at                                       2026-12-10 04:06:41
+ # Program compiled on                                                    -
+ # Program compiled for                                                   x86_64
+ # Source code revision number                                           1514dce
+ &GLOBAL
+   PRINT_LEVEL MEDIUM
+   PROJECT_NAME "v248_AgCl"
+   RUN_TYPE CELL_OPT
+ &END GLOBAL
+ &MOTION
+   &CELL_OPT
+     OPTIMIZER BFGS
+     MAX_ITER 60
+     MAX_FORCE  1.0000000000000000E-004
+     RMS_FORCE  5.0000000000000002E-005
+     STEP_START_VAL 2
+     KEEP_SPACE_GROUP T
+     EXTERNAL_PRESSURE  0.0000000000000000E+000
+     PRESSURE_TOLERANCE  1.0000000000000000E+001
+     &BFGS
+       RESTART_HESSIAN T
+       RESTART_FILE_NAME v248_AgCl_start.Hessian
+     &END BFGS
+   &END CELL_OPT
+ &END MOTION
+ &FORCE_EVAL
+   STRESS_TENSOR ANALYTICAL
+   &DFT
+     BASIS_SET_FILE_NAME BASIS_0142_PLUS_VARIANTS
+     POTENTIAL_FILE_NAME POTENTIAL_0142_PLUS_VARIANTS
+     SORT_BASIS EXP
+     &SCF
+       MAX_SCF 400
+       EPS_SCF  1.0000000000000001E-005
+       CHOLESKY OFF
+       EPS_EIGVAL  9.9999999999999994E-012
+       ADDED_MOS "-1"
+       &MIXING T
+         METHOD BROYDEN_MIXING
+         ALPHA  2.0000000000000001E-001
+         BETA  5.0000000000000000E-001
+         NBUFFER 32
+       &END MIXING
+       &PRINT
+         &RESTART OFF
+         &END RESTART
+       &END PRINT
+     &END SCF
+     &QS
+       EPS_DEFAULT  9.9999999999999992E-025
+       METHOD GPW
+     &END QS
+     &MGRID
+       CUTOFF  1.0000000000000000E+003
+       REL_CUTOFF  6.0000000000000000E+001
+     &END MGRID
+     &XC
+       DENSITY_CUTOFF  1.0000000000000000E-010
+       GRADIENT_CUTOFF  1.0000000000000000E-010
+       TAU_CUTOFF  1.0000000000000000E-010
+       &XC_FUNCTIONAL NO_SHORTCUT
+         &PBE T
+         &END PBE
+       &END XC_FUNCTIONAL
+       &WF_CORRELATION
+         &RI_RS_RPA T
+           NUM_TIME_FREQ_POINTS 20
+           REGULARIZATION_RI  9.9999999999999995E-007
+           &RI_RS T
+             TIKHONOV  9.9999999999999995E-007
+             &GRID_OPTIMIZATION
+               RS_AO_RATIO  1.6000000000000000E+001
+             &END GRID_OPTIMIZATION
+           &END RI_RS
+           &AUTO_RI
+             RI_AO_RATIO  3.0000000000000000E+000
+           &END AUTO_RI
+         &END RI_RS_RPA
+       &END WF_CORRELATION
+     &END XC
+     &KPOINTS
+       SCHEME "MONKHORST-PACK" "6" "6" "6"
+       PARALLEL_GROUP_SIZE -1
+     &END KPOINTS
+   &END DFT
+   &SUBSYS
+     &CELL
+       A  0.0000000000000000E+000  2.7741328614742375E+000  2.7741328614742375E+000
+       B  2.7741328614742362E+000  1.8800151074671592E-015  2.7741328614742384E+000
+       C  2.7741328614742362E+000  2.7741328614742367E+000  1.1750094421669745E-015
+       CANONICALIZE FALSE
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END CELL
+     &COORD
+       Ag  0.0000000000000000E+000  0.0000000000000000E+000  0.0000000000000000E+000
+       Cl  2.7741328614742362E+000  2.7741328614742380E+000  2.7741328614742384E+000
+     &END COORD
+     &KIND "Ag"
+       BASIS_SET "QZ-RPA-q11"
+       POTENTIAL "GTH-HF-q11"
+       &POTENTIAL
+         1 0 10 0
+           5.6854349603693999E-001 1 -1.0223015282870000E-001
+         3
+           5.2781878136717997E-001 3  9.3850694771244605E+000 -5.2742513519624703E+000  9.9705633890137002E-001
+                                                               8.3961834537165903E+000 -2.5743739437887201E+000
+                                                                                        2.0307852026960398E+000
+           6.3631536653623999E-001 2  3.9063817443161302E+000 -1.6857025190931700E+000
+                                                               2.0610939765678902E+000
+           4.2189883170973003E-001 2 -2.7342607756173098E+000 -4.3354827182165001E-001
+                                                               3.7940464657484002E-001
+         # Potential name: GTH-HF-Q11 for element symbol: AG
+         # Potential read from the potential filename: POTENTIAL_0142_PLUS_VARIANTS
+       &END POTENTIAL
+     &END KIND
+     &KIND "Cl"
+       BASIS_SET "QZ-RPA"
+       POTENTIAL "GTH-HF-REV-q7"
+       &POTENTIAL
+         2 5 0 0
+           4.1464589218582998E-001 1 -6.3291607509844603E+000
+         2
+           3.3982106506412002E-001 2  1.5109451743095409E+001 -4.9345208689634097E+000
+                                                               6.3735006531260501E+000
+           3.8001024602296002E-001 1  4.3368094257703298E+000
+         # Potential name: GTH-HF-REV-Q7 for element symbol: CL
+         # Potential read from the potential filename: POTENTIAL_0142_PLUS_VARIANTS
+       &END POTENTIAL
+     &END KIND
+     &TOPOLOGY
+       NUMBER_OF_ATOMS 2
+       MULTIPLE_UNIT_CELL 1 1 1
+     &END TOPOLOGY
+   &END SUBSYS
+   &PRINT
+     &FORCES ON
+     &END FORCES
+     &STRESS_TENSOR ON
+     &END STRESS_TENSOR
+   &END PRINT
+ &END FORCE_EVAL

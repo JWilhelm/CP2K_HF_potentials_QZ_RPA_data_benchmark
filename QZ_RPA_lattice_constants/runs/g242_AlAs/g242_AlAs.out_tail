@@ -192,9 +192,7 @@
  
  -------------------------------------------------------------------------------
   **** **** ******  **  PROGRAM ENDED AT                 2026-12-11 13:27:23.589
- ***** ** ***  *** **   PROGRAM RAN ON                                    cn0470
- **    ****   ******    PROGRAM RAN BY                                  eprop2d1
+ ***** ** ***  *** **   PROGRAM RAN ON                                    -
+ **    ****   ******    PROGRAM RAN BY                                  -
  ***** **    ** ** **   PROGRAM PROCESS ID                               1736691
-  **** **  *******  **  PROGRAM STOPPED IN /scratch/hpc-prf-metdyn/eprop2d1_Jan/
-                                           54_Claude/gw_p43_rpa_rirs_small_cell_
-                                           full_kp/0242_rerun_new_gth_hf
+  **** **  *******  **  PROGRAM STOPPED IN -

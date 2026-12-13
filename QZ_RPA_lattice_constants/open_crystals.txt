@@ -1,9 +1,9 @@
-C              continuation f255_C of r3co_C (stopped 5 Dec after evaluation 4 at -223 bar), Otus 4857095
-InSe           rerun f255_InSe with final In GTH-HF-q21 (old run: In rev2 refit), Otus 4857092, begins 13 Dec 00:00
-KTaO3          rerun f255_KTaO3 with final Ta GTH-HF-q13 (old run: Ta rev2 refit), Otus 4857093, begins 13 Dec 00:00
-MgOH2_brucite  rerun f255_MgOH2_brucite with final H QZ-RPA-AE (old run: diffuse test basis QZ-RPA-AE-DIFF), Otus 4857094
+C              continuation f255_C of r3co_C queued (old run stopped after evaluation 4 at -223 bar)
+InSe           rerun f255_InSe with final In GTH-HF-q21 queued (old run: In rev2 refit)
+KTaO3          rerun f255_KTaO3 with final Ta GTH-HF-q13 queued (old run: Ta rev2 refit)
+MgOH2_brucite  rerun f255_MgOH2_brucite with final H QZ-RPA-AE queued (old run: diffuse test basis QZ-RPA-AE-DIFF)
 MoO3           not converged, left out by Jan (~8.5 h per evaluation)
 PdO            not run
-ScF3           continuation f255_ScF3 of r3co_ScF3 (time limit 5 Dec in evaluation 4, +340 bar), Otus 4857108
+ScF3           continuation f255_ScF3 of r3co_ScF3 queued (old run hit the time limit in evaluation 4 at +340 bar)
 ScN            not run: PBE-D3 gap -0.015 eV on 9x9x9, AUTO_RI needs a positive gap
 YN             not run

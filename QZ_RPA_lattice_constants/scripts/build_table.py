@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """RPA lattice constants with the final data files (cp2k_data_updates): one row per crystal and lattice parameter.
-Input: runs.json from scan_runs.py (all converged CELL_OPTs on Otus, entries compared number by number with the final files).
+Input: runs.json from scan_runs.py (all converged CELL_OPTs, entries compared number by number with the final files).
 Standard rows: every kind uses the final QZ-RPA basis and the GTH-HF potential (alias GTH-HF) or the all-electron entry.
 Variant rows: final entries that are not the standard choice (Pb GTH-HF-q14 + QZ-RPA-q14, QZ-RPA-DEC-q<n>, other q).
-SOC column: the converged SOC twin of the same no-SOC run (0247 soc_<run>, or 0245 socfit_<crystal> started from it), if its
+SOC column: the converged SOC twin of the same no-SOC run (0255 soc_final_<run>, 0247 soc_<run>, or 0245 socfit_<crystal>), if its
 SOC potentials equal HF_SOC_POTENTIALS. Experiment and experiment without zero-point/thermal expansion: 0166 JSON + EXTRA below.
 Writes lattice_constants.csv, open_crystals.txt and prints the MAE."""
 import csv, json, math, sys
@@ -20,13 +20,13 @@ EXTRA = {("c_BN", "a"): ("3.607", "3.601", "exp Zhang 2018; static Klimes 2015")
          ("alpha_quartz", "c"): ("5.4047", None, "COD 9005017, 298 K, no correction"),
          ("CO2", "a"): ("5.5544", None, "near 6 K, no correction"),
          ("ScF3", "a"): ("4.026", None, "Greve 2010, 10 K, no correction (added to the set 30 Nov 2026)")}
-# why a crystal of the set has no converged run with final standard entries (state 12 Dec 2026 23:15)
+# why a crystal of the set has no converged run with final standard entries (state 13 Dec 2026)
 OPEN_REASON = {
-    "InSe": "rerun f255_InSe with final In GTH-HF-q21 (old run: In rev2 refit), Otus 4857092, begins 13 Dec 00:00",
-    "KTaO3": "rerun f255_KTaO3 with final Ta GTH-HF-q13 (old run: Ta rev2 refit), Otus 4857093, begins 13 Dec 00:00",
-    "MgOH2_brucite": "rerun f255_MgOH2_brucite with final H QZ-RPA-AE (old run: diffuse test basis QZ-RPA-AE-DIFF), Otus 4857094",
-    "C": "continuation f255_C of r3co_C (stopped 5 Dec after evaluation 4 at -223 bar), Otus 4857095",
-    "ScF3": "continuation f255_ScF3 of r3co_ScF3 (time limit 5 Dec in evaluation 4, +340 bar), Otus 4857108",
+    "InSe": "rerun f255_InSe with final In GTH-HF-q21 queued (old run: In rev2 refit)",
+    "KTaO3": "rerun f255_KTaO3 with final Ta GTH-HF-q13 queued (old run: Ta rev2 refit)",
+    "MgOH2_brucite": "rerun f255_MgOH2_brucite with final H QZ-RPA-AE queued (old run: diffuse test basis QZ-RPA-AE-DIFF)",
+    "C": "continuation f255_C of r3co_C queued (old run stopped after evaluation 4 at -223 bar)",
+    "ScF3": "continuation f255_ScF3 of r3co_ScF3 queued (old run hit the time limit in evaluation 4 at +340 bar)",
     "MoO3": "not converged, left out by Jan (~8.5 h per evaluation)",
     "PdO": "not run", "YN": "not run",
     "ScN": "not run: PBE-D3 gap -0.015 eV on 9x9x9, AUTO_RI needs a positive gap"}
@@ -108,6 +108,8 @@ for p, x in nosoc.items():
 
 
 def soc_twin(crystal, project):
+    if "soc_final_" + project in soc:  # twin with the final HF_SOC_POTENTIALS (0255 mk_soc_final.py)
+        return soc["soc_final_" + project]
     if "soc_" + project in soc:
         return soc["soc_" + project]
     main_set_run = not project.startswith(("h242_",) + VARIANT_PREFIX)  # 0245 socfit_ twins start from the 0142 run

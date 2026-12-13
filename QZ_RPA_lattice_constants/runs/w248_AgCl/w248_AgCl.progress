@@ -1,0 +1,20 @@
+ CELL| Vector a [angstrom]:       0.000     2.768     2.768   |a| =     3.914375
+ CELL| Vector b [angstrom]:       2.768    -0.000     2.768   |b| =     3.914375
+ CELL| Vector c [angstrom]:       2.768     2.768     0.000   |c| =     3.914375
+ CELL| Vector a [angstrom]:       0.000     2.768     2.768   |a| =     3.914375
+ CELL| Vector b [angstrom]:       2.768     0.000     2.768   |b| =     3.914375
+ CELL| Vector c [angstrom]:       2.768     2.768     0.000   |c| =     3.914375
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -53.758715054570651
+ CELL| Vector a [angstrom]:       0.000     2.771     2.771   |a| =     3.919373
+ CELL| Vector b [angstrom]:       2.771     0.000     2.771   |b| =     3.919373
+ CELL| Vector c [angstrom]:       2.771     2.771     0.000   |c| =     3.919373
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -53.758718781026474
+ OPT| Pressure deviation without constraint [bar]                  50.7279771539
+ OPT| Pressure deviation with constraint [bar]                     50.7279771539
+ CELL| Vector a [angstrom]:       0.000     2.772     2.772   |a| =     3.919509
+ CELL| Vector b [angstrom]:       2.772     0.000     2.772   |b| =     3.919509
+ CELL| Vector c [angstrom]:       2.772     2.772     0.000   |c| =     3.919509
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -53.758716741382862
+ OPT| Pressure deviation without constraint [bar]                   2.5389103506
+ OPT| Pressure deviation with constraint [bar]                      2.5389103506
+ ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***

@@ -1,0 +1,26 @@
+ CELL| Vector a [angstrom]:       0.000     2.939     2.939   |a| =     4.156439
+ CELL| Vector b [angstrom]:       2.939     0.000     2.939   |b| =     4.156439
+ CELL| Vector c [angstrom]:       2.939     2.939    -0.000   |c| =     4.156439
+ CELL| Vector a [angstrom]:       0.000     2.939     2.939   |a| =     4.156439
+ CELL| Vector b [angstrom]:       2.939     0.000     2.939   |b| =     4.156439
+ CELL| Vector c [angstrom]:       2.939     2.939    -0.000   |c| =     4.156439
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -64.657691349917783
+ CELL| Vector a [angstrom]:       0.000     2.971     2.971   |a| =     4.201690
+ CELL| Vector b [angstrom]:       2.971    -0.000     2.971   |b| =     4.201690
+ CELL| Vector c [angstrom]:       2.971     2.971    -0.000   |c| =     4.201690
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -64.658099026882368
+ OPT| Pressure deviation without constraint [bar]                -641.8221646846
+ OPT| Pressure deviation with constraint [bar]                   -641.8221646846
+ CELL| Vector a [angstrom]:       0.000     2.970     2.970   |a| =     4.200410
+ CELL| Vector b [angstrom]:       2.970     0.000     2.970   |b| =     4.200410
+ CELL| Vector c [angstrom]:       2.970     2.970     0.000   |c| =     4.200410
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -64.658099393339810
+ OPT| Pressure deviation without constraint [bar]                 -35.8196713438
+ OPT| Pressure deviation with constraint [bar]                    -35.8196713438
+ CELL| Vector a [angstrom]:       0.000     2.970     2.970   |a| =     4.200335
+ CELL| Vector b [angstrom]:       2.970    -0.000     2.970   |b| =     4.200335
+ CELL| Vector c [angstrom]:       2.970     2.970    -0.000   |c| =     4.200335
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -64.658099387907924
+ OPT| Pressure deviation without constraint [bar]                   0.0398367477
+ OPT| Pressure deviation with constraint [bar]                      0.0398367477
+ ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***

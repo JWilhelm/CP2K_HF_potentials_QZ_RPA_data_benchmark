@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
-"""Scan all converged RPA cell optimisations (CP2K "GEOMETRY OPTIMIZATION COMPLETED") of 0142/0230/0238/0242/0245/0247/0248 on Otus.
+"""Scan all converged RPA cell optimisations (CP2K "GEOMETRY OPTIMIZATION COMPLETED") of 0142/0230/0238/0242/0245/0247/0248 on the cluster.
 For each run: final cell from <project>-1.restart, last pressure deviation, number of evaluations, SOC on/off, and for every kind the
 basis/potential entry actually read (from the files named in the input or the inline &POTENTIAL), compared number by number with the
 final data files of cp2k_data_updates (final_<commit>/). Writes runs.json (one record per run)."""
 import glob, hashlib, json, os, re, sys
 
-ROOT = sys.argv[1]
-FINAL = sys.argv[2]
-DIRS = ["0142_rpa_benchmark_round1/rpa/*", "0230_rpa_soc_heavy_crystals", "0238_decontracted_hard_cases", "0242_rerun_new_gth_hf",
-        "0245_rpa_soc_fitted_k", "0247_soc_twins", "0248_variant_dec",
-        os.environ["RUNS_0255"]]  # f255 reruns (absolute path of 0255_qz_rpa_lattice_benchmark/runs)
 NUM = re.compile(r"^[-+]?(\d+\.?\d*|\.\d+)([EeDd][-+]?\d+)?$")
 
 
@@ -85,44 +80,53 @@ def restart_cell(path):
     return [vec["A"], vec["B"], vec["C"]]
 
 
-records = []
-for d in DIRS:
-    for out in sorted(glob.glob(os.path.join(ROOT, d, "*.out"))):
-        if not os.path.exists(out):
-            records.append(dict(out=os.path.relpath(out, ROOT), error="broken symlink"))
-            continue
-        txt = open(out, errors="replace").read()
-        if "GEOMETRY OPTIMIZATION COMPLETED" not in txt:
-            continue
-        inp = out[:-4] + ".inp"
-        if not os.path.exists(inp):
-            continue
-        try:
-            info = parse_input(inp)
-        except Exception as e:  # report, never skip silently
-            records.append(dict(out=os.path.relpath(out, ROOT), error="input parse: %s" % e))
-            continue
-        rst = os.path.join(os.path.dirname(out), info["project"] + "-1.restart")
-        p = re.findall(r"Pressure deviation with constraint \[bar\]\s+(\S+)", txt) or \
-            re.findall(r"Pressure deviation (?:without constraint )?\[bar\]\s+(\S+)", txt)
-        kinds = []
-        for k in info["kinds"]:
-            bf, bv = entry(k["element"], k["basis"], info["basis_files"]) if k["basis"] else (None, None)
-            if k["inline_potential"]:
-                pf, pv = "inline", k["inline_potential"]
-            else:
-                pf, pv = entry(k["element"], k["potential"], info["potential_files"]) if k["potential"] else (None, None)
-            pot_final_file = os.path.join(FINAL, "HF_SOC_POTENTIALS" if info["soc"] else "HF_POTENTIALS")
-            kinds.append(dict(k, inline_potential=bool(k["inline_potential"]), basis_file=bf, potential_file=pf,
-                              basis_final=final_names(k["element"], bv, os.path.join(FINAL, "BASIS_QZ_RPA")) if bv else None,
-                              potential_final=final_names(k["element"], pv, pot_final_file) if pv else None,
-                              potential_final_scalar=final_names(k["element"], pv, os.path.join(FINAL, "HF_POTENTIALS")) if pv else None))
-        records.append(dict(out=os.path.relpath(out, ROOT), inp=os.path.relpath(inp, ROOT), project=info["project"], soc=info["soc"],
-                            restart=os.path.relpath(rst, ROOT) if os.path.exists(rst) else None,
-                            cell=restart_cell(rst) if os.path.exists(rst) else None,
-                            pressure_bar=float(p[-1]) if p else None, evaluations=txt.count("ENERGY| Total FORCE_EVAL"),
-                            basis_files={os.path.basename(f): md5(f) for f in info["basis_files"]},
-                            potential_files={os.path.basename(f): md5(f) for f in info["potential_files"]}, kinds=kinds,
-                            mtime=os.path.getmtime(out)))
-json.dump(records, open("runs.json", "w"), indent=1)
-print(len(records), "converged runs;", sum("error" in r for r in records), "parse errors")
+if __name__ == "__main__":
+    ROOT, FINAL = sys.argv[1], sys.argv[2]
+    RUNS_DIR = os.path.abspath(os.environ["RUNS_0255"])
+    DIRS = ["0142_rpa_benchmark_round1/rpa/*", "0230_rpa_soc_heavy_crystals", "0238_decontracted_hard_cases", "0242_rerun_new_gth_hf",
+            "0245_rpa_soc_fitted_k", "0247_soc_twins", "0248_variant_dec",
+            RUNS_DIR]  # f255 and soc_final reruns (absolute path of 0255_qz_rpa_lattice_benchmark/runs)
+    rel = lambda path: ("0255_qz_rpa_lattice_benchmark/runs/" + os.path.relpath(path, RUNS_DIR) if path.startswith(RUNS_DIR + "/")
+                        else os.path.relpath(path, ROOT))  # no cluster paths in the published table
+    records = []
+    for d in DIRS:
+        for out in sorted(glob.glob(os.path.join(ROOT, d, "*.out"))):
+            if not os.path.exists(out):
+                records.append(dict(out=rel(out), error="broken symlink"))
+                continue
+            txt = open(out, errors="replace").read()
+            if "GEOMETRY OPTIMIZATION COMPLETED" not in txt:
+                continue
+            inp = out[:-4] + ".inp"
+            if not os.path.exists(inp):
+                continue
+            try:
+                info = parse_input(inp)
+            except Exception as e:  # report, never skip silently
+                records.append(dict(out=rel(out), error="input parse: %s" % e))
+                continue
+            rst = os.path.join(os.path.dirname(out), info["project"] + "-1.restart")
+            p = re.findall(r"Pressure deviation with constraint \[bar\]\s+(\S+)", txt) or \
+                re.findall(r"Pressure deviation (?:without constraint )?\[bar\]\s+(\S+)", txt)
+            kinds = []
+            for k in info["kinds"]:
+                bf, bv = entry(k["element"], k["basis"], info["basis_files"]) if k["basis"] else (None, None)
+                if k["inline_potential"]:
+                    pf, pv = "inline", k["inline_potential"]
+                else:
+                    pf, pv = entry(k["element"], k["potential"], info["potential_files"]) if k["potential"] else (None, None)
+                pot_final_file = os.path.join(FINAL, "HF_SOC_POTENTIALS" if info["soc"] else "HF_POTENTIALS")
+                kinds.append(dict(k, inline_potential=bool(k["inline_potential"]), basis_file=bf and rel(bf),
+                                  potential_file=pf if pf in (None, "inline") else rel(pf),
+                                  basis_final=final_names(k["element"], bv, os.path.join(FINAL, "BASIS_QZ_RPA")) if bv else None,
+                                  potential_final=final_names(k["element"], pv, pot_final_file) if pv else None,
+                                  potential_final_scalar=final_names(k["element"], pv, os.path.join(FINAL, "HF_POTENTIALS")) if pv else None))
+            records.append(dict(out=rel(out), inp=rel(inp), project=info["project"], soc=info["soc"],
+                                restart=rel(rst) if os.path.exists(rst) else None,
+                                cell=restart_cell(rst) if os.path.exists(rst) else None,
+                                pressure_bar=float(p[-1]) if p else None, evaluations=txt.count("ENERGY| Total FORCE_EVAL"),
+                                basis_files={os.path.basename(f): md5(f) for f in info["basis_files"]},
+                                potential_files={os.path.basename(f): md5(f) for f in info["potential_files"]}, kinds=kinds,
+                                mtime=os.path.getmtime(out)))
+    json.dump(records, open("runs.json", "w"), indent=1)
+    print(len(records), "converged runs;", sum("error" in r for r in records), "parse errors")

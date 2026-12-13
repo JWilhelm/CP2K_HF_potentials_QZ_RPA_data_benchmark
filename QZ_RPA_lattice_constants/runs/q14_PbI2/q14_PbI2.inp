@@ -1,8 +1,8 @@
  # Version information for this restart file 
  # current date 2026-12-06 10:09:29.814
- # current working dir /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co_otus
+ # current working dir 0142_rpa_benchmark_round1/rpa/b10co_otus
  # Program compiled at                                       2026-12-05 11:04:12
- # Program compiled on                                                    login3
+ # Program compiled on                                                    -
  # Program compiled for                                                   x86_64
  # Source code revision number                                          fe4770ad
  &GLOBAL

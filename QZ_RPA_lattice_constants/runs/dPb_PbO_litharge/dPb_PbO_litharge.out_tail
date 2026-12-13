@@ -192,9 +192,7 @@
  
  -------------------------------------------------------------------------------
   **** **** ******  **  PROGRAM ENDED AT                 2026-12-12 14:49:29.657
- ***** ** ***  *** **   PROGRAM RAN ON                                    cn0662
- **    ****   ******    PROGRAM RAN BY                                  eprop2d1
+ ***** ** ***  *** **   PROGRAM RAN ON                                    -
+ **    ****   ******    PROGRAM RAN BY                                  -
  ***** **    ** ** **   PROGRAM PROCESS ID                               1587215
-  **** **  *******  **  PROGRAM STOPPED IN /scratch/hpc-prf-metdyn/eprop2d1_Jan/
-                                           54_Claude/gw_p43_rpa_rirs_small_cell_
-                                           full_kp/0238_decontracted_hard_cases
+  **** **  *******  **  PROGRAM STOPPED IN -

@@ -1,8 +1,8 @@
  # Version information for this restart file 
  # current date 2026-12-12 09:23:10.217
- # current working dir /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf
+ # current working dir 0242_rerun_new_gth_hf
  # Program compiled at                                       2026-12-10 04:06:41
- # Program compiled on                                                    cn1844
+ # Program compiled on                                                    -
  # Program compiled for                                                   x86_64
  # Source code revision number                                           1514dce
  &GLOBAL

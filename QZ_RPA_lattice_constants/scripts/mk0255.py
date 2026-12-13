@@ -5,7 +5,7 @@ the diffuse test basis QZ-RPA-AE-DIFF), diamond (r3co_C stopped after evaluation
 evaluation 4 at +340 bar); diamond and ScF3 continue from their last restart. PbS, PbI2 with Pb QZ-RPA-DEC (f5e3abd) from the converged
 standard run.
 Start = final cell + atoms (.restart) and BFGS Hessian (version 1) of the 0142 run, same numerics; inline &POTENTIAL copies removed,
-potential names GTH-HF-REV-q<n>[-rev2] -> GTH-HF-q<n> of HF_POTENTIALS. Run in <dyncrys>/0255_qz_rpa_lattice_benchmark/runs."""
+potential names GTH-HF-REV-q<n>[-rev2] -> GTH-HF-q<n> of HF_POTENTIALS. Run in 0255_qz_rpa_lattice_benchmark/runs."""
 import os, re, shutil, sys
 from hessian_v2_to_v1 import hessian_v2_to_v1
 

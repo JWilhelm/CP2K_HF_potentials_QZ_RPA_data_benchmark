@@ -191,10 +191,7 @@
  
  -------------------------------------------------------------------------------
   **** **** ******  **  PROGRAM ENDED AT                 2026-12-11 13:56:55.058
- ***** ** ***  *** **   PROGRAM RAN ON                                   lcn1504
- **    ****   ******    PROGRAM RAN BY                                  eprop2d1
+ ***** ** ***  *** **   PROGRAM RAN ON                                   -
+ **    ****   ******    PROGRAM RAN BY                                  -
  ***** **    ** ** **   PROGRAM PROCESS ID                               2572093
-  **** **  *******  **  PROGRAM STOPPED IN /scratch/hpc-prf-metdyn/eprop2d1_Jan/
-                                           54_Claude/gw_p43_rpa_rirs_small_cell_
-                                           full_kp/0142_rpa_benchmark_round1/rpa
-                                           /b10co_otus
+  **** **  *******  **  PROGRAM STOPPED IN -
