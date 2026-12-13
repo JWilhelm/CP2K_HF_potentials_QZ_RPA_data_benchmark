@@ -14792,6 +14792,79 @@
   "mtime": 1796992691.13908
  },
  {
+  "out": "0242_rerun_new_gth_hf/d14_PbI2.out",
+  "inp": "0242_rerun_new_gth_hf/d14_PbI2.inp",
+  "project": "d14_PbI2",
+  "soc": false,
+  "restart": "0242_rerun_new_gth_hf/d14_PbI2-1.restart",
+  "cell": [
+   [
+    4.5916027906588965,
+    0.0,
+    0.0
+   ],
+   [
+    -2.29580139532945,
+    3.976444660798127,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    6.981940220789593
+   ]
+  ],
+  "pressure_bar": 0.5891973368,
+  "evaluations": 4,
+  "basis_files": {
+   "BASIS_QZ_RPA_DEC14": "9863ed6a25cac5cb92f2504c992e4f7c"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_HUTTER": "a46090262137ae864ee9da648b6970c5"
+  },
+  "kinds": [
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_DEC14",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/HF_POTENTIALS_HUTTER",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ]
+   },
+   {
+    "label": "Pb",
+    "element": "Pb",
+    "basis": "QZ-RPA-DEC-q14",
+    "potential": "GTH-HF-q14",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_DEC14",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/HF_POTENTIALS_HUTTER",
+    "basis_final": [
+     "QZ-RPA-DEC-q14"
+    ],
+    "potential_final": [
+     "GTH-HF-q14"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF-q14"
+    ]
+   }
+  ],
+  "mtime": 1797140673.0862646
+ },
+ {
   "out": "0242_rerun_new_gth_hf/g242_AlAs.out",
   "inp": "0242_rerun_new_gth_hf/g242_AlAs.inp",
   "project": "g242_AlAs",
@@ -18051,6 +18124,283 @@
   "mtime": 1797089448.8595817
  },
  {
+  "out": "0247_soc_twins/soc_dec_PbO_litharge.out",
+  "inp": "0247_soc_twins/soc_dec_PbO_litharge.inp",
+  "project": "soc_dec_PbO_litharge",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_dec_PbO_litharge-1.restart",
+  "cell": [
+   [
+    4.013780358745963,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    4.013780358745963,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    4.781760670006636
+   ]
+  ],
+  "pressure_bar": 1.4684866906,
+  "evaluations": 5,
+  "basis_files": {
+   "BASIS_QZ_RPA_ALL_b0.10_v2_DEC": "612289cf7b345136da1fcbf41b0000cf"
+  },
+  "potential_files": {
+   "POTENTIAL_GTH_HF_REV_SOCFIT_F": "517d035d8a1163fcd72d3460460051f6"
+  },
+  "kinds": [
+   {
+    "label": "O",
+    "element": "O",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q6-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0238_decontracted_hard_cases/BASIS_QZ_RPA_ALL_b0.10_v2_DEC",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOCFIT_F",
+    "basis_final": [],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ]
+   },
+   {
+    "label": "Pb",
+    "element": "Pb",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q22-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0238_decontracted_hard_cases/BASIS_QZ_RPA_ALL_b0.10_v2_DEC",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOCFIT_F",
+    "basis_final": [
+     "QZ-RPA-DEC"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q22"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797116178.2134163
+ },
+ {
+  "out": "0247_soc_twins/soc_g242_AlAs.out",
+  "inp": "0247_soc_twins/soc_g242_AlAs.inp",
+  "project": "soc_g242_AlAs",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_AlAs-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.836024252306513,
+    2.836024252306513
+   ],
+   [
+    2.836024252306513,
+    -9.400075537335796e-16,
+    2.8360242523065127
+   ],
+   [
+    2.8360242523065136,
+    2.8360242523065127,
+    7.050056653001846e-16
+   ]
+  ],
+  "pressure_bar": -1.3739538218,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Al",
+    "element": "Al",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q11-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q11"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "As",
+    "element": "As",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q5-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q5"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797137527.9658945
+ },
+ {
+  "out": "0247_soc_twins/soc_g242_AlP.out",
+  "inp": "0247_soc_twins/soc_g242_AlP.inp",
+  "project": "soc_g242_AlP",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_AlP-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.728809465116715,
+    2.728809465116715
+   ],
+   [
+    2.7288094651167145,
+    2.350018884333949e-16,
+    2.7288094651167145
+   ],
+   [
+    2.728809465116715,
+    2.7288094651167136,
+    4.700037768667898e-16
+   ]
+  ],
+  "pressure_bar": -1.6412338789,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Al",
+    "element": "Al",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q11-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q11"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "P",
+    "element": "P",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q5-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q5"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797137953.2423363
+ },
+ {
+  "out": "0247_soc_twins/soc_g242_AlSb.out",
+  "inp": "0247_soc_twins/soc_g242_AlSb.inp",
+  "project": "soc_g242_AlSb",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_AlSb-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.071158989163081,
+    3.071158989163081
+   ],
+   [
+    3.071158989163081,
+    -7.050056653001846e-16,
+    3.0711589891630804
+   ],
+   [
+    3.0711589891630813,
+    3.0711589891630813,
+    -2.350018884333949e-16
+   ]
+  ],
+  "pressure_bar": -0.5654828012,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Al",
+    "element": "Al",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q11-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q11"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "Sb",
+    "element": "Sb",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q5-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q5"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797136922.3820808
+ },
+ {
   "out": "0247_soc_twins/soc_g242_CaF2.out",
   "inp": "0247_soc_twins/soc_g242_CaF2.inp",
   "project": "soc_g242_CaF2",
@@ -18185,6 +18535,262 @@
   "mtime": 1797089082.9621553
  },
  {
+  "out": "0247_soc_twins/soc_g242_CsI.out",
+  "inp": "0247_soc_twins/soc_g242_CsI.inp",
+  "project": "soc_g242_CsI",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_CsI-1.restart",
+  "cell": [
+   [
+    4.516372517613563,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    4.516372517613563,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    4.516372517613563
+   ]
+  ],
+  "pressure_bar": -0.572528318,
+  "evaluations": 4,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Cs",
+    "element": "Cs",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q9-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797136903.6379006
+ },
+ {
+  "out": "0247_soc_twins/soc_g242_CuI.out",
+  "inp": "0247_soc_twins/soc_g242_CuI.inp",
+  "project": "soc_g242_CuI",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_CuI-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.0255870373338225,
+    3.0255870373338225
+   ],
+   [
+    3.025587037333823,
+    -1.4100113306003693e-15,
+    3.025587037333822
+   ],
+   [
+    3.025587037333823,
+    3.025587037333823,
+    -1.6450132190337642e-15
+   ]
+  ],
+  "pressure_bar": -0.2949577238,
+  "evaluations": 4,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Cu",
+    "element": "Cu",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q19-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q19"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797139944.4675677
+ },
+ {
+  "out": "0247_soc_twins/soc_g242_InP.out",
+  "inp": "0247_soc_twins/soc_g242_InP.inp",
+  "project": "soc_g242_InP",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_InP-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.9489331734445416,
+    2.9489331734445416
+   ],
+   [
+    2.948933173444541,
+    9.400075537335796e-16,
+    2.9489331734445425
+   ],
+   [
+    2.9489331734445416,
+    2.9489331734445416,
+    4.700037768667898e-16
+   ]
+  ],
+  "pressure_bar": 0.2954865481,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "In",
+    "element": "In",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q21-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q21"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "P",
+    "element": "P",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q5-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q5"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797139331.4042456
+ },
+ {
+  "out": "0247_soc_twins/soc_g242_RbI.out",
+  "inp": "0247_soc_twins/soc_g242_RbI.inp",
+  "project": "soc_g242_RbI",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_g242_RbI-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.6476405942729535,
+    3.6476405942729535
+   ],
+   [
+    3.647640594272953,
+    -4.700037768667898e-16,
+    3.6476405942729526
+   ],
+   [
+    3.647640594272955,
+    3.647640594272952,
+    1.4100113306003693e-15
+   ]
+  ],
+  "pressure_bar": 0.0258501222,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "Rb",
+    "element": "Rb",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q9-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q9"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797136301.8870585
+ },
+ {
   "out": "0247_soc_twins/soc_h242_CaF2.out",
   "inp": "0247_soc_twins/soc_h242_CaF2.inp",
   "project": "soc_h242_CaF2",
@@ -18255,6 +18861,78 @@
    }
   ],
   "mtime": 1797090489.4501028
+ },
+ {
+  "out": "0247_soc_twins/soc_h242_CaO.out",
+  "inp": "0247_soc_twins/soc_h242_CaO.inp",
+  "project": "soc_h242_CaO",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_h242_CaO-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.4034722549072893,
+    2.4034722549072893
+   ],
+   [
+    2.4034722549072893,
+    -4.700037768667898e-16,
+    2.403472254907289
+   ],
+   [
+    2.4034722549072898,
+    2.4034722549072893,
+    -1.1750094421669745e-15
+   ]
+  ],
+  "pressure_bar": -4.1315052442,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_SOC": "251cf6d716ffe8305ec1a4129009945a"
+  },
+  "kinds": [
+   {
+    "label": "Ca",
+    "element": "Ca",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q10-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q10"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "O",
+    "element": "O",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q6-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ]
+   }
+  ],
+  "mtime": 1797127069.9727106
  },
  {
   "out": "0247_soc_twins/soc_h242_CdTe.out",
@@ -18395,6 +19073,213 @@
   "mtime": 1797086410.7783897
  },
  {
+  "out": "0247_soc_twins/soc_h242_CuI.out",
+  "inp": "0247_soc_twins/soc_h242_CuI.inp",
+  "project": "soc_h242_CuI",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_h242_CuI-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.0201231835904587,
+    3.0201231835904587
+   ],
+   [
+    3.0201231835904605,
+    4.700037768667898e-16,
+    3.0201231835904605
+   ],
+   [
+    3.0201231835904583,
+    3.020123183590461,
+    1.4100113306003693e-15
+   ]
+  ],
+  "pressure_bar": 1.2785889051,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_SOC": "251cf6d716ffe8305ec1a4129009945a"
+  },
+  "kinds": [
+   {
+    "label": "Cu",
+    "element": "Cu",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q19-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q19"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797129186.790057
+ },
+ {
+  "out": "0247_soc_twins/soc_h242_PbI2.out",
+  "inp": "0247_soc_twins/soc_h242_PbI2.inp",
+  "project": "soc_h242_PbI2",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_h242_PbI2-1.restart",
+  "cell": [
+   [
+    4.521584694974377,
+    0.0,
+    0.0
+   ],
+   [
+    -2.260792347487191,
+    3.9158072112107223,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    7.028779253571101
+   ]
+  ],
+  "pressure_bar": 0.6218735002,
+  "evaluations": 4,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_SOC": "251cf6d716ffe8305ec1a4129009945a"
+  },
+  "kinds": [
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "Pb",
+    "element": "Pb",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q22-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q22"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797133782.8861578
+ },
+ {
+  "out": "0247_soc_twins/soc_h242_RbI.out",
+  "inp": "0247_soc_twins/soc_h242_RbI.inp",
+  "project": "soc_h242_RbI",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_h242_RbI-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.6483585690661404,
+    3.6483585690661404
+   ],
+   [
+    3.6483585690661395,
+    2.350018884333949e-16,
+    3.64835856906614
+   ],
+   [
+    3.648358569066141,
+    3.64835856906614,
+    -4.700037768667898e-16
+   ]
+  ],
+  "pressure_bar": 0.0219204487,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_SOC": "251cf6d716ffe8305ec1a4129009945a"
+  },
+  "kinds": [
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "Rb",
+    "element": "Rb",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q9-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q9"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797123922.4772542
+ },
+ {
   "out": "0247_soc_twins/soc_o18co_XeF2.out",
   "inp": "0247_soc_twins/soc_o18co_XeF2.inp",
   "project": "soc_o18co_XeF2",
@@ -18467,6 +19352,314 @@
   "mtime": 1797108832.146262
  },
  {
+  "out": "0247_soc_twins/soc_p17co_CdTe.out",
+  "inp": "0247_soc_twins/soc_p17co_CdTe.inp",
+  "project": "soc_p17co_CdTe",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_p17co_CdTe-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.25045012273889,
+    3.25045012273889
+   ],
+   [
+    3.25045012273889,
+    0.0,
+    3.2504501227388896
+   ],
+   [
+    3.2504501227388896,
+    3.250450122738889,
+    0.0
+   ]
+  ],
+  "pressure_bar": 0.2679895215,
+  "evaluations": 4,
+  "basis_files": {
+   "BASIS_QZ_RPA_ALL_b0.10_v2": "5a9b66b65f68e890159a326710acc4eb"
+  },
+  "potential_files": {
+   "POTENTIAL_GTH_HF_REV_SOC": "34da3db36cc808b972d37105546a42b3"
+  },
+  "kinds": [
+   {
+    "label": "Cd",
+    "element": "Cd",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q20-rev2-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "Te",
+    "element": "Te",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q6-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797140405.4397233
+ },
+ {
+  "out": "0247_soc_twins/soc_p17co_CsI.out",
+  "inp": "0247_soc_twins/soc_p17co_CsI.inp",
+  "project": "soc_p17co_CsI",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_p17co_CsI-1.restart",
+  "cell": [
+   [
+    4.518044755374362,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    4.518044755374362,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    4.518044755374362
+   ]
+  ],
+  "pressure_bar": -2.7527720787,
+  "evaluations": 5,
+  "basis_files": {
+   "BASIS_QZ_RPA_ALL_b0.10_v2": "5a9b66b65f68e890159a326710acc4eb"
+  },
+  "potential_files": {
+   "POTENTIAL_GTH_HF_REV_SOC": "34da3db36cc808b972d37105546a42b3"
+  },
+  "kinds": [
+   {
+    "label": "Cs",
+    "element": "Cs",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q9-rev2-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "I",
+    "element": "I",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q7-rev2-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797139194.0452728
+ },
+ {
+  "out": "0247_soc_twins/soc_p17co_KBr.out",
+  "inp": "0247_soc_twins/soc_p17co_KBr.inp",
+  "project": "soc_p17co_KBr",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_p17co_KBr-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.276474965889292,
+    3.276474965889292
+   ],
+   [
+    3.276474965889292,
+    0.0,
+    3.276474965889292
+   ],
+   [
+    3.276474965889291,
+    3.276474965889293,
+    -4.700037768667898e-16
+   ]
+  ],
+  "pressure_bar": -0.2585763705,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_ALL_b0.10_v2": "5a9b66b65f68e890159a326710acc4eb"
+  },
+  "potential_files": {
+   "POTENTIAL_GTH_HF_REV_SOC": "34da3db36cc808b972d37105546a42b3"
+  },
+  "kinds": [
+   {
+    "label": "Br",
+    "element": "Br",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "K",
+    "element": "K",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q9-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q9"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797140456.4866662
+ },
+ {
+  "out": "0247_soc_twins/soc_p17co_Kr.out",
+  "inp": "0247_soc_twins/soc_p17co_Kr.inp",
+  "project": "soc_p17co_Kr",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_p17co_Kr-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.834660701620634,
+    2.834660701620634
+   ],
+   [
+    2.834660701620634,
+    0.0,
+    2.834660701620634
+   ],
+   [
+    2.834660701620633,
+    2.834660701620634,
+    2.8200226612007385e-15
+   ]
+  ],
+  "pressure_bar": 0.967813985,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_ALL_b0.10_v2": "5a9b66b65f68e890159a326710acc4eb"
+  },
+  "potential_files": {
+   "POTENTIAL_GTH_HF_REV_SOC": "34da3db36cc808b972d37105546a42b3"
+  },
+  "kinds": [
+   {
+    "label": "Kr",
+    "element": "Kr",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q8-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q8"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797140246.7249553
+ },
+ {
+  "out": "0247_soc_twins/soc_p24co_AlAs.out",
+  "inp": "0247_soc_twins/soc_p24co_AlAs.inp",
+  "project": "soc_p24co_AlAs",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_p24co_AlAs-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.8348833125542594,
+    2.8348833125542594
+   ],
+   [
+    2.8348833125542594,
+    -2.350018884333949e-16,
+    2.834883312554259
+   ],
+   [
+    2.834883312554259,
+    2.8348833125542585,
+    -4.700037768667898e-16
+   ]
+  ],
+  "pressure_bar": -0.0361574615,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_ALL_b0.10_v2": "5a9b66b65f68e890159a326710acc4eb"
+  },
+  "potential_files": {
+   "POTENTIAL_GTH_HF_REV_SOC": "34da3db36cc808b972d37105546a42b3"
+  },
+  "kinds": [
+   {
+    "label": "Al",
+    "element": "Al",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q11-rev2-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "As",
+    "element": "As",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-REV-q5-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co/BASIS_QZ_RPA_ALL_b0.10_v2",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/POTENTIAL_GTH_HF_REV_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q5"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797140340.2991676
+ },
+ {
   "out": "0247_soc_twins/soc_q14_PbI2.out",
   "inp": "0247_soc_twins/soc_q14_PbI2.inp",
   "project": "soc_q14_PbI2",
@@ -18533,5 +19726,279 @@
    }
   ],
   "mtime": 1797091621.464845
+ },
+ {
+  "out": "0247_soc_twins/soc_xbH_CaF2.out",
+  "inp": "0247_soc_twins/soc_xbH_CaF2.inp",
+  "project": "soc_xbH_CaF2",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_xbH_CaF2-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.71881611027258,
+    2.71881611027258
+   ],
+   [
+    2.718816110272579,
+    0.0,
+    2.7188161102725794
+   ],
+   [
+    2.7188161102725807,
+    2.7188161102725794,
+    2.350018884333949e-16
+   ]
+  ],
+  "pressure_bar": 0.1575578115,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Ca",
+    "element": "Ca",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q10-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "F",
+    "element": "F",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q7-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF",
+     "GTH-HF-q7"
+    ]
+   }
+  ],
+  "mtime": 1797131816.963389
+ },
+ {
+  "out": "0247_soc_twins/soc_xbH_CaO.out",
+  "inp": "0247_soc_twins/soc_xbH_CaO.inp",
+  "project": "soc_xbH_CaO",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_xbH_CaO-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.395920964131884,
+    2.395920964131884
+   ],
+   [
+    2.395920964131885,
+    4.700037768667898e-16,
+    2.3959209641318844
+   ],
+   [
+    2.395920964131884,
+    2.395920964131885,
+    9.400075537335796e-16
+   ]
+  ],
+  "pressure_bar": -0.5623297605,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Ca",
+    "element": "Ca",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q10-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "O",
+    "element": "O",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q6-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ]
+   }
+  ],
+  "mtime": 1797131513.3813617
+ },
+ {
+  "out": "0247_soc_twins/soc_xbH_CdTe.out",
+  "inp": "0247_soc_twins/soc_xbH_CdTe.inp",
+  "project": "soc_xbH_CdTe",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_xbH_CdTe-1.restart",
+  "cell": [
+   [
+    0.0,
+    3.2506685693501423,
+    3.2506685693501423
+   ],
+   [
+    3.250668569350141,
+    1.6450132190337642e-15,
+    3.2506685693501423
+   ],
+   [
+    3.250668569350142,
+    3.2506685693501423,
+    9.400075537335796e-16
+   ]
+  ],
+  "pressure_bar": 0.308496198,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA_HUTTER": "64fa0e37afb19af7e00c726a4e97421a"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_REFIT_SOC": "0d655dbb84602b47380783b54d5d4c8f"
+  },
+  "kinds": [
+   {
+    "label": "Cd",
+    "element": "Cd",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q20-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "Te",
+    "element": "Te",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q6-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA_HUTTER",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_REFIT_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ],
+    "potential_final_scalar": []
+   }
+  ],
+  "mtime": 1797123296.055577
+ },
+ {
+  "out": "0247_soc_twins/soc_xpH_CaO.out",
+  "inp": "0247_soc_twins/soc_xpH_CaO.inp",
+  "project": "soc_xpH_CaO",
+  "soc": true,
+  "restart": "0247_soc_twins/soc_xpH_CaO-1.restart",
+  "cell": [
+   [
+    0.0,
+    2.4034776486596203,
+    2.4034776486596203
+   ],
+   [
+    2.4034776486596203,
+    7.050056653001846e-16,
+    2.4034776486596203
+   ],
+   [
+    2.4034776486596203,
+    2.4034776486596203,
+    4.700037768667898e-16
+   ]
+  ],
+  "pressure_bar": 1.1651050585,
+  "evaluations": 3,
+  "basis_files": {
+   "BASIS_QZ_RPA": "af90bdbb5b8a93b1faecbdaed05ae12e"
+  },
+  "potential_files": {
+   "HF_POTENTIALS_SOC": "251cf6d716ffe8305ec1a4129009945a"
+  },
+  "kinds": [
+   {
+    "label": "Ca",
+    "element": "Ca",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q10-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q10"
+    ],
+    "potential_final_scalar": []
+   },
+   {
+    "label": "O",
+    "element": "O",
+    "basis": "QZ-RPA",
+    "potential": "GTH-HF-q6-SOC",
+    "inline_potential": false,
+    "basis_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0242_rerun_new_gth_hf/BASIS_QZ_RPA",
+    "potential_file": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0247_soc_twins/HF_POTENTIALS_SOC",
+    "basis_final": [
+     "QZ-RPA"
+    ],
+    "potential_final": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ],
+    "potential_final_scalar": [
+     "GTH-HF",
+     "GTH-HF-q6"
+    ]
+   }
+  ],
+  "mtime": 1797139110.01383
  }
 ]

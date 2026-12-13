@@ -1,6 +1,6 @@
 # Benchmarks of the CP2K data files HF_POTENTIALS, HF_SOC_POTENTIALS, BASIS_QZ_RPA and BASIS_AUG_MOLOPT_GTH
 
-Tests of the data files of the CP2K pull request [update: link]: all inputs, outputs, scripts and a table of all test cases for every number quoted there. Each folder has its own README with the details. Numbers marked [update] are provisional (state 12 Dec 2026, 23:20).
+Tests of the data files of the CP2K pull request [update: link]: all inputs, outputs, scripts and a table of all test cases for every number quoted there. Each folder has its own README with the details. Numbers marked [update] are provisional (state 13 Dec 2026, 06:50).
 
 | Folder | Tests | Result |
 |---|---|---|
@@ -42,8 +42,8 @@ RPA lattice constants (CP2K RI-RS RPA cell optimisation) with the potentials and
 
 - Converged: 67 of 76 [update]. Not reached: InSe, KTaO₃, brucite Mg(OH)₂, diamond, ScF₃ (running), MoO₃ (not converged), PdO, YN (not run), ScN (no band gap in the PBE reference) [update].
 - Mean absolute deviation from the experiment without zero-point vibration and thermal expansion: 0.53 % [update] over 87 [update] lattice parameters of 65 [update] crystals, without spin-orbit coupling (quartz and CO₂ have no corrected experiment and are not in the mean).
-- With spin-orbit coupling: 9 [update] crystals so far, 0.97 % with against 0.92 % without spin-orbit coupling over their 12 lattice parameters [update].
-- Rows for further potentials (Pb GTH-HF-q14 with QZ-RPA-q14, Pb QZ-RPA-DEC) are marked in the column `variant` [update].
+- With spin-orbit coupling: 19 [update] crystals so far, 0.75 % with against 0.73 % without spin-orbit coupling over their 23 lattice parameters [update]; these runs still use the spin-orbit coefficients before the final fit and are rerun.
+- Rows for further potentials (Pb GTH-HF-q14 with QZ-RPA-q14 or QZ-RPA-DEC-q14, Pb QZ-RPA-DEC) are marked in the column `variant` [update].
 
 `runs/<run>/`: input, final restart file and end of the output of every run; `scripts/` rebuild the table.
 
