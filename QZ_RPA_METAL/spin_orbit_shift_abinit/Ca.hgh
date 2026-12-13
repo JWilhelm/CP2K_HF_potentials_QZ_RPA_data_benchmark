@@ -1,0 +1,13 @@
+Pseudopotential Ca GTH-HF-q10 from CP2K GTH_SOC_POTENTIALS
+   20  10  071207 zatom,zion,pspdat
+10 11  2 2 2001 0  pspcod,pspxc,lmax,lloc,mmax,r2well
+  0.36491731    2 -4.16754217 -1.62783100  rloc nloc c
+   3   nnonloc
+  0.28873902    2 20.53098125 -7.12978161
+                9.17158318
+  0.32599876    2 5.80608075 -0.42875337
+                0.50010259
+                0.03088212 -0.02184366
+                0.04488640
+  0.68010464    1 0.05825652
+                0.00033541

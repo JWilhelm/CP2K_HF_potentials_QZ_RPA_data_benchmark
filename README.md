@@ -8,7 +8,7 @@ Tests of the data files of the CP2K pull request [update: link]: all inputs, out
 | `HF_SOC_POTENTIALS` | spin-orbit coefficients of 146 potentials against all-electron X2C Hartree-Fock atoms and 98 diatomic molecules | spin-orbit splittings within 2 % for 552 of 637 levels; bond-length shift within 3 mÅ for 92 of 98 molecules |
 | `BASIS_QZ_RPA` | 146 new or changed basis sets: condition number of the overlap matrix S(k) in real crystals | at most 1e8 for all QZ-RPA and QZ-RPA-q<n> sets, at most 1e10 for all QZ-RPA-DEC sets |
 | `QZ_RPA_lattice_constants` | RPA lattice constants of 76 crystals against experiment | 67 of 76 [update] converged; mean absolute deviation 0.53 % [update] |
-| `QZ_RPA_METAL` | RPA lattice constants of seven elemental metals with QZ-RPA-METAL | deviation −1.26 % to +0.20 % |
+| `QZ_RPA_METAL` | RPA lattice constants of seven elemental metals with QZ-RPA-METAL | deviation −1.26 % to +0.20 % (with spin-orbit coupling −1.27 % to +0.20 %) |
 | `BASIS_AUG_MOLOPT_GTH` | band energies of the refitted aug-MOLOPT-GTH basis sets against ABINIT, 2668 test cases | 2D materials: median error 32.0 → 18.8 meV |
 | `read_test` | CP2K reads every new or changed basis set with its potential | 148 of 148 runs finish |
 
@@ -49,7 +49,7 @@ RPA lattice constants (CP2K RI-RS RPA cell optimisation) with the potentials and
 
 ## QZ_RPA_METAL
 
-RPA lattice constants of seven elemental metals (Na, K, Rb, Cs, Ba bcc; Ca, Sr fcc) with the QZ-RPA-METAL basis sets, from Birch-Murnaghan fits of seven lattice constants each, against the low-temperature experiment without zero-point vibration and thermal expansion (`rpa_lattice_constants_qz_rpa_metal.csv`): Na −1.14 %, K −1.24 %, Rb −1.26 %, Cs −0.54 %, Ca +0.20 %, Sr −0.20 %, Ba −0.32 %. Spin-orbit coupling is not included yet [update]; Mg QZ-RPA-METAL has no RPA lattice constant yet (hcp).
+RPA lattice constants of seven elemental metals (Na, K, Rb, Cs, Ba bcc; Ca, Sr fcc) with the QZ-RPA-METAL basis sets, from Birch-Murnaghan fits of seven lattice constants each, against the low-temperature experiment without zero-point vibration and thermal expansion (`rpa_lattice_constants_qz_rpa_metal.csv`): Na −1.14 %, K −1.24 %, Rb −1.26 %, Cs −0.54 %, Ca +0.20 %, Sr −0.20 %, Ba −0.32 %. With spin-orbit coupling (final coefficients, shift of a0 from PBE with ABINIT, folder `spin_orbit_shift_abinit/`): Na −1.14 %, K −1.24 %, Rb −1.27 %, Cs −0.58 %, Ca +0.20 %, Sr −0.21 %, Ba −0.37 % (mean absolute deviation 0.72 % against 0.70 % without); Mg QZ-RPA-METAL has no RPA lattice constant yet (hcp).
 
 ## BASIS_AUG_MOLOPT_GTH
 

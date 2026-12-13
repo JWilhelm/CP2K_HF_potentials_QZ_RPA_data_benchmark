@@ -2,9 +2,12 @@
 Reads the CP2K outputs <El>_c2400_a<a>.out in inputs_outputs/<El>/, takes the RPA total energy
 E^DFT - E^xc + E^EXX + E_c^RPA of every lattice constant a, fits a Birch-Murnaghan equation of state E(V)
 (V = volume per atom) and compares a0 with the experimental lattice constant with zero-point and thermal
-expansion removed (static experimental value). Writes rpa_lattice_constants_qz_rpa_metal.csv.
+expansion removed (static experimental value). With SOC: a0 + Delta_SOC, the spin-orbit shift of the PBE lattice constant
+from ABINIT (spin_orbit_shift_abinit/delta_soc.json, same GTH-HF potentials with the k_ij of HF_SOC_POTENTIALS).
+Writes rpa_lattice_constants_qz_rpa_metal.csv.
 usage: python3 fit_rpa_lattice_constants.py <QZ_RPA_METAL folder>"""
 import csv
+import json
 import glob
 import gzip
 import os
@@ -48,6 +51,7 @@ folder = sys.argv[1]
 experiment = {}
 for row in csv.DictReader(open(f"{folder}/experimental_lattice_constants.csv")):
     experiment[row["element"]] = row
+soc_shift = json.load(open(f"{folder}/spin_orbit_shift_abinit/delta_soc.json"))
 rows = []
 for element, (lattice, potential, basis) in METALS.items():
     a, e = read_points(folder, element).T
@@ -66,11 +70,15 @@ for element, (lattice, potential, basis) in METALS.items():
                  "a0_rpa": f"{a0:.4f}", "B0_GPa": f"{p[2] * EV_PER_A3_TO_GPA:.1f}", "B0_prime": f"{p[3]:.2f}",
                  "fit_rms_meV": f"{rms_mev:.3f}", "a_exp": exp["a_exp"], "T_exp_K": exp["T_exp_K"],
                  "a_exp_static": exp["a_exp_static"], "deviation_from_static_exp_pct": f"{100 * (a0 / a_static - 1):+.2f}",
-                 "source_a_exp": exp["source"]})
+                 "delta_soc_pbe_mA": "", "a0_rpa_with_soc": "", "deviation_with_soc_pct": "", "source_a_exp": exp["source"]})
+    (soc,) = soc_shift[element].values()
+    a0_soc = a0 + soc["delta_mA"] / 1000
+    rows[-1].update({"delta_soc_pbe_mA": f"{soc['delta_mA']:+.2f}", "a0_rpa_with_soc": f"{a0_soc:.4f}",
+                     "deviation_with_soc_pct": f"{100 * (a0_soc / a_static - 1):+.2f}"})
 with open(f"{folder}/rpa_lattice_constants_qz_rpa_metal.csv", "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=list(rows[0]))
     writer.writeheader()
     writer.writerows(rows)
 for r in rows:
     print(f"{r['element']:3s} {r['lattice']} a0 {r['a0_rpa']}  static exp {r['a_exp_static']}  {r['deviation_from_static_exp_pct']} %  "
-          f"B0 {r['B0_GPa']} GPa  rms {r['fit_rms_meV']} meV  ({r['n_points']} points)")
+          f"with SOC {r['a0_rpa_with_soc']} {r['deviation_with_soc_pct']} %  B0 {r['B0_GPa']} GPa  rms {r['fit_rms_meV']} meV  ({r['n_points']} points)")

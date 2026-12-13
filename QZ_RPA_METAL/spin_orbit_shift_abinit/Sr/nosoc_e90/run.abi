@@ -1,0 +1,31 @@
+# fcc Sr GTH-HF-q10 PBE, no SOC, ecut 90 Ha, 20^3, Fermi-Dirac 1000 K
+acell1 3*5.8598 Angstrom
+acell2 3*5.9202 Angstrom
+acell3 3*5.9806 Angstrom
+acell4 3*6.0410 Angstrom
+acell5 3*6.1014 Angstrom
+acell6 3*6.1618 Angstrom
+acell7 3*6.2222 Angstrom
+acell8 3*6.2826 Angstrom
+acell9 3*6.3431 Angstrom
+rprim 0 0.5 0.5  0.5 0 0.5  0.5 0.5 0
+ntypat 1
+znucl 38
+pseudos "../../Sr.hgh"
+natom 1
+typat 1
+xred 0 0 0
+ecut 90
+occopt 3
+tsmear 0.0031668
+kptopt 1
+ngkpt 20 20 20
+nshiftk 1
+shiftk 0 0 0
+nstep 300
+toldfe 1.0d-10
+getwfk -1
+chkprim 0
+paral_kgb 0
+nband 13
+ndtset 9

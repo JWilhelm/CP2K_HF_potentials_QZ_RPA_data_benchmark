@@ -1,0 +1,32 @@
+# bcc Na GTH-HF-q9 PBE, SOC, ecut 220 Ha, 20^3, Fermi-Dirac 1000 K
+acell1 3*4.0827 Angstrom
+acell2 3*4.1248 Angstrom
+acell3 3*4.1669 Angstrom
+acell4 3*4.2090 Angstrom
+acell5 3*4.2511 Angstrom
+acell6 3*4.2932 Angstrom
+acell7 3*4.3353 Angstrom
+acell8 3*4.3774 Angstrom
+acell9 3*4.4194 Angstrom
+rprim -0.5 0.5 0.5  0.5 -0.5 0.5  0.5 0.5 -0.5
+ntypat 1
+znucl 11
+pseudos "../../Na.hgh"
+natom 1
+typat 1
+xred 0 0 0
+ecut 220
+occopt 3
+tsmear 0.0031668
+kptopt 1
+ngkpt 20 20 20
+nshiftk 1
+shiftk 0 0 0
+nstep 300
+toldfe 1.0d-10
+getwfk -1
+chkprim 0
+paral_kgb 0
+nspinor 2 so_psp 1
+nband 24
+ndtset 9

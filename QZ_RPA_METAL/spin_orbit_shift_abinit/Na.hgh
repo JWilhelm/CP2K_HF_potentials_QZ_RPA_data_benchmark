@@ -1,0 +1,8 @@
+Pseudopotential Na GTH-HF-q9 from CP2K GTH_SOC_POTENTIALS
+   11   9  071207 zatom,zion,pspdat
+10 11  1 1 2001 0  pspcod,pspxc,lmax,lloc,mmax,r2well
+  0.21677547    3 -0.12343719 -0.58672351 0.16098098  rloc nloc c
+   2   nnonloc
+  0.13925175    1 34.78734961
+  0.13266661    1 -13.99265367
+                0.04695432

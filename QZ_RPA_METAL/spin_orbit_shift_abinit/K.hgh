@@ -1,0 +1,11 @@
+Pseudopotential K GTH-HF-q9 from CP2K GTH_SOC_POTENTIALS
+   19   9  071207 zatom,zion,pspdat
+10 11  1 1 2001 0  pspcod,pspxc,lmax,lloc,mmax,r2well
+  0.37641305    2 -3.42026087 -1.13763913  rloc nloc c
+   2   nnonloc
+  0.30506460    2 17.84079357 -5.62258514
+                7.23576924
+  0.31633462    2 7.33153319 -2.46091782
+                2.90297792
+                -0.03747238 -0.06515297
+                0.13520416

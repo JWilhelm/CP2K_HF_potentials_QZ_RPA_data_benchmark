@@ -1,0 +1,32 @@
+# bcc Rb GTH-HF-q9 PBE, SOC, ecut 90 Ha, 20^3, Fermi-Dirac 1000 K
+acell1 3*5.5135 Angstrom
+acell2 3*5.5703 Angstrom
+acell3 3*5.6272 Angstrom
+acell4 3*5.6840 Angstrom
+acell5 3*5.7408 Angstrom
+acell6 3*5.7977 Angstrom
+acell7 3*5.8545 Angstrom
+acell8 3*5.9114 Angstrom
+acell9 3*5.9682 Angstrom
+rprim -0.5 0.5 0.5  0.5 -0.5 0.5  0.5 0.5 -0.5
+ntypat 1
+znucl 37
+pseudos "../../Rb.hgh"
+natom 1
+typat 1
+xred 0 0 0
+ecut 90
+occopt 3
+tsmear 0.0031668
+kptopt 1
+ngkpt 20 20 20
+nshiftk 1
+shiftk 0 0 0
+nstep 300
+toldfe 1.0d-10
+getwfk -1
+chkprim 0
+paral_kgb 0
+nspinor 2 so_psp 1
+nband 24
+ndtset 9

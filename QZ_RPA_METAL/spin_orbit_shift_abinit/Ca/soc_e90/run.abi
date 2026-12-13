@@ -1,0 +1,32 @@
+# fcc Ca GTH-HF-q10 PBE, SOC, ecut 90 Ha, 20^3, Fermi-Dirac 1000 K
+acell1 3*5.3883 Angstrom
+acell2 3*5.4439 Angstrom
+acell3 3*5.4994 Angstrom
+acell4 3*5.5550 Angstrom
+acell5 3*5.6105 Angstrom
+acell6 3*5.6661 Angstrom
+acell7 3*5.7216 Angstrom
+acell8 3*5.7772 Angstrom
+acell9 3*5.8327 Angstrom
+rprim 0 0.5 0.5  0.5 0 0.5  0.5 0.5 0
+ntypat 1
+znucl 20
+pseudos "../../Ca.hgh"
+natom 1
+typat 1
+xred 0 0 0
+ecut 90
+occopt 3
+tsmear 0.0031668
+kptopt 1
+ngkpt 20 20 20
+nshiftk 1
+shiftk 0 0 0
+nstep 300
+toldfe 1.0d-10
+getwfk -1
+chkprim 0
+paral_kgb 0
+nspinor 2 so_psp 1
+nband 24
+ndtset 9
