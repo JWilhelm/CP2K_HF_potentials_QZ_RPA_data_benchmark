@@ -9,7 +9,7 @@ ROOT = sys.argv[1]
 FINAL = sys.argv[2]
 DIRS = ["0142_rpa_benchmark_round1/rpa/*", "0230_rpa_soc_heavy_crystals", "0238_decontracted_hard_cases", "0242_rerun_new_gth_hf",
         "0245_rpa_soc_fitted_k", "0247_soc_twins", "0248_variant_dec",
-        "/scratch/hpc-prf-dyncrys/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0255_qz_rpa_lattice_benchmark/runs"]  # f255 reruns
+        os.environ["RUNS_0255"]]  # f255 reruns (absolute path of 0255_qz_rpa_lattice_benchmark/runs)
 NUM = re.compile(r"^[-+]?(\d+\.?\d*|\.\d+)([EeDd][-+]?\d+)?$")
 
 

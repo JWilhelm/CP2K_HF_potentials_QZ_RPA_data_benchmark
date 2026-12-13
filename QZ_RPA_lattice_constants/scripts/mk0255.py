@@ -6,10 +6,10 @@ evaluation 4 at +340 bar); diamond and ScF3 continue from their last restart. Pb
 standard run.
 Start = final cell + atoms (.restart) and BFGS Hessian (version 1) of the 0142 run, same numerics; inline &POTENTIAL copies removed,
 potential names GTH-HF-REV-q<n>[-rev2] -> GTH-HF-q<n> of HF_POTENTIALS. Run in <dyncrys>/0255_qz_rpa_lattice_benchmark/runs."""
-import re, shutil, sys
+import os, re, shutil, sys
 from hessian_v2_to_v1 import hessian_v2_to_v1
 
-R = "/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/"
+R = os.environ["RUNS_0142"] + "/"  # 0142_rpa_benchmark_round1/rpa
 SOURCES = {"InSe": R + "b10co_otus/o18co_InSe", "KTaO3": R + "b10co_otus/p17co_KTaO3",
            "MgOH2_brucite": R + "b10co_otus/o18co_MgOH2_brucite", "C": R + "b10co/r3co_C",
            "ScF3": R + "b10co/r3co_ScF3",

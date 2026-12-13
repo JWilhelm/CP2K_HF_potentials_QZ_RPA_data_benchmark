@@ -19,19 +19,20 @@ occupied states and over the occupied states within 5 eV of the highest one.
 usage: all_elements_occupied.py prepare [pilot] | evaluate
 """
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path('/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022')
+ROOT = Path(os.environ['AUG_MOLOPT_ROOT'])
 E = ROOT / 'os_aug_molopt_20261207'
 OUT = E / 'all_elements_occupied_20261209'
-DATA = Path('/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/CP2K_GW_MAIN/data')
-QZ_RPA = Path('/scratch/hpc-prf-dyncrys/eprop2d1_Jan/35_rpa_phonons/0016_pr6801_rebase_refs_20261208/data/BASIS_QZ_RPA')
+DATA = Path(os.environ['CP2K_DATA_DIR'])
+QZ_RPA = DATA / 'BASIS_QZ_RPA'
 CANDIDATE = E / 'candidate_20261209/BASIS_AUG_MOLOPT_GTH'
-BENCH = Path('/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0118_overlap_condition_benchmark')
+BENCH = Path(os.environ['OVERLAP_BENCHMARK'])  # crystal structures of the overlap condition-number test
 ACWF = BENCH / 'acwf/0-preliminary-do-not-run'
 BASIS_FILES = [DATA / 'BASIS_MOLOPT', DATA / 'BASIS_MOLOPT_UCL', DATA / 'BASIS_MOLOPT_UZH_2026.1',
                DATA / 'BASIS_ccGRB_UZH', QZ_RPA, CANDIDATE, OUT / 'BASIS_UNCONTRACTED_AUG']

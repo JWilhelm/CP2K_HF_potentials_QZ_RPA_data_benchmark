@@ -94,7 +94,7 @@ def prepare():
     header = (occ.OUT / 'unc_ref.sbatch').read_text().split('\ncd ')[0]
     header = re.sub(r'--job-name=\S+', '--job-name=abiref', header)
     header = re.sub(r'--output=\S+', f'--output={OUT}/abiref-%j.out', header)
-    header = re.sub(r'--account=\S+', '--account=hpc-prf-dyncrys', header)
+    header = re.sub(r'--account=\S+', f"--account={os.environ['SLURM_ACCOUNT']}", header)
     header = re.sub(r'--partition=\S+', '--partition=normal', header)
     header = re.sub(r'--qos=\S+', '--qos=nhr_high_normal', header)
     header = re.sub(r'--ntasks=\d+', '--ntasks=192', header)

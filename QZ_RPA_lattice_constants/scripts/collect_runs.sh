@@ -1,10 +1,10 @@
 #!/bin/bash
 # Copy .inp, final -1.restart, last 200 lines of .out and the progress lines of every run in chosen_runs.txt from Otus into
 # <benchmark>/runs/<run>/ (files go through ssh as base64: no scp/ProxyJump to Otus from here).
-# Usage: bash collect_runs.sh <benchmark folder>
+# Usage: RUN_ROOT=<folder with the 0142.. runs> RUNS_0255=<0255 folder> CLUSTER=<ssh host> bash collect_runs.sh <benchmark folder>
 B=$1
-R=/scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp
-W=/scratch/hpc-prf-dyncrys/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0255_qz_rpa_lattice_benchmark
+R=${RUN_ROOT:?}
+W=${RUNS_0255:?}
 tr ' ' '\n' < chosen_runs.txt | grep -v '^-$' | sort -u > files_list.txt
 { echo "cat > $W/files_list.txt <<'L'"; cat files_list.txt; echo L; cat <<EOS
 cd $W; rm -rf collect; mkdir collect
@@ -18,7 +18,7 @@ while read p; do n=\$(basename \$p); d=collect/\$n; mkdir -p \$d
 done < files_list.txt
 echo BEGIN; tar czf - -C collect . | base64; echo END
 EOS
-} | ssh -o BatchMode=yes eprop2d1@fe.otus.pc2.uni-paderborn.de "ssh -o BatchMode=yes otus bash -s" 2>/dev/null \
+} | ssh -o BatchMode=yes "${CLUSTER:?}" bash -s 2>/dev/null \
   | sed -n '/^BEGIN$/,/^END$/p' | sed '1d;$d' | base64 -d > collect.tgz
 rm -rf $B/runs; mkdir -p $B/runs; tar xzf collect.tgz -C $B/runs; rm collect.tgz
 for d in $B/runs/*; do [ $(ls $d | wc -l) -eq 4 ] || echo "INCOMPLETE $d"; done

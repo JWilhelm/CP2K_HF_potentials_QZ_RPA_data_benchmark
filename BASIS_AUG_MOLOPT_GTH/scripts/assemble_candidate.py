@@ -3,11 +3,12 @@
 compact form of the best refit round per element and family (selection.json from best_vs_october.json, rounds with
 higher mean band rms than October keep the October entry). The comment line with the PBE gap errors is rewritten."""
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
-E = Path('/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207')
+E = Path(os.environ['AUG_MOLOPT_WORK'])  # folder of the refit rounds
 OCTOBER = E / 'eval_all_elements/BASIS_AUG_MOLOPT_GTH'
 NAMES = {'SZ2': ('SZV', 2), 'DZ1': ('DZVP', 1), 'DZ2': ('DZVP', 2), 'TZ1': ('TZVP', 1), 'TZ2': ('TZVP', 2)}
 
